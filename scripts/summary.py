@@ -8,7 +8,7 @@ r["ext_spec"]  = 100*(nonL_e - r.ext_FP)/nonL_e
 r["ext_PPV"]   = 100*r.ext_TP/(r.ext_TP + r.ext_FP)
 r["ext_sens"]  = 100*r.ext_TP/(r.ext_TP + r.ext_FN)
 
-print("candidate targets (100% discovery sensitivity):", len(r))
+print("candidate markers (100% discovery sensitivity):", len(r))
 print("  with 0 discovery FP :", int((r.disc_FP==0).sum()))
 print("  with <=11 disc FP   :", int((r.disc_FP<=11).sum()))
 print()

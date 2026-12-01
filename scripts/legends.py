@@ -19,7 +19,7 @@ LEG=[("Figure 1.",
   "of 464 to the next genome at 514. Marker shape as well as colour distinguishes the groups, so the "
   "figure is readable in greyscale and under colour-vision deficiency."),
  ("Figure 3.",
-  "Discovery against external performance for all 1,346 candidate targets. Each point is one candidate, "
+  "Discovery against external performance for all 1,346 candidate markers. Each point is one candidate, "
   "placed by the number of non-lineage genomes it flagged in the discovery collection and the number it "
   "flagged in the external collection, with the 26 discovery-perfect candidates and ftsZ marked. The "
   "figure carries two things at once: how closely discovery performance predicts external performance "
@@ -54,10 +54,9 @@ with open(f"{PK}/README.txt","w") as fh:
 "Single cgMLST Target Alleles Identify the Linezolid-Resistant Staphylococcus capitis\n"
 "L-Clone: Population-Dependent Predictive Value\n"
 "Generated 2026-11-10\n\n"
-"Tables_1-3_and_S1-S3.xlsx   One sheet per table.\n"
-"   Table 1   Specificity of the 1,346 candidate targets in discovery, with their external false positives\n"
+"Tables_1-2_and_S1-S3.xlsx   One sheet per table.\n"
+"   Table 1   Specificity of the 1,346 candidate markers in discovery, with their external false positives\n"
 "   Table 2   ftsZ marker performance, both collections and both gold standards\n"
-"   Table 3   Marker-allele carriage among seven-locus ST3 genomes\n"
 "   Table S1  Selection of the external genome collection\n"
 "   Table S2  External genomes profile-identical to a discovery genome\n"
 "   Table S3  The 26 discovery-perfect targets and their external performance\n\n"

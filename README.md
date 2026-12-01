@@ -29,7 +29,7 @@ Manuscript in preparation. Citation details will be added on acceptance.
 data/        raw inputs (see Provenance below)
 scripts/     analysis scripts, in the order given by run_all.sh
 results/
-  tables/    derived tables, plus the manuscript tables (Tables_1-3_and_S1-S3.xlsx)
+  tables/    derived tables, plus the manuscript tables (Tables_1-2_and_S1-S3.xlsx)
   figures/   Figures 1-3 as PNG and PDF, with their legends
 run_all.sh   driver that runs the whole analysis in order
 ```
