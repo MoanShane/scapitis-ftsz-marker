@@ -51,6 +51,7 @@ echo "== 11. figures"
 python3 scripts/fig1.py
 python3 scripts/fig2.py
 python3 scripts/fig3b.py
+python3 scripts/fig4.py
 
 echo "== 12. interactive view (Microreact inputs)"
 python3 scripts/microreact.py        "$X" "$M" "$C"

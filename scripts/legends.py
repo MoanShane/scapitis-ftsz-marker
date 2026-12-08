@@ -1,4 +1,4 @@
-import os, shutil
+import os
 from docx import Document
 from docx.shared import Pt
 
@@ -24,14 +24,23 @@ LEG=[("Figure 1.",
   "flagged in the external collection, with the 26 discovery-perfect candidates and ftsZ marked. The "
   "figure carries two things at once: how closely discovery performance predicts external performance "
   "(Spearman rho = 0.94), and the fact that no candidate combined complete external sensitivity with "
-  "zero external false positives. Both axes use a symmetric log scale so that zero can be shown.")]
+  "zero external false positives. Both axes use a symmetric log scale so that zero can be shown."),
+ ("Figure 4.",
+  "Positive predictive value of the ftsZ marker as a function of the prevalence of the lineage in the "
+  "population tested, at the observed sensitivity of 100%. Curves are drawn for the false-positive rate "
+  "of each analysis: 1.89% in the discovery collection, 0.72% in the external collection under the "
+  "seven-locus standard and 0.36% under the allelic distance standard. Points mark the four analyses "
+  "reported here, including the external collection with the BioProject as the unit of analysis; that "
+  "point lies off all three curves because its own false-positive rate, 1.54%, is not one of them. A "
+  "laboratory can read its own expected predictive value from the prevalence it observes; neither of "
+  "the values measured here transfers on its own.")]
 
 d=Document()
 st=d.styles["Normal"]; st.font.name="Calibri"; st.font.size=Pt(11)
 h=d.add_paragraph(); r=h.add_run("Figure legends"); r.bold=True; r.font.size=Pt(13)
 sub=d.add_paragraph()
-r2=sub.add_run("Single cgMLST Target Alleles Identify the Linezolid-Resistant Staphylococcus capitis "
-               "L-Clone: Population-Dependent Predictive Value  —  manuscript v2.0")
+r2=sub.add_run("External validation of single-allele cgMLST markers for the linezolid-resistant "
+               "Staphylococcus capitis L-clone")
 r2.italic=True; r2.font.size=Pt(9.5)
 for lab,txt in LEG:
     p=d.add_paragraph(); p.paragraph_format.space_after=Pt(10)
@@ -39,35 +48,22 @@ for lab,txt in LEG:
     p.add_run(txt)
 d.save(f"{PK}/Figure_legends.docx")
 
-with open(f"{PK}/Figure_legends.md","w") as fh:
-    fh.write("# Figure legends\n\n*Manuscript v2.0*\n\n")
-    for lab,txt in LEG: fh.write(f"**{lab}** {txt}\n\n")
+md = ("# Figure legends\n\n*External validation of single-allele cgMLST markers for the "
+      "linezolid-resistant Staphylococcus capitis L-clone*\n\n"
+      + "".join(f"**{lab}** {txt}\n\n" for lab,txt in LEG))
+# The two copies are kept byte-identical: results/figures/ is the working copy
+# that sits beside the figure files, results/package/ the one the submission
+# package carries.
+for out in (f"{PK}/Figure_legends.md", "results/figures/Figure_legends.md"):
+    with open(out,"w") as fh: fh.write(md)
 
-for n in ("Figure1_selection_flow","Figure2_distance_boundary","Figure3_candidate_transfer"):
-    for e in ("png","pdf"):
-        s=f"results/tables/{n}.{e}"
-        if os.path.exists(s): shutil.copy(s, f"{PK}/figures/{n}.{e}")
+# The figures live in results/figures/. They are copied into the package by
+# scripts/package.py when the submission package is rebuilt, not here; the copy
+# loop that used to stand at this point read results/tables/ and so copied nothing.
 
 with open(f"{PK}/README.txt","w") as fh:
-    fh.write(
-"JMII submission package — manuscript v2.0\n"
-"Single cgMLST Target Alleles Identify the Linezolid-Resistant Staphylococcus capitis\n"
-"L-Clone: Population-Dependent Predictive Value\n"
-"Generated 2026-11-10\n\n"
-"Tables_1-2_and_S1-S3.xlsx   One sheet per table.\n"
-"   Table 1   Specificity of the 1,346 candidate markers in discovery, with their external false positives\n"
-"   Table 2   ftsZ marker performance, both collections and both gold standards\n"
-"   Table S1  Selection of the external genome collection\n"
-"   Table S2  External genomes profile-identical to a discovery genome\n"
-"   Table S3  The 26 discovery-perfect targets and their external performance\n\n"
-"Figure_legends.docx / .md   Legends for Figures 1-3.\n\n"
-"figures/   PNG at 400 dpi for review, PDF (vector) for production.\n"
-"   Figure1_selection_flow        genome selection, 952 -> 301\n"
-"   Figure2_distance_boundary     cgMLST distance to LNZR-1, both collections\n"
-"   Figure3_candidate_transfer    discovery vs external performance of all candidates\n\n"
-"Not included: the manuscript text itself, which lives in the Claude doc.\n"
-"Still outstanding: author list and contributions, funding, competing interests.\n"
-"No IRB approval is required; the study uses only public genome data.\n")
+    fh.write(open("scripts/package_readme.txt").read())
+
 print("package contents:")
 for root,_,files in os.walk(PK):
     for f in sorted(files): print("  ", os.path.relpath(os.path.join(root,f), PK))

@@ -61,7 +61,7 @@ scripts/     analysis scripts, in the order given by run_all.sh
 results/
   ftsZ_CDS_haplotypes_31.fasta   the 31 ftsZ CDS haplotypes, H04 = marker
   tables/    derived tables, plus the manuscript tables (Tables_1-2_and_S1-S3.xlsx)
-  figures/   Figures 1-3 as PNG and PDF, with their legends
+  figures/   Figures 1-4 as PNG and PDF, with their legends
   microreact/  inputs for the Microreact view
   package/   an earlier submission package, superseded (see results/package/README.txt)
 run_all.sh   driver that runs the whole analysis in order
@@ -133,14 +133,13 @@ granted an exemption from full ethical review (YGHIRB-20261116C).
 ## Still to be deposited
 
 The repository at present holds the cgMLST screen, the distance tables, the
-*ftsZ* analysis, Figures 1-3 and Tables 1-2 with S1-S3. The following results
+*ftsZ* analysis, Figures 1-4 and Tables 1-2 with S1-S3. The following results
 are cited in the manuscript and will be added before submission, when the text
 is final: the seven-locus allele calls, the BioProject and BioSample table, the
 acquired-resistance-gene and per-copy 23S rRNA results, the SCC*mec* and
-ribosomal protein L3/L4 calls, the clone-matched comparison, the predictive
-value decomposition with Figure 4, the recomputation of distances on the
-targets called in all 921 genomes, and Supplementary Tables S4-S10. Figure 2
-will also be replotted to include the type strain DSM20326 at 1,419 alleles.
+ribosomal protein L3/L4 calls, the clone-matched comparison, the recomputation
+of distances on the targets called in all 921 genomes, and Supplementary
+Tables S4-S10.
 
 ## License
 
