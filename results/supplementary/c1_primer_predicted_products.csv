@@ -1,0 +1,39 @@
+forward,reverse,genome,species,product_bp,forward_mismatches,reverse_mismatches
+Sanger_F_256-275,Sanger_R_569-588,S_saprophyticus,Staphylococcus saprophyticus,333,0,2
+Sanger_F_256-275,Sanger_R_569-588,S_saprophyticus,Staphylococcus saprophyticus,813,3,2
+Sanger_F_256-275,Sanger_R_569-588,S_capitis,Staphylococcus capitis (positive control),333,0,0
+Sanger_F_256-275,Sanger_R_569-588,S_lugdunensis,Staphylococcus lugdunensis,333,1,0
+Sanger_F_256-275,Sanger_R_569-588,S_aureus,Staphylococcus aureus,333,1,1
+Sanger_F_256-275,Sanger_R_569-588,S_hominis,Staphylococcus hominis,333,1,1
+Sanger_F_256-275,Sanger_R_569-588,S_haemolyticus,Staphylococcus haemolyticus,333,1,1
+Sanger_F_256-275,Sanger_R_569-588,S_caprae,Staphylococcus caprae,333,1,0
+Sanger_F_256-275,Sanger_R_569-588,S_warneri,Staphylococcus warneri,333,2,0
+Sanger_F_256-275,Sanger_R_569-588,S_epidermidis,Staphylococcus epidermidis,330,1,0
+Probe_F_352-371,Probe_R_418-437,S_capitis,Staphylococcus capitis (positive control),86,0,0
+Probe_F_352-371,Probe_R_418-437,S_capitis,Staphylococcus capitis (positive control),540,0,1
+Probe_F_352-371,Probe_R_418-437,S_capitis,Staphylococcus capitis (positive control),770,2,3
+Probe_F_352-371,Probe_R_418-437,S_saprophyticus,Staphylococcus saprophyticus,86,1,2
+Probe_F_352-371,Probe_R_418-437,S_saprophyticus,Staphylococcus saprophyticus,498,0,3
+Probe_F_352-371,Probe_R_418-437,S_saprophyticus,Staphylococcus saprophyticus,86,1,1
+Probe_F_352-371,Probe_R_418-437,S_warneri,Staphylococcus warneri,86,1,1
+Probe_F_352-371,Probe_R_418-437,S_warneri,Staphylococcus warneri,498,0,2
+Probe_F_352-371,Probe_R_418-437,S_warneri,Staphylococcus warneri,286,3,1
+Probe_F_352-371,Probe_R_418-437,S_hominis,Staphylococcus hominis,78,1,0
+Probe_F_352-371,Probe_R_418-437,S_hominis,Staphylococcus hominis,548,3,1
+Probe_F_352-371,Probe_R_418-437,S_hominis,Staphylococcus hominis,825,3,2
+Probe_F_352-371,Probe_R_418-437,S_haemolyticus,Staphylococcus haemolyticus,86,2,2
+Probe_F_352-371,Probe_R_418-437,S_haemolyticus,Staphylococcus haemolyticus,596,0,0
+Probe_F_352-371,Probe_R_418-437,S_caprae,Staphylococcus caprae,86,2,3
+Probe_F_352-371,Probe_R_418-437,S_caprae,Staphylococcus caprae,498,0,2
+Probe_F_352-371,Probe_R_418-437,S_lugdunensis,Staphylococcus lugdunensis,86,2,3
+Probe_F_352-371,Probe_R_418-437,S_aureus,Staphylococcus aureus,86,2,0
+Probe_F_352-371,Probe_R_418-437,S_aureus,Staphylococcus aureus,692,2,3
+Probe_F_352-371,Probe_R_418-437,S_epidermidis,Staphylococcus epidermidis,598,0,0
+Primer3_F_308-327,Primer3_R_653-672,S_epidermidis,Staphylococcus epidermidis,364,0,2
+Primer3_F_308-327,Primer3_R_653-672,S_caprae,Staphylococcus caprae,365,0,3
+Primer3_F_308-327,Primer3_R_653-672,S_capitis,Staphylococcus capitis (positive control),365,0,0
+Primer3_F_308-327,Primer3_R_653-672,S_warneri,Staphylococcus warneri,363,0,0
+Primer3_F_308-327,Primer3_R_653-672,S_lugdunensis,Staphylococcus lugdunensis,365,1,2
+Primer3_F_308-327,Primer3_R_653-672,S_hominis,Staphylococcus hominis,365,1,1
+Primer3_F_308-327,Primer3_R_653-672,S_haemolyticus,Staphylococcus haemolyticus,364,1,1
+Primer3_F_308-327,Primer3_R_653-672,S_aureus,Staphylococcus aureus,365,1,1

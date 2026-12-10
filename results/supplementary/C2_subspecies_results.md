@@ -1,5 +1,8 @@
 # C2 result: the subspecies designations cannot test the explanation, because they are one submission
 
+Every number below is reproduced by `scripts/c2_subspecies_by_submission.py` from
+`ftsZ_haplotype_group_902_with_subspecies.csv`, which is deposited here.
+
 Run on the project virtual machine, 10 December 2026, with
 `scripts/c2_subspecies_labels.sh` (organism names for all 902 genomes: 433 through the
 assembly record, 468 through the BioSample record, 4 not retrieved) and then
@@ -44,7 +47,7 @@ The four that disagree, for the record:
 
 | Genome | Designation | Haplotype group | Haplotype | Submission |
 |---|---|---|---|---|
-| GCA_001028645.1 | subsp. *capitis* | main | H03 | PRJNA339206 |
+| GCA_001028645.1 | subsp. *capitis* | main | H03 | PRJNA232502 |
 | GCA_007677445.1 | subsp. *capitis* | main | H03 | PRJNA543692 |
 | GCF_044472905.1 | subsp. *capitis* | main | H01 | PRJNA1172672 |
 | GCF_054491635.1 | subsp. *urealyticus* | divergent | H02 | PRJNA1377288 |

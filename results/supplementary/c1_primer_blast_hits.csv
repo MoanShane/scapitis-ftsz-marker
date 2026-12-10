@@ -1,0 +1,55 @@
+primer,genome,species,aligned_query_bases,mismatches,three_prime_unaligned,identity_pct,strand,subject_start,subject_end,subject_seq_id
+Primer3_F_308-327,S_aureus,Staphylococcus aureus,20,1,0,95.0,plus,1101909,1101928,S_aureus|NC_007795.1
+Primer3_F_308-327,S_capitis,Staphylococcus capitis (positive control),20,0,0,100.0,minus,1640200,1640181,S_capitis|NZ_CP145258.1
+Primer3_F_308-327,S_caprae,Staphylococcus caprae,20,0,0,100.0,minus,1788864,1788845,S_caprae|NZ_AP018587.1
+Primer3_F_308-327,S_epidermidis,Staphylococcus epidermidis,20,0,0,100.0,minus,1722242,1722223,S_epidermidis|NZ_CP035288.1
+Primer3_F_308-327,S_haemolyticus,Staphylococcus haemolyticus,20,1,0,95.0,minus,1696255,1696236,S_haemolyticus|NZ_CP035291.1
+Primer3_F_308-327,S_hominis,Staphylococcus hominis,20,1,0,95.0,minus,149935,149916,S_hominis|NZ_CP033732.1
+Primer3_F_308-327,S_lugdunensis,Staphylococcus lugdunensis,20,1,0,95.0,minus,617919,617900,S_lugdunensis|NZ_CP014022.1
+Primer3_F_308-327,S_saprophyticus,Staphylococcus saprophyticus,19,0,1,100.0,minus,1655845,1655827,S_saprophyticus|NC_007350.1
+Primer3_F_308-327,S_warneri,Staphylococcus warneri,20,3,0,85.0,plus,2414845,2414864,S_warneri|NZ_CP032159.1
+Primer3_R_653-672,S_aureus,Staphylococcus aureus,20,1,0,95.0,minus,1102273,1102254,S_aureus|NC_007795.1
+Primer3_R_653-672,S_capitis,Staphylococcus capitis (positive control),20,0,0,100.0,plus,1639836,1639855,S_capitis|NZ_CP145258.1
+Primer3_R_653-672,S_caprae,Staphylococcus caprae,20,3,0,85.0,minus,1020819,1020800,S_caprae|NZ_AP018587.1
+Primer3_R_653-672,S_epidermidis,Staphylococcus epidermidis,20,4,0,80.0,minus,1700757,1700738,S_epidermidis|NZ_CP035288.1
+Primer3_R_653-672,S_haemolyticus,Staphylococcus haemolyticus,20,5,0,75.0,plus,287396,287415,S_haemolyticus|NZ_CP035291.1
+Primer3_R_653-672,S_hominis,Staphylococcus hominis,20,1,0,95.0,plus,149571,149590,S_hominis|NZ_CP033732.1
+Primer3_R_653-672,S_lugdunensis,Staphylococcus lugdunensis,20,2,0,90.0,plus,617555,617574,S_lugdunensis|NZ_CP014022.1
+Primer3_R_653-672,S_saprophyticus,Staphylococcus saprophyticus,20,0,0,100.0,plus,1655481,1655500,S_saprophyticus|NC_007350.1
+Primer3_R_653-672,S_warneri,Staphylococcus warneri,20,0,0,100.0,plus,1649145,1649164,S_warneri|NZ_CP032159.1
+Probe_F_352-371,S_aureus,Staphylococcus aureus,20,2,0,90.0,plus,1101953,1101972,S_aureus|NC_007795.1
+Probe_F_352-371,S_capitis,Staphylococcus capitis (positive control),20,0,0,100.0,minus,1640156,1640137,S_capitis|NZ_CP145258.1
+Probe_F_352-371,S_caprae,Staphylococcus caprae,20,2,0,90.0,minus,1788820,1788801,S_caprae|NZ_AP018587.1
+Probe_F_352-371,S_epidermidis,Staphylococcus epidermidis,20,2,0,90.0,minus,1722198,1722179,S_epidermidis|NZ_CP035288.1
+Probe_F_352-371,S_haemolyticus,Staphylococcus haemolyticus,20,2,0,90.0,minus,1696211,1696192,S_haemolyticus|NZ_CP035291.1
+Probe_F_352-371,S_hominis,Staphylococcus hominis,20,1,0,95.0,minus,149891,149872,S_hominis|NZ_CP033732.1
+Probe_F_352-371,S_lugdunensis,Staphylococcus lugdunensis,20,2,0,90.0,minus,617875,617856,S_lugdunensis|NZ_CP014022.1
+Probe_F_352-371,S_saprophyticus,Staphylococcus saprophyticus,20,1,0,95.0,minus,1655801,1655782,S_saprophyticus|NC_007350.1
+Probe_F_352-371,S_warneri,Staphylococcus warneri,20,1,0,95.0,minus,1649465,1649446,S_warneri|NZ_CP032159.1
+Probe_R_418-437,S_aureus,Staphylococcus aureus,20,0,0,100.0,minus,1102038,1102019,S_aureus|NC_007795.1
+Probe_R_418-437,S_capitis,Staphylococcus capitis (positive control),20,0,0,100.0,plus,1640071,1640090,S_capitis|NZ_CP145258.1
+Probe_R_418-437,S_caprae,Staphylococcus caprae,20,3,0,85.0,plus,1788735,1788754,S_caprae|NZ_AP018587.1
+Probe_R_418-437,S_epidermidis,Staphylococcus epidermidis,19,3,1,84.2,minus,720564,720546,S_epidermidis|NZ_CP035288.1
+Probe_R_418-437,S_haemolyticus,Staphylococcus haemolyticus,20,2,0,90.0,plus,1696126,1696145,S_haemolyticus|NZ_CP035291.1
+Probe_R_418-437,S_hominis,Staphylococcus hominis,19,4,1,78.9,minus,333858,333840,S_hominis|NZ_CP033732.1
+Probe_R_418-437,S_lugdunensis,Staphylococcus lugdunensis,20,3,0,85.0,plus,617790,617809,S_lugdunensis|NZ_CP014022.1
+Probe_R_418-437,S_saprophyticus,Staphylococcus saprophyticus,20,2,0,90.0,plus,1655716,1655735,S_saprophyticus|NC_007350.1
+Probe_R_418-437,S_warneri,Staphylococcus warneri,20,1,0,95.0,plus,1649380,1649399,S_warneri|NZ_CP032159.1
+Sanger_F_256-275,S_aureus,Staphylococcus aureus,20,1,0,95.0,plus,1101857,1101876,S_aureus|NC_007795.1
+Sanger_F_256-275,S_capitis,Staphylococcus capitis (positive control),20,0,0,100.0,minus,1640252,1640233,S_capitis|NZ_CP145258.1
+Sanger_F_256-275,S_caprae,Staphylococcus caprae,20,1,0,95.0,minus,1788916,1788897,S_caprae|NZ_AP018587.1
+Sanger_F_256-275,S_epidermidis,Staphylococcus epidermidis,20,5,0,75.0,plus,1075992,1076011,S_epidermidis|NZ_CP035288.1
+Sanger_F_256-275,S_haemolyticus,Staphylococcus haemolyticus,20,1,0,95.0,minus,1696307,1696288,S_haemolyticus|NZ_CP035291.1
+Sanger_F_256-275,S_hominis,Staphylococcus hominis,20,1,0,95.0,minus,149987,149968,S_hominis|NZ_CP033732.1
+Sanger_F_256-275,S_lugdunensis,Staphylococcus lugdunensis,20,1,0,95.0,minus,617971,617952,S_lugdunensis|NZ_CP014022.1
+Sanger_F_256-275,S_saprophyticus,Staphylococcus saprophyticus,20,0,0,100.0,minus,1655897,1655878,S_saprophyticus|NC_007350.1
+Sanger_F_256-275,S_warneri,Staphylococcus warneri,20,2,0,90.0,minus,1649561,1649542,S_warneri|NZ_CP032159.1
+Sanger_R_569-588,S_aureus,Staphylococcus aureus,20,1,0,95.0,minus,1102189,1102170,S_aureus|NC_007795.1
+Sanger_R_569-588,S_capitis,Staphylococcus capitis (positive control),20,0,0,100.0,plus,1639920,1639939,S_capitis|NZ_CP145258.1
+Sanger_R_569-588,S_caprae,Staphylococcus caprae,20,0,0,100.0,plus,1788584,1788603,S_caprae|NZ_AP018587.1
+Sanger_R_569-588,S_epidermidis,Staphylococcus epidermidis,20,0,0,100.0,plus,1721962,1721981,S_epidermidis|NZ_CP035288.1
+Sanger_R_569-588,S_haemolyticus,Staphylococcus haemolyticus,20,1,0,95.0,plus,1695975,1695994,S_haemolyticus|NZ_CP035291.1
+Sanger_R_569-588,S_hominis,Staphylococcus hominis,20,1,0,95.0,plus,149655,149674,S_hominis|NZ_CP033732.1
+Sanger_R_569-588,S_lugdunensis,Staphylococcus lugdunensis,20,0,0,100.0,plus,617639,617658,S_lugdunensis|NZ_CP014022.1
+Sanger_R_569-588,S_saprophyticus,Staphylococcus saprophyticus,20,2,0,90.0,plus,1655565,1655584,S_saprophyticus|NC_007350.1
+Sanger_R_569-588,S_warneri,Staphylococcus warneri,20,0,0,100.0,plus,1649229,1649248,S_warneri|NZ_CP032159.1

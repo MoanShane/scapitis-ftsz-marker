@@ -1,0 +1,10 @@
+species,genome_tag,identity_pct,alignment_bp,query_cover_pct,base_at_390,base_at_402,reads_marker_pair,subject_seq_id,strand
+Staphylococcus capitis,S_capitis,99.6,1188,100%,C,C,no,S_capitis|NZ_CP145258.1,minus
+Staphylococcus caprae,S_caprae,90.0,1188,100%,T,T,no,S_caprae|NZ_AP018587.1,minus
+Staphylococcus epidermidis,S_epidermidis,86.6,1188,100%,T,T,no,S_epidermidis|NZ_CP035288.1,minus
+Staphylococcus haemolyticus,S_haemolyticus,86.4,1189,100%,T,T,no,S_haemolyticus|NZ_CP035291.1,minus
+Staphylococcus hominis,S_hominis,86.3,1189,100%,T,T,no,S_hominis|NZ_CP033732.1,minus
+Staphylococcus warneri,S_warneri,86.1,1188,100%,T,T,no,S_warneri|NZ_CP032159.1,minus
+Staphylococcus saprophyticus,S_saprophyticus,85.4,1195,101%,T,T,no,S_saprophyticus|NC_007350.1,minus
+Staphylococcus aureus,S_aureus,84.7,1188,100%,T,T,no,S_aureus|NC_007795.1,plus
+Staphylococcus lugdunensis,S_lugdunensis,84.6,1200,101%,T,T,no,S_lugdunensis|NZ_CP014022.1,minus
