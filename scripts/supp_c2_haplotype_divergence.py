@@ -280,6 +280,36 @@ print()
 print("   H02 is the one that matters: it is the second commonest haplotype in the")
 print("   collection and its representative is DSM20326, the subsp. capitis type strain.")
 print("   A T at position 390 is therefore not rare and not lineage-specific on its own.")
+# ------------------------------- the two genomes whose subspecies the paper already names
+# The manuscript names two: DSM20326, the type strain of subsp. capitis, which entered
+# as the discovery outgroup; and GCF_040737765.1 (isolate Sc1365670), the 23S reference
+# copy, which Wan et al. [25] label subsp. urealyticus. Neither label is in the deposited
+# metadata, so both are read from the manuscript, but which group each falls in is
+# computed here.
+print()
+print("== the two genomes whose subspecies is already named in the manuscript ==")
+NAMED = [("DSM20326", "capitis", "type strain of subsp. capitis, discovery outgroup"),
+         ("GCF_040737765.1", "urealyticus", "isolate Sc1365670, the 23S reference copy [25]")]
+expect = {"capitis": "divergent", "urealyticus": "main"}
+agree = []
+for gid, sub, why in NAMED:
+    h = g2h.get(gid)
+    if h is None:
+        print("   %-18s not among the 902 genomes with a called ftsZ CDS" % gid)
+        continue
+    nd01 = len(diffs(haps["H01"]["seq"], haps[h]["seq"]))
+    grp = "divergent" if nd01 >= 30 else "main"
+    ok = grp == expect[sub]
+    agree.append(ok)
+    print("   %-18s subsp. %-12s %s" % (gid, sub, why))
+    print("      haplotype %s, %d nt from H01, %s group, %s at 390, %s at 402"
+          % (h, nd01, grp, haps[h]["seq"][389], haps[h]["seq"][401]))
+    print("      expected %s group under the subspecies hypothesis: %s"
+          % (expect[sub], "YES" if ok else "NO"))
+if agree and all(agree):
+    print("   Both named genomes fall on the expected side. That is two anchors, not a test,")
+    print("   but it is what the deposited data can say without NCBI.")
+
 print()
 print("Still outstanding for C2: the subspecies of each genome is not in the deposited")
 print("metadata. See results/supplementary/C2_subspecies_instructions.md.")

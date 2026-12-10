@@ -32,10 +32,16 @@ else in this study, where the two marker sites are 390 and 402.
 
 Open <https://www.ncbi.nlm.nih.gov/tools/primer-blast/>. Do this once per primer pair.
 
-1. **Primer parameters.** Paste the forward sequence into *Primer Forward* and the
-   reverse into *Primer Reverse*. Leave the template boxes empty: with both primers
-   given, Primer-BLAST runs in specificity-check mode and designs nothing.
-2. **Primer Pair Specificity Checking Parameters** — this is the section that matters.
+1. **PCR template.** Paste the marker haplotype's coding sequence as the template, in
+   FASTA, so that the on-target block of the result has something to report and the
+   product length can be checked. It is haplotype H04 of
+   `results/ftsZ_CDS_haplotypes_31.fasta`, 1,188 bp. A run with primers and no template
+   is accepted in specificity-check mode, but it gives no on-target block, which makes
+   the output harder to read and easy to mistake for a failed search.
+2. **Primer parameters.** Paste the forward sequence into *Primer Forward* and the
+   reverse into *Primer Reverse*. With both given, Primer-BLAST designs nothing and only
+   checks the pair.
+3. **Primer Pair Specificity Checking Parameters** — this is the section that matters.
    - *Search mode*: **User guided**.
    - *Database*: **Refseq representative genomes**. (`nr` is slower and dominated by
      redundant *S. aureus* entries; the representative-genome set gives one genome per
@@ -47,10 +53,23 @@ Open <https://www.ncbi.nlm.nih.gov/tools/primer-blast/>. Do this once per primer
      target, and **2** mismatches within the last 5 bp at the 3' end. Leave
      *Ignore targets that have 6 or more mismatches to the primer* at its default.
    - *Max target amplicon size*: 1000.
-3. Run it, then run it a second time with *Organism* set to **Bacteria (taxid:2)** and
-   *Exclusion* set to `Staphylococcus capitis (taxid:29388)`. That second run is the one
-   that catches an unintended product outside the genus.
-4. **Read the result as follows.**
+4. **Do not run it against Bacteria (taxid:2).** Two reasons. The *Exclusion* box of
+   this form is not an organism filter: its options are *Exclude predicted Refseq
+   transcripts (XM/XR)* and *Exclude uncultured/environmental sample sequences*, so an
+   organism name typed there does nothing. And NCBI's own advice is that searching all
+   organisms is much slower; against the representative-genome set the whole-domain
+   search does not come back. To exclude a taxon, use the *Entrez query* box, which
+   takes ordinary Entrez syntax, for example `NOT "Staphylococcus capitis"[Organism]`.
+   It is rarely needed, because the result already separates the on-target products from
+   the unintended ones and names the species of each.
+
+   If a search wider than the genus is wanted, step out one rank at a time rather than
+   to the whole domain: **Staphylococcaceae (taxid:90964)**, then **Bacillales
+   (taxid:1385)**. Bacillales is about the practical ceiling of this form. Beyond that,
+   use route B below, or take the whole amplicon rather than the primers and run an
+   ordinary megablast of it against `nt` with no organism restriction, which answers a
+   related question: which species carry a near-identical copy of this region.
+5. **Read the result as follows.**
    - The expected block is the *S. capitis* products. Check the product length matches
      the table above.
    - Anything under "Products on potentially unintended templates" is a hit to report.
@@ -62,11 +81,18 @@ Open <https://www.ncbi.nlm.nih.gov/tools/primer-blast/>. Do this once per primer
      on a mixed culture or a direct specimen without a sequencing or melt readout. Say
      that in the Methods rather than dropping the primer: the Sanger pair is read by
      sequencing anyway, so a congeneric amplicon is detected rather than mistaken.
-5. Save the result page (*Download* at the top right gives a text file) into
+6. Save the result page (*Download* at the top right gives a text file) into
    Box `11_manuscipt/` so the numbers can be transcribed into Table S6 without rerunning.
 
-Expect ~2-10 minutes per run. The site sometimes answers "Your search is still running";
-leave the tab open rather than resubmitting, because a resubmission starts a new job.
+Expect ~2-10 minutes per run at genus level. The site sometimes answers "Your search is
+still running"; leave the tab open rather than resubmitting, because a resubmission
+starts a new job.
+
+Two outcomes read very differently and are easy to confuse. **"No primer pairs were
+found"** or a blank page means the search did not run as intended: check the template,
+the organism and the database. A result page that shows the on-target products and then
+says nothing under unintended templates means the search ran and found nothing to
+report, which is the clean answer.
 
 ---
 
@@ -121,9 +147,9 @@ and the specificity check:
 > hairpin, self-dimer and heterodimer free energies were evaluated for all candidate
 > pairs (Table S6c); pairs designed de novo under the constraint that both primers lie
 > within fully conserved windows are given in Table S6d. In silico specificity was
-> checked against [the RefSeq representative genome set restricted to *Staphylococcus*
-> (taxid:1279) / nine staphylococcal reference genomes] with Primer-BLAST [and local
-> blastn 2.x, `-task blastn-short`].
+> checked with Primer-BLAST against the RefSeq representative genome set restricted to
+> *Staphylococcus* (taxid:1279) [and with local blastn 2.x, `-task blastn-short`,
+> against nine staphylococcal reference genomes].
 
 And one sentence in Limitations if any congeneric product appears, or if none does:
 
