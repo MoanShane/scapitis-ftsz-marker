@@ -1,5 +1,12 @@
 # C2: what the deposited data already answers, and the one step that needs NCBI
 
+> **Done, 10 December 2026.** The organism names were retrieved for all 902 genomes. The
+> result and what it means are in `C2_subspecies_results.md`; in short, 31 genomes carry
+> a subspecies designation, they agree with the grouping 27 times in 31, and 21 of the 31
+> come from one submission, within which they agree completely and outside which they do
+> not. So the designations cannot test the explanation. The bracketed Limitations sentence
+> below has been resolved in favour of the second alternative, with the counts added.
+
 C2 asked why four other *ftsZ* haplotypes also read T at CDS position 390, and whether
 the subspecies of each genome explains it. Most of that is now answered from repository
 files alone by `scripts/supp_c2_haplotype_divergence.py`, which writes
