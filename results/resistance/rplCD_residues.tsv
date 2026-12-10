@@ -1,0 +1,922 @@
+id	collection	st	cgmlst_cluster	dist_to_LNZR1	rplC_status	rplC_residues	rplD_status	rplD_residues
+DRR015840	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+DRR166539	Discovery	3	Basal	404	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR2856280	Discovery	1	A	737	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR2856281	Discovery	1	A	735	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR2856282	Discovery	1	A	738	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219411	Discovery	1	A	773	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219480	Discovery	1	A	792	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219563	Discovery	13	Basal	1331	pident=98.636;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+ERR3219566	Discovery	13	Basal	1331	pident=98.636;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+ERR3219574	Discovery	1	A	794	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219576	Discovery	4	C	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219579	Discovery	4	C	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219583	Discovery	2	F	1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219587	Discovery	22	F	1401	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219605	Discovery	3	B	863	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219608	Discovery	20	A	784	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219610	Discovery	20	A	784	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219619	Discovery	2	F	1387	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219698	Discovery	3	B	867	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219705	Discovery	9	Basal	827	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3219898	Discovery	1	A	785	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378678	Discovery	4	C	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378680	Discovery	4	C	1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378681	Discovery	2	F	1410	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378683	Discovery	1	A	737	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378684	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378685	Discovery	1	A	740	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378686	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378688	Discovery	80	F	1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378689	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378690	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378691	Discovery	3	B	790	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378692	Discovery	1	A	747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378693	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378694	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378695	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378696	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378697	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378700	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378701	Discovery	3	B	868	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378702	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378704	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378705	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378706	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378707	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378708	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378712	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378713	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378714	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378716	Discovery	2	F	1421	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378717	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378718	Discovery	1	A	703	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378719	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=93.237;len=207	158:D->N*;188:S->S
+ERR3378720	Discovery	2	F	1405	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378721	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378722	Discovery	4	C	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378723	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378725	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378726	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378728	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378729	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3378730	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719179	Discovery	3	B	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+ERR3719180	Discovery	7	D	1366	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719181	Discovery	1	A	745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719182	Discovery	1	A	737	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719183	Discovery	1	A	735	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719184	Discovery	1	A	737	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719185	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719186	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719187	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719188	Discovery	7	D	1367	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719190	Discovery	2	F	1410	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719191	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719192	Discovery	2	F	1411	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719193	Discovery	7	D	1340	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719194	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719196	Discovery	3	B	765	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+ERR3719197	Discovery	1	A	772	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719198	Discovery	1	A	770	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719199	Discovery	2	F	1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719200	Discovery	80	F	1400	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719202	Discovery	2	F	1410	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719203	Discovery	2	F	1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719204	Discovery	2	F	1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719205	Discovery	3	B	767	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+ERR3719207	Discovery	2	F	1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719208	Discovery	2	F	1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719210	Discovery	2	F	1411	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719211	Discovery	12	Basal	629	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719217	Discovery	3	B	859	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719218	Discovery	3	B	859	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719219	Discovery	1	A	775	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719220	Discovery	1	A	771	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719221	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719222	Discovery	3	B	799	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719223	Discovery	12	Basal	633	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719224	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719225	Discovery	4	C	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719226	Discovery	4	C	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719227	Discovery	4	C	1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719228	Discovery	4	C	1351	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719229	Discovery	4	C	1346	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719230	Discovery	1	A	781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719231	Discovery	4	C	1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719232	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719233	Discovery	1	A	782	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR3719234	Discovery	1	A	738	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR4014820	Discovery	1	A	769	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+ERR4015099	Discovery	4	C	1367	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_000174135.1	Discovery	16	Basal	1268	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_000183705.1	Discovery	80	F	1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_000221525.2	Discovery	16	Basal	1264	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_000263775.1	Discovery	2	F	1421	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_000712995.1	Discovery	6	L	0	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001028645.1	Discovery	7	D	1359	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001060815.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001062085.1	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001063695.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001064095.1	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001065245.1	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001065645.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001066795.1	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001069155.1	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001069195.1	Discovery	1	Basal	740	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001069765.1	Discovery	1	A	780	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001070105.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001071095.1	Discovery	2	F	1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001073365.1	Discovery	3	B	887	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001073565.1	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001073605.1	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001073715.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001073835.1	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001073915.1	Discovery	1	A	747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001074775.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001074935.1	Discovery	2	F	1373	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_001201015.1	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001215085.1	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001220005.1	Discovery	1	A	766	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001220605.1	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001458675.1	Discovery	4	C	1111	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001471555.2	Discovery	1	A	741	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001650395.1	Discovery	3	B	855	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001650475.1	Discovery	2	F	1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001651285.1	Discovery	18	Basal	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_001651335.1	Discovery	18	Basal	1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_002276515.1	Discovery	2	F	1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_002276735.1	Discovery	3	B	866	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_002356175.1	Discovery	3	B	639	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_002591175.1	Discovery	21	Basal	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_002901925.1	Discovery	4	C	1357	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_002902325.1	Discovery	2	F	1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003039855.1	Discovery	5	E	1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003039875.1	Discovery	5	E	1373	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_003039895.1	Discovery	5	E	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040535.1	Discovery	38	E	1290	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040555.1	Discovery	5	E	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_003040575.1	Discovery	5	E	1368	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040595.1	Discovery	5	E	1377	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040615.1	Discovery	5	E	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040635.1	Discovery	5	E	1372	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040655.1	Discovery	5	E	1372	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003040675.1	Discovery	5	E	1334	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003041035.1	Discovery	5	E	1357	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003041055.1	Discovery	5	E	1371	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003041075.1	Discovery	5	E	1372	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003241305.1	Discovery	2	F	1281	pident=91.250;len=160	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_003578355.1	Discovery	5	E	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003578385.1	Discovery	5	E	1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003578405.1	Discovery	5	E	1373	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003578415.1	Discovery	5	E	1345	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003578595.1	Discovery	5	E	1376	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003578625.1	Discovery	5	E	1375	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003579065.1	Discovery	5	E	1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003579085.1	Discovery	5	E	1351	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003857115.1	Discovery	1	A	782	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_003857145.1	Discovery	32	Basal	805	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_006540355.1	Discovery	39	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007667925.1	Discovery	1	A	790	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007667965.1	Discovery	1	A	793	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007667995.1	Discovery	1	A	793	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007668005.1	Discovery	1	A	791	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007672395.1	Discovery	80	F	1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007672495.1	Discovery	31	Basal	1376	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_007677445.1	Discovery	4	C	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_009663495.1	Discovery	3	B	871	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926605.1	Discovery	6	L	18	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926635.1	Discovery	6	L	23	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926645.1	Discovery	6	L	23	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926665.1	Discovery	6	L	23	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926705.1	Discovery	6	L	25	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926715.1	Discovery	6	L	12	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926735.1	Discovery	6	L	18	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926745.1	Discovery	6	L	16	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926825.1	Discovery	3	Basal	405	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926835.1	Discovery	6	L	9	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926845.1	Discovery	4	C	1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926855.1	Discovery	6	L	8	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926865.1	Discovery	6	L	8	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926925.1	Discovery	6	L	21	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926945.1	Discovery	6	L	10	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926955.1	Discovery	6	L	15	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_012926965.1	Discovery	6	L	5	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012926975.1	Discovery	6	L	14	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012927025.1	Discovery	6	L	9	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_012927055.1	Discovery	6	L	13	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_013267675.1	Discovery	80	F	1418	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_013415405.1	Discovery	1	A	787	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_014266065.1	Discovery	2	F	1416	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_014266085.1	Discovery	2	F	1375	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_014266465.1	Discovery	3	B	789	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_014266475.1	Discovery	2	F	1406	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_014266725.1	Discovery	2	F	1406	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_014267235.1	Discovery	2	F	1416	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_014436645.1	Discovery	3	B	868	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_014635765.1	Discovery	2	F	1420	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015070475.1	Discovery	3	B	860	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015234665.1	Discovery	1	A	787	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015243435.1	Discovery	3	B	875	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015273915.1	Discovery	1	A	774	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015273955.1	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015273975.1	Discovery	1	A	774	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015273985.1	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015273995.1	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015274025.1	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015274055.1	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015274095.1	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015274115.1	Discovery	14	Basal	1373	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_015274185.1	Discovery	14	Basal	1373	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCA_015645195.1	Discovery	33	Basal	532	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015645205.1	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015645265.1	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_015669425.1	Discovery	3	B	864	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_017167155.1	Discovery	10	Basal	964	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_017167295.1	Discovery	1	A	777	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_017315425.1	Discovery	2	F	1421	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_017315685.1	Discovery	2	F	1418	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_017849765.1	Discovery	23	F	1410	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->N*;188:S->S
+GCA_017849905.1	Discovery	1	A	736	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_017849935.1	Discovery	80	F	1411	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_018407735.1	Discovery	2	F	1403	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_018407745.1	Discovery	19	Basal	1173	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_018407905.1	Discovery	37	Basal	647	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCA_900068995.1	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_027664685.1	External	80		1410	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_029917325.1	External	42		1375	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029917375.1	External	42		1375	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029918385.1	External	42		1374	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029918685.1	External	3		864	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029918985.1	External	3		866	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029924965.1	External	3		869	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029924985.1	External	3		870	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029925065.1	External	42		1373	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029925075.1	External	42		1372	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029925625.1	External	1		768	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029926435.1	External	42		1375	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029926445.1	External	42		1375	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029926485.1	External	42		1374	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029926805.1	External			865	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029927345.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029927385.1	External	1		766	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029927405.1	External	1		766	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029927425.1	External	1		766	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029928775.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029928945.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029928965.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_029928985.1	External	1		766	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_030218245.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625035.1	External	6		24	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625055.1	External	6		20	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625075.1	External	6		12	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625085.1	External	6		19	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625115.1	External	6		10	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625135.1	External	6		10	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031625195.1	External	6		14	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031630835.1	External	3		870	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031630915.1	External	17		1124	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031631015.1	External	4		1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727675.1	External	2		1416	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727775.1	External	2		1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727795.1	External	3		865	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727895.1	External	80		1408	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727905.1	External			768	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727975.1	External	80		1416	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031727995.1	External	3		808	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031728615.1	External	3		863	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732555.1	External	1		772	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732575.1	External	3		879	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732595.1	External	80		1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732615.1	External	2		1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732635.1	External	44		1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732655.1	External	9		728	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732675.1	External	3		863	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732695.1	External	2		1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732715.1	External	3		888	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_031732735.1	External	3		877	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_031732775.1	External	2		1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_034427945.1	External	3		868	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_035779635.1	External	16		1270	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_036282965.1	External	6		10	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_036282985.1	External	1		773	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_036419755.1	External	3		865	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_036420095.1	External	2		1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_036420115.1	External	1		770	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_036884305.1	External	21		760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037145935.1	External	2		1411	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037195425.1	External	7		1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037417435.1	External	7		1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037699545.1	External	3		860	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037699585.1	External	80		1418	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037699645.1	External	2		1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037699705.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037699775.1	External	50		1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037699885.1	External	3		859	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037784285.1	External	80		1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037784355.1	External	4		1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_037938205.1	External	17		1121	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039547355.1	External	1		786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039640675.1	External	6		20	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039641285.1	External	6		7	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039668405.1	External	6		23	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039732995.1	External	6		12	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039733025.1	External	46		50	pident=99.091;len=220	148:H->H;152:G->G;154:V->L*;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039733035.1	External	6		23	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748315.1	External	6		25	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748335.1	External	6		14	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748355.1	External	6		27	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748375.1	External	6		15	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748395.1	External	6		26	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748415.1	External	6		24	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748425.1	External	6		29	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748455.1	External	6		25	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_039748475.1	External	6		22	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->T*;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040365115.1	External	2		1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->N*;188:S->S
+GCF_040719485.1	External	4		1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_040736045.3	External	1		775	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736555.3	External	7		1357	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736585.2	External	4		1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736635.1	External	3		776	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736665.1	External	60		1136	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736715.3	External	1		742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736725.3	External	1		759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736795.2	External	4		1358	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736805.1	External	4		1360	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736815.1	External	1		781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736845.1	External	1		765	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040736935.1	External	1		764	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040737085.1	External	10		961	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040737135.1	External	2		1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040737765.1	External	59		842	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040738415.3	External			1337	pident=98.182;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_040738865.1	External	12		641	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040739095.1	External	1		759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040739205.1	External	1		762	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040739255.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040739365.1	External	4		1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040739495.1	Discovery	2			pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947285.1	External	4		1367	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947305.1	External	4		1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947345.1	External	4		1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947365.1	External	4		1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947385.1	External	4		1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947405.1	External	4		1366	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947425.1	External	4		1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947445.1	External	4		1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947485.1	External	4		1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_040947505.1	External	2		1408	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_040947705.1	External	51		1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_041224105.1	External	7		1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_041432615.1	External	3		820	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_041432715.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_042900275.1	External	55		1338	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_042900985.1	External	55		1337	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044472905.1	External	48		790	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044542415.1	External	57		1399	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044542445.1	External	80		1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044542475.1	External	57		1400	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044548265.1	External	56		1404	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044753785.1	External	2		1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044756465.1	External	2		1411	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044901525.1	External	2		1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_044901995.1	External	2		1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_045501195.1	External	1		750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501235.1	External	1		746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501255.1	External	1		746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501275.1	External	2		1406	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501315.1	External	1		749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501335.1	External	1		749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501415.1	External	1		746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501455.1	External	1		747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_045501495.1	External	1		751	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_047658115.1	External			1409	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041545.1	External	1		743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041565.1	External	33		514	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041605.1	External	1		740	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041625.1	External	1		747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041645.1	External	1		744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041665.1	External	33		540	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041685.1	External	33		539	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041705.1	External	33		542	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041725.1	External	33		542	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041745.1	External	33		538	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041765.1	External	33		540	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041785.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041805.1	External	1		746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041825.1	External	33		541	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041845.1	External	33		536	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041865.1	External	33		541	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041885.1	External	33		536	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041905.1	External	33		540	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041925.1	External	33		534	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041945.1	External	33		539	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041965.1	External	33		540	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050041985.1	External	1		749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042005.1	External	33		539	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042025.1	External	33		535	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042045.1	External	33		536	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042065.1	External	33		534	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042085.1	External	33		536	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042105.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042125.1	External	1		781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042145.1	External	1		742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042165.1	External	33		529	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042185.1	External	33		529	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042205.1	External	1		742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042225.1	External	3		661	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042245.1	External	33		529	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042265.1	External	33		530	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042285.1	External	33		530	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042305.1	External	3		869	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042325.1	External	33		530	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042345.1	External	33		528	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042365.1	External	33		529	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042385.1	External	33		527	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042405.1	External			528	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042425.1	External	33		526	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042445.1	External	33		523	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042465.1	External	33		525	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042485.1	External	33		539	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042505.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042525.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042545.1	External	1		708	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042565.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042585.1	External	33		540	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042605.1	External	1		746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042625.1	External	33		537	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042645.1	External	33		537	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042665.1	External	33		538	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042685.1	External	33		536	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042705.1	External	1		744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050042725.1	External	1		745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043835.1	External	33		533	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043855.1	External	1		744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043875.1	External	33		533	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043895.1	External	1		746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043915.1	External	33		534	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043935.1	External	33		533	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043975.1	External	33		533	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050043995.1	External	33		532	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044015.1	External	33		528	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044035.1	External	33		529	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044055.1	External	33		528	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044075.1	External	33		531	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044095.1	External	33		527	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044115.1	External	33		528	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044135.1	External	33		524	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044155.1	External	33		528	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044175.1	External	33		525	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044195.1	External	33		523	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050044215.1	External	33		525	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050059935.1	External	10		958	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050268145.1	External	2		1402	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050270735.1	External			1360	pident=99.000;len=100	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050270955.1	External	2		1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050271115.1	External			1331	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050271135.1	External	7		1357	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050272055.1	External			1302	pident=99.306;len=144		pident=100.000;len=207	158:D->D;188:S->S
+GCF_050272955.1	External			1401	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050274155.1	External	7		1357	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050274195.1	External	80		1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050275815.1	External	10		970	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050280945.1	External	2		1388	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_050916415.1	External	72		1371	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_051235565.1	External	1		774	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053620755.1	External	4		1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621015.1	External	2		1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621035.1	External	2		1414	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621075.1	External			1404	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621215.1	External	2		1422	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621275.1	External	4		1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621755.1	External			1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053621775.1	External	2		1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053622075.1	External	2		1416	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053622115.1	External			1405	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053623255.1	External	2		1399	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053623315.1	External	3		878	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053623595.1	External	2		1398	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053624095.1	External	80		1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053624195.1	External	4		1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053624255.1	External	80		1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053624295.1	External			1404	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053624875.1	External	2		1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053625315.1	External	2		1399	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053625635.1	External	3		826	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053626115.1	External	3		788	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_053626435.1	External	80		1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053626555.1	External	2		1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053626775.1	External	2		1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_053626975.1	External	2		1414	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054461235.1	External			823	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054491615.1	External	10		964	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054491635.1	External	2		1406	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054491645.1	External	1		788	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054634435.1	External	5		1374	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054634455.1	External	5		1374	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054634715.1	External	5		1374	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054792995.1	External	4		1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054793015.1	External	4		1363	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054793035.1	External	4		1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054793055.1	External	1		781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054793065.1	External	1		709	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054793095.1	External	1		781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_054795765.1	External	1		724	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_055567135.1	External			1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_055587385.1	External	2		1415	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_055587405.1	External	2		1416	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_056154065.1	External	1		743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_056352615.1	External	10		969	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_056352635.1	External	3		866	pident=98.113;len=159	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_056352695.1	External	7		1366	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_056354015.1	External	3		872	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_056640615.1	External	7		1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_057502055.1	External	1		786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->V*;188:S->S
+GCF_057531155.1	External	3		881	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_057584935.1	External			798	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_057584945.1	External			798	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_058177125.1	External			787	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_058182065.1	External			1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_965118985.1	External	1		779	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_982707405.1	External	3		792	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_982714365.1	External	2		1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_982715845.1	External	2		1408	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_982721455.1	External			1389	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+GCF_982727745.1	External	2		1409	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_982757195.1	External	2		1396	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+GCF_982758565.1	External	2		1410	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR12762905	Discovery	2	F	1405	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR12875637	Discovery	11	Basal	1194	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741964	Discovery	3	B	870	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741965	Discovery	2	F	1411	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741966	Discovery	1	A	744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7741967	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741968	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741969	Discovery	80	F	1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741970	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741971	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741972	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741973	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741974	Discovery	1	A	778	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741975	Discovery	1	A	784	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741976	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741977	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741978	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741979	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741980	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741981	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741982	Discovery	2	F	1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741983	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741984	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741985	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7741986	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741987	Discovery	2	F	1404	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7741988	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741989	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741990	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741991	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741992	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741993	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741994	Discovery	2	F	1401	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741995	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741996	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741997	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741998	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7741999	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742000	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742001	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742002	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742003	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742004	Discovery	1	A	761	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742005	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742006	Discovery	7	D	1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742007	Discovery	2	F	1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742008	Discovery	80	F	1419	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742009	Discovery	4	C	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742010	Discovery	2	F	1402	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742011	Discovery	2	F	1401	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742012	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742013	Discovery	30	F	1409	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742014	Discovery	80	F	1405	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742015	Discovery	2	F	1411	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742016	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742017	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742018	Discovery	1	A	745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742019	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742020	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742021	Discovery	2	F	1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742022	Discovery	15	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742023	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742024	Discovery	8	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742025	Discovery	1	A	745	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742026	Discovery	4	C	1359	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742027	Discovery	26	B	771	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742028	Discovery	1	A	703	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742029	Discovery	1	A	782	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742030	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742031	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742032	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742033	Discovery	8	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742034	Discovery	1	A	781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742035	Discovery	1	A	788	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742036	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742037	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742038	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742039	Discovery	2	F	1417	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742040	Discovery	2	F	1413	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742041	Discovery	1	A	785	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742042	Discovery	4	C	1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742043	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742044	Discovery	4	Basal	1289	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742045	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742046	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742047	Discovery	2	F	1415	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742048	Discovery	1	A	785	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742049	Discovery	1	A	791	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742050	Discovery	29	A	780	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742051	Discovery	1	A	742	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742052	Discovery	3	B	862	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742053	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742054	Discovery	1	A	788	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742055	Discovery	1	A	786	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742056	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742057	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742058	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742059	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742060	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742061	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742062	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742063	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742064	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742065	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742066	Discovery	1	A	779	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742067	Discovery	9	Basal	823	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742068	Discovery	2	F	1408	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742069	Discovery	1	A	740	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742070	Discovery	2	F	1415	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742071	Discovery	28	Basal	1335	pident=98.636;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742072	Discovery	1	A	783	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742073	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742074	Discovery	2	F	1410	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742075	Discovery	8	A	747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742076	Discovery	3	B	879	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742077	Discovery	1	A	789	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742078	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742079	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742080	Discovery	27	Basal	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7742081	Discovery	1	A	781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742082	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742083	Discovery	2	F	1412	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742084	Discovery	9	Basal	674	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7742085	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7771803	Discovery	2	F	1420	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939031	Discovery	1	A	731	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939032	Discovery	1		729	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939033	Discovery	1	A	730	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939034	Discovery	1		731	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939035	Discovery	1	A	730	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939036	Discovery	1		728	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939037	Discovery	1	A	730	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939038	Discovery	1	A	730	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939039	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939040	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939041	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939042	Discovery	1	A	735	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939043	Discovery	4	C	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939044	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939045	Discovery	3	B	640	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939046	Discovery	1	A	736	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939047	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939048	Discovery	7	D	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939049	Discovery	36	C	1203	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939050	Discovery	4	C	1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939051	Discovery	17	Basal	1123	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939052	Discovery	3	B	648	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939053	Discovery	7	D	1360	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939054	Discovery	4	C	1359	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939055	Discovery	4	C	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939056	Discovery	11	Basal	1195	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939057	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939058	Discovery	3	B	641	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939059	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939060	Discovery	7	D	1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939061	Discovery	1		750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939062	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939063	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939064	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939065	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939066	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939067	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939068	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939069	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939070	Discovery	7	D	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939071	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939072	Discovery	1	A	744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939073	Discovery	1	A	738	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939074	Discovery	7	D	1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939075	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939076	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939077	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939078	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939079	Discovery	1	A	761	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939080	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939081	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939083	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939084	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939085	Discovery	1		756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939086	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939087	Discovery	3	B	878	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939088	Discovery	7	D	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939089	Discovery	1	A	774	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939090	Discovery	25	A	772	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939091	Discovery	1		789	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939092	Discovery	1		798	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939093	Discovery	1	A	793	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939094	Discovery	1	A	793	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939095	Discovery	1	A	773	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7939096	Discovery	1	A	781	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939097	Discovery	1	A	773	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939098	Discovery	1	A	788	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939099	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939100	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939101	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939102	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939103	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939104	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939105	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939106	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939107	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939108	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939109	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939110	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939111	Discovery	1	A	776	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939112	Discovery	1	A	776	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939113	Discovery	1	A	783	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939114	Discovery	7	D	1357	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939115	Discovery	1	A	769	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939116	Discovery	1	A	773	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939117	Discovery	1	A	765	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939118	Discovery	1	A	788	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939119	Discovery	1	A	776	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939120	Discovery	1	A	776	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939121	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939122	Discovery	1	A	748	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939123	Discovery	1	A	744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939124	Discovery	1	A	747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939125	Discovery	1	A	765	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939126	Discovery	1	A	768	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939127	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939128	Discovery	1	A	763	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939129	Discovery	1	A	768	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939130	Discovery	1	A	738	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939131	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939132	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939133	Discovery	1	A	724	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939134	Discovery	1	A	724	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939135	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939136	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939137	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939138	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939139	Discovery	1	A	747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939140	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939141	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939142	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939143	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939144	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939145	Discovery	1	A	747	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939146	Discovery	1	A	746	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939147	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939148	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939149	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939150	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939151	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939152	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939153	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939154	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939155	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939156	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939157	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939158	Discovery	1	A	726	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939159	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939160	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939161	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939162	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939163	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939164	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939165	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939166	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939167	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939168	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939169	Discovery	7	D	1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939170	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939171	Discovery	7	D	1362	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939172	Discovery	10	Basal	971	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939173	Discovery	10	Basal	958	pident=100.000;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939174	Discovery	3	B	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=99.517;len=207	158:D->D;188:S->S
+SRR7939175	Discovery	3	B	649	pident=99.091;len=220	148:H->H;152:G->D*;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939176	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939177	Discovery	4	C	1365	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939178	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939179	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939180	Discovery	1		751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939181	Discovery	1	A	763	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939182	Discovery	1		752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939183	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939184	Discovery	1	A	758	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939185	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939186	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939187	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939188	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939189	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939190	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939191	Discovery	24	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939192	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939193	Discovery	1	A	748	pident=99.091;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939194	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939195	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939196	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939197	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939198	Discovery	1	A	734	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939199	Discovery	1	A	755	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939200	Discovery	1	A	744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939201	Discovery	1	A	724	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939202	Discovery	1	A	724	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939203	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939204	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939205	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939206	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939207	Discovery	3	B	643	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939208	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939209	Discovery	1	A	728	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939210	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939211	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939212	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939213	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939214	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939215	Discovery	1	A	725	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939216	Discovery	1	A	726	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939217	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939218	Discovery	1	A	752	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939219	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939220	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939221	Discovery	1	A	761	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939222	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939223	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939224	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939225	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939226	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939227	Discovery	1	A	767	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939228	Discovery	1	A	738	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939229	Discovery	1	A	735	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939230	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939231	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939232	Discovery	7	D	1361	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939233	Discovery	35	Basal	496	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939234	Discovery	4	C	1364	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939235	Discovery	4		1358	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939236	Discovery	19	Basal	1221	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939237	Discovery	7	D	1368	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939238	Discovery	17	Basal	1129	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939239	Discovery	3	Basal	403	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939240	Discovery	3	B	647	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939241	Discovery	34	Basal	1327	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939242	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939243	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939244	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939245	Discovery	1	A	759	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939246	Discovery	1	A	751	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939247	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939248	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939249	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939250	Discovery	1	A	750	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939251	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939252	Discovery	1	A	757	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939253	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939254	Discovery	1	A	744	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939255	Discovery	1	A	749	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939256	Discovery	1	A	756	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939257	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939258	Discovery	1	A	737	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939259	Discovery	1		733	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939260	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939261	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939262	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939263	Discovery	1	A	754	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939264	Discovery	1	A	753	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939265	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939266	Discovery	3		650	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939267	Discovery	12		626	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939268	Discovery	3		644	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939269	Discovery	3	B	872	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939270	Discovery	4		1360	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939271	Discovery	4	C	1358	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939272	Discovery	7		1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939273	Discovery	7	D	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939274	Discovery	7	D	1355	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939275	Discovery	3	Basal	398	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939276	Discovery	1	A	743	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939277	Discovery	1	A	760	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939278	Discovery	7	D	1356	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR7939279	Discovery	1	A	739	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR8786557	Discovery	80	F	1420	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S
+SRR8786603	Discovery	33		523	pident=99.545;len=220	148:H->H;152:G->G;154:V->V;156:M->M;158:S->S;159:D->D	pident=100.000;len=207	158:D->D;188:S->S

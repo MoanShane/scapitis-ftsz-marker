@@ -1,37 +1,56 @@
-SUPERSEDED — do not submit from this folder.
+Submission package
 
-This package was built on 2026-11-10 for a different target journal (JMII) from
-manuscript v2.0, whose title and table set are no longer current. It is kept
-only as a record. The target journal is now Microbial Genomics, the manuscript
-title is "External validation of single-allele cgMLST markers for the
-linezolid-resistant Staphylococcus capitis L-clone", the supplementary tables
-run S1-S10, and the manuscript now reports ST6 as the primary reference
-standard with the 50-allele distance as a sensitivity analysis. The package
-must be rebuilt from the final text; scripts/package.py generates it.
+Manuscript: External validation of single-allele cgMLST markers for the
+linezolid-resistant Staphylococcus capitis L-clone
+Target journal: Microbial Genomics. Article type: Research Article.
 
-Two statements in the previous version of this file were wrong and are
-corrected here:
+Built by scripts/package.py and scripts/legends.py from the files in results/.
+Every table in the workbook is derived from those files rather than typed in, so
+the workbook and the manuscript cannot drift apart. Rebuild with:
 
-  - It said no IRB approval is required. The study did obtain a formal
-    exemption from full ethical review from the Institutional Review Board of
-    Yuan's General Hospital (YGHIRB-20261116C), and the manuscript reports it.
-  - It described Table 2 as covering "both gold standards". The manuscript uses
-    "reference standard", and the two standards are not co-primary: seven-locus
-    ST6 is primary and the 50-allele distance is a sensitivity analysis.
+    bash run_all.sh
 
-Contents as built on 2026-11-10, against manuscript v2.0:
+Contents
 
-Tables_1-3_and_S1-S3.xlsx   One sheet per table.
-   Table 1   Specificity of the 1,346 candidate targets in discovery, with their external false positives
-   Table 2   ftsZ marker performance, both collections and both reference standards
-   Table 3   Marker-allele carriage among seven-locus ST3 genomes
-   Table S1  Selection of the external genome collection
-   Table S2  External genomes profile-identical to a discovery genome
-   Table S3  The 26 discovery-perfect targets and their external performance
+Tables_1-5_and_S1-S10.xlsx   One sheet per table.
+   Table 1    Specificity of the 1,346 candidate markers in the discovery
+              collection, with their external false positives at two thresholds
+   Table 2    ftsZ marker performance, both collections and both reference
+              standards
+   Table 3    Candidate and perfectly specific allele counts when the identical
+              screen is applied to each sequence type in turn
+   Table 4    Carriage of cfr by group
+   Table 5    23S rRNA domain V genotype at E. coli position 2576
+   Figure 1 source data
+   Table S1   Accessions for all 921 genomes, with BioProject, BioSample,
+              submitter, country, collection year and release year
+   Table S2   The six external genomes profile-identical to a discovery genome
+   Table S3   The 26 discovery-perfect candidate markers
+   Table S4   The 67 external and 51 discovery BioProjects, with the purpose
+              each states in its own NCBI title and description
+   Table S5   SCCmec, mecA, cfr, L3 and L4 residues and the per-copy 23S rRNA
+              genotypes for all 921 genomes
+   Table S6   Candidate priming sites for the 342 bp ftsZ amplicon
+   Table S6b  The conserved windows the primers were taken from
+   Table S7   The three reduced external sets, under both reference standards
+   Table S8   Distances to LNZR-1 on the 273 targets called in all 921 genomes
+   Table S9   The exported cgMLST target list (1,492 targets)
+   Table S10  The exported seven-locus MLST target list (7 targets)
 
-Figure_legends.docx / .md   Legends for Figures 1-3.
+Figure_legends.docx / .md    Legends for Figures 1-4.
+figures/                     Figures 1-4, each as PNG (400 dpi) and PDF.
 
-Note on the table numbering: the current manuscript numbers five main tables
-(the acquired-resistance-gene and 23S rRNA results are Tables 4 and 5), so the
-sheet named Table 3 here is the table the current text also numbers 3, but the
-file name "Tables_1-3" no longer describes the manuscript's main table set.
+Two reference standards, not two co-primary standards: seven-locus ST6 is the
+primary reference standard and the 50-allele distance is a sensitivity analysis.
+
+Ethics. The Institutional Review Board of Yuan's General Hospital determined the
+study to be exempt from Institutional Review Board review under Article 5 of the
+Human Subjects Research Act (protocol YGHIRB-20261116C, certificate issued
+18 November 2026), and the manuscript reports it.
+
+Larger supporting files are not duplicated here. They are in the repository:
+results/resistance/ holds the full AMRFinderPlus output, the per-copy and
+per-genome 23S calls, the E. coli to S. capitis position map, the SCCmec
+summary and the L3/L4 residues; results/schemes/ holds the two exported target
+lists; results/microreact/ holds the three files the interactive view is built
+from; results/tables/ holds the allele and distance tables.

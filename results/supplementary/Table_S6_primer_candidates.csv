@@ -1,0 +1,13 @@
+Amplicon design,Amplicon span (ftsZ coding positions),Amplicon length (bp),Direction,Conserved window,Binding site (ftsZ coding positions),Length (bp),Sequence 5'-3',GC %,"Tm, Wallace estimate (C)",Distance from position 390 (bp),Distance from position 402 (bp)
+Sanger sequencing (recommended),256-597,342,forward,256-278,256-275,20,CGTGAACAAATCGAAGATGC,45,58,115,127
+Sanger sequencing (recommended),256-597,342,forward,256-278,257-276,20,GTGAACAAATCGAAGATGCT,40,56,114,126
+Sanger sequencing (recommended),256-597,342,forward,256-278,258-277,20,TGAACAAATCGAAGATGCTA,35,54,113,125
+Sanger sequencing (recommended),256-597,342,reverse,568-597,568-587,20,CCTTGTACACCTTGACGTAA,45,58,178,166
+Sanger sequencing (recommended),256-597,342,reverse,568-597,569-588,20,ACCTTGTACACCTTGACGTA,45,58,179,167
+Sanger sequencing (recommended),256-597,342,reverse,568-597,570-589,20,TACCTTGTACACCTTGACGT,45,58,180,168
+"Probe, high-resolution melting or allele-specific PCR",352-440,89,forward,352-374,352-371,20,GCTAAAATCGCTAAAGAAAT,30,52,19,31
+"Probe, high-resolution melting or allele-specific PCR",352-440,89,forward,352-374,353-372,20,CTAAAATCGCTAAAGAAATG,30,52,18,30
+"Probe, high-resolution melting or allele-specific PCR",352-440,89,forward,352-374,354-373,20,TAAAATCGCTAAAGAAATGG,30,52,17,29
+"Probe, high-resolution melting or allele-specific PCR",352-440,89,reverse,418-440,418-437,20,TGAGTTTGACGTTTACGTCC,45,58,28,16
+"Probe, high-resolution melting or allele-specific PCR",352-440,89,reverse,418-440,419-438,20,TTGAGTTTGACGTTTACGTC,40,56,29,17
+"Probe, high-resolution melting or allele-specific PCR",352-440,89,reverse,418-440,420-439,20,CTTGAGTTTGACGTTTACGT,40,56,30,18

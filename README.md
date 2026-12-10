@@ -60,10 +60,18 @@ data/        raw inputs (see Provenance below)
 scripts/     analysis scripts, in the order given by run_all.sh
 results/
   ftsZ_CDS_haplotypes_31.fasta   the 31 ftsZ CDS haplotypes, H04 = marker
-  tables/    derived tables, plus the manuscript tables (Tables_1-2_and_S1-S3.xlsx)
-  figures/   Figures 1-4 as PNG and PDF, with their legends
+  tables/      derived tables, the seven-locus allele calls, and the manuscript
+               tables (Tables_1-5_and_S1-S10.xlsx)
+  supplementary/  Supplementary Tables S1-S8 as CSV, the clone-matched
+               comparison and the nearest discovery genome of each external genome
+  resistance/  AMRFinderPlus output, SCCmec summary, L3/L4 residues, per-copy and
+               per-genome 23S rRNA calls, and the E. coli to S. capitis 23S
+               position map
+  schemes/     the exported cgMLST (1,492) and seven-locus (7) target lists,
+               Supplementary Tables S9 and S10
+  figures/     Figures 1-4 as PNG and PDF, with their legends
   microreact/  inputs for the Microreact view
-  package/   an earlier submission package, superseded (see results/package/README.txt)
+  package/     the submission package (see results/package/README.txt)
 run_all.sh   driver that runs the whole analysis in order
 ```
 
@@ -127,19 +135,35 @@ numbering between schemes.
 
 The study analysed only publicly available genome assemblies and sequencing
 reads. No human participants, clinical specimens or patient-identifiable data
-were involved. The Institutional Review Board of Yuan's General Hospital
-granted an exemption from full ethical review (YGHIRB-20261116C).
+were involved. The Institutional Review Board of Yuan's General Hospital,
+Kaohsiung, Taiwan, determined the study to be exempt from Institutional Review
+Board review under Article 5 of the Human Subjects Research Act and the
+Ministry of Health and Welfare's announcement of exempt research categories
+(protocol YGHIRB-20261116C; certificate of exemption issued 18 November 2026).
 
-## Still to be deposited
+## What the repository holds
 
-The repository at present holds the cgMLST screen, the distance tables, the
-*ftsZ* analysis, Figures 1-4 and Tables 1-2 with S1-S3. The following results
-are cited in the manuscript and will be added before submission, when the text
-is final: the seven-locus allele calls, the BioProject and BioSample table, the
-acquired-resistance-gene and per-copy 23S rRNA results, the SCC*mec* and
-ribosomal protein L3/L4 calls, the clone-matched comparison, the recomputation
-of distances on the targets called in all 921 genomes, and Supplementary
-Tables S4-S10.
+Everything the manuscript's Data Summary cites is here: the cgMLST screen, the
+cgMLST and seven-locus allele calls for all 921 genomes, the derived distance
+tables, the *ftsZ* coding sequences and their haplotype-to-allele mapping, the
+NCBI BioProject and BioSample table, the acquired-resistance-gene screen with
+the full AMRFinderPlus output, the per-copy 23S rRNA calls with the *E. coli* to
+*S. capitis* position map, the SCC*mec* and ribosomal protein L3/L4 calls, the
+clone-matched comparison, the recomputation of distances on the 273 targets
+called in all 921 genomes, Figures 1-4, Tables 1-5 and Supplementary
+Tables S1-S10.
+
+Allele sequences themselves are not here. They are curated and distributed by
+Ridom within MBioSEQ Ridom Typer and are available to licensed users of the
+scheme; only the allele calls for the genomes analysed here are included. The
+marker haplotype is released in full as H04 of
+`results/ftsZ_CDS_haplotypes_31.fasta`.
+
+Two files are not reproducible by `run_all.sh` because they were produced on a
+separate virtual machine from the assemblies themselves: the AMRFinderPlus
+output and the 23S rRNA, SCC*mec* and L3/L4 calls in `results/resistance/`. They
+are deposited as produced, and every table derived from them is regenerated
+here by `scripts/supp_s5_resistance.py`.
 
 ## License
 

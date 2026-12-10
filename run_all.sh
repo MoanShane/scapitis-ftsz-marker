@@ -8,7 +8,7 @@ C=data/wang2022_cgmlst_clusters_602.csv    # published cluster labels (602 genom
 F=data/ftsZ_CDS_all.fasta                  # extracted ftsZ coding sequences
 A=results/tables/ftsz_allele_assignments.csv
 
-mkdir -p results/tables results/figures
+mkdir -p results/tables results/figures results/supplementary
 
 echo "== 1. discovery screen of all 1,492 targets"
 python3 scripts/scan1492.py        "$X" "$C"
@@ -56,10 +56,21 @@ python3 scripts/fig4.py
 echo "== 12. interactive view (Microreact inputs)"
 python3 scripts/microreact.py        "$X" "$M" "$C"
 
-echo "== 13. tables, legends and submission package"
-python3 scripts/legends.py
+echo "== 13. seven-locus allele calls and the accession table"
+python3 scripts/supp_mlst_calls.py "$X" "$M"
 python3 scripts/table_s1.py        "$X" "$M" "$C"
+
+echo "== 14. supplementary tables S1-S8 and the clone-matched comparison"
+python3 scripts/supp_s1_s4_metadata.py
+python3 scripts/supp_s5_resistance.py
+python3 scripts/supp_s6_primers.py
+python3 scripts/supp_s7_s8.py      "$X" "$M"
+python3 scripts/supp_s2_s3.py
+python3 scripts/supp_clone_matched.py "$X" "$M" "$C"
+
+echo "== 15. submission package, then the legends and the package README"
 python3 scripts/package.py
+python3 scripts/legends.py
 
 echo
 echo "Done. Outputs are in results/."

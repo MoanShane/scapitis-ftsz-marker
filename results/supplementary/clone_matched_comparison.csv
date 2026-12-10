@@ -1,0 +1,16 @@
+Collection,Group,Genomes in group,Candidate markers,Perfectly specific candidates,Candidates with at most 1 false positive,Note
+Discovery,Cluster L (the lineage),19,1346,26,31,
+Discovery,ST1,369,107,0,0,
+Discovery,ST2,48,52,0,0,
+Discovery,ST3,36,176,2,26,
+Discovery,ST4,33,327,1,4,
+Discovery,ST5,21,467,31,322,
+Discovery,ST6,19,1346,26,31,
+Discovery,ST7,19,908,45,68,
+External,ST6 (the lineage),22,1338,2,35,
+External,ST1,55,581,0,0,
+External,ST33,55,1280,11,17,
+External,ST2,46,69,0,0,
+External,ST3,27,236,0,5,
+External,ST4,22,771,61,63,
+External,ST33 subsampled to 22,22,,0 (median of 300 draws; range 0-0),,the remaining 33 genomes of the same clone stay in the comparison set

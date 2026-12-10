@@ -1,0 +1,7 @@
+External genome,Seven-locus MLST ST,Identical to,Why the accession filters missed it
+GCF_040736585.2,4,SRR7939170,"SRA run, no assembly accession to compare"
+GCF_040736935.1,1,SRR7939128,"SRA run, no assembly accession to compare"
+GCF_050042105.1,1,GCA_015645265.1,"Assembly, but a different accession stem"
+GCF_050042725.1,1,GCA_015645205.1,"Assembly, but a different accession stem"
+GCF_050044135.1,33,SRR8786603,"SRA run, no assembly accession to compare"
+GCF_054792995.1,4,DRR015840,"SRA run, no assembly accession to compare"

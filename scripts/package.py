@@ -1,86 +1,299 @@
-import os, shutil, pandas as pd
+"""Build the submission package: the tables workbook and a copy of the figures.
+
+Every main table is derived here from the repository's own result files rather
+than typed in, so the workbook and the manuscript cannot drift apart. Run after
+the supplementary-table scripts; scripts/legends.py adds the figure legends and
+the package README and must run last.
+
+Outputs  results/package/Tables_1-5_and_S1-S10.xlsx
+         results/tables/Tables_1-5_and_S1-S10.xlsx   (same workbook)
+         results/package/figures/                    (Figures 1-4, png and pdf)
+
+Run from the repository root.
+"""
+import csv, math, os, shutil
+from collections import Counter
+import pandas as pd
 from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill
 from openpyxl.utils import get_column_letter
 
-PK="results/package"; shutil.rmtree(PK, ignore_errors=True)
+PK = "results/package"
+SUP = "results/supplementary/"
+TITLE = ("External validation of single-allele cgMLST markers for the "
+         "linezolid-resistant Staphylococcus capitis L-clone")
+WB = "Tables_1-5_and_S1-S10.xlsx"
+shutil.rmtree(PK, ignore_errors=True)
 os.makedirs(f"{PK}/figures", exist_ok=True)
 
-# Table 1 merges the former Tables 1 and 2: both were banded identically by the
-# number of non-lineage discovery genomes a candidate flagged, and both repeated
-# the same candidate counts (26/58/511/64/687).
-T1=pd.DataFrame({"Non-lineage carriers in discovery (of 583)":["0","1–11","12–50","51–200","more than 200"],
-                 "Candidate markers":[26,58,511,64,687],
-                 "Share of 1,346":["1.9%","4.3%","38.0%","4.8%","51.0%"],
-                 "With no more than 2 external false positives":["26 (100%)","40 (69.0%)","2 (0.4%)","0","0"]})
-# Table 2 was Table 3. The two n = 295 columns were dropped: they repeated the
-# n = 301 point estimates exactly and moved a single confidence bound
-# (specificity under the distance standard, 98.0% -> 97.9%), which the Results
-# text now states in one sentence.
-T2=pd.DataFrame({"Measure":["Lineage genomes","Non-lineage genomes","Marker carriers","False positives",
-                            "Sensitivity","Specificity","Positive predictive value"],
-  "Discovery, n = 602":[19,583,30,11,"100.0 (83.2–100.0)","98.1 (96.7–98.9)","63.3 (45.5–78.1)"],
-  "ST6, n = 301":[22,279,24,2,"100.0 (85.1–100.0)","99.3 (97.4–99.8)","91.7 (74.2–97.7)"],
-  "≤ 50 alleles, n = 301":[23,278,24,1,"100.0 (85.7–100.0)","99.6 (98.0–99.9)","95.8 (79.8–99.3)"]})
-# The former Table 3 (ST3 marker-allele carriage) held only eight data cells and
-# is now reported in the Results text instead. Its figures are kept here as a
-# comment so the workbook and the manuscript stay traceable to the same source:
-#   Discovery: 38 ST3 genomes, 12 (31.6%) carried the marker allele, 21 carried
-#              the allele most common among ST3 genomes
-#   External:  27 ST3 genomes,  1 (3.7%) carried the marker allele, 22 carried
-#              the allele most common among ST3 genomes
-S1=pd.read_csv("results/tables/table_s1_accessions.csv", dtype=str).fillna("")
-FIG1=pd.DataFrame({"Stage":["NCBI census, all releases","Released 2023 onward",
-                          "One record per genome, RefSeq copy kept",
-                          "Independence and quality filters passed",
-                          "Discovery outgroup removed on review"],
-                 "Genomes":[952,614,307,302,301],
-                 "Removed at this stage":["—","338 earlier releases","307 paired GenBank duplicates","5",
-                                          "1 (GCF_040739495.1, S. capitis subsp. capitis type strain DSM 20326)"]})
-S2=pd.DataFrame({"External genome":["GCF_040736935.1","GCF_050044135.1","GCF_054792995.1",
-                                    "GCF_040736585.2","GCF_050042105.1","GCF_050042725.1"],
-                 "Identical to":["SRR7939128","SRR8786603","DRR015840","SRR7939170",
-                                 "GCA_015645265.1","GCA_015645205.1"],
-                 "Why the accession filters missed it":["SRA run, no assembly accession to compare"]*4+
-                                 ["Assembly, but a different accession stem"]*2})
-f=pd.read_csv("results/tables/cgmlst_target_full.csv")
-S3=f[f.disc_FP==0][["target","allele","disc_FP","ext_TP","ext_FN","ext_FP","ext_sens"]].copy()
-S3.columns=["cgMLST target","Allele","Discovery false positives","External true positives",
-            "External false negatives","External false positives (ST6 standard)","External sensitivity (%)"]
-S3=S3.sort_values(["External false negatives","cgMLST target"]).reset_index(drop=True)
-S3.insert(0,"#",range(1,len(S3)+1))
 
-TITLES={"Table 1":"Table 1. Specificity of the 1,346 candidate markers in the discovery collection, and how many of each band reached no more than two false positives in the external collection",
- "Table 2":"Table 2. ftsZ marker performance across both collections and both gold standards. Values are percentages with Wilson score 95% confidence intervals.",
- "Table S1":"Supplementary Table S1. GenBank and RefSeq accession numbers for the 620 discovery genomes and the 301 external genomes, with the published cgMLST cluster label where one exists and the seven-locus MLST sequence type.",
- "Figure 1 source data":"Figure 1 source data. Selection of the external genome collection. Quality thresholds: total length 2.2–2.9 Mb; contig N50 ≥ 20 kb; ≤ 300 contigs; CheckM completeness ≥ 90%; CheckM contamination ≤ 5%; NCBI ANI ≥ 95% to S. capitis.",
- "Table S2":"Supplementary Table S2. External genomes found profile-identical to a discovery genome across the 1,492 shared cgMLST targets",
- "Table S3":"Supplementary Table S3. The 26 candidate markers with no false positive in the discovery collection, and their performance in the external collection"}
-SHEETS=[("Table 1",T1),("Table 2",T2),
-        ("Table S1",S1),("Table S2",S2),("Table S3",S3),
-        ("Figure 1 source data",FIG1)]
+def wilson(k, n, z=1.959963984540054):
+    if n == 0:
+        return float("nan"), float("nan")
+    p = k / n
+    d = 1 + z * z / n
+    c = p + z * z / (2 * n)
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return 100 * (c - h) / d, 100 * (c + h) / d
 
-wb=Workbook(); wb.remove(wb.active)
-hdr_f=Font(bold=True, color="FFFFFF"); hdr_fill=PatternFill("solid", fgColor="4F6D8C")
-ttl_f=Font(bold=True, size=11)
-for name,df in SHEETS:
-    ws=wb.create_sheet(name)
-    ws.cell(1,1,TITLES[name]).font=ttl_f
-    ws.cell(1,1).alignment=Alignment(wrap_text=True, vertical="top")
-    ws.merge_cells(start_row=1,start_column=1,end_row=1,end_column=max(2,len(df.columns)))
-    ws.row_dimensions[1].height=34
-    for j,c in enumerate(df.columns,1):
-        cell=ws.cell(3,j,str(c)); cell.font=hdr_f; cell.fill=hdr_fill
-        cell.alignment=Alignment(wrap_text=True, vertical="center", horizontal="center")
-    ws.row_dimensions[3].height=30
-    for i,row in enumerate(df.itertuples(index=False),4):
-        for j,v in enumerate(row,1):
-            ws.cell(i,j,v).alignment=Alignment(vertical="center",
-                horizontal="left" if j==1 else "center", wrap_text=(j==len(df.columns)))
-    for j,c in enumerate(df.columns,1):
-        w=max(len(str(c)), *(len(str(v)) for v in df.iloc[:,j-1])) + 3
-        ws.column_dimensions[get_column_letter(j)].width=min(max(w,12), 52)
-    ws.freeze_panes="A4"
-wb.save(f"{PK}/Tables_1-2_and_S1-S3.xlsx")
-print("xlsx written:", [n for n,_ in SHEETS])
-print("S3 rows:", len(S3))
+
+def ci(k, n):
+    lo, hi = wilson(k, n)
+    return "%.1f (%.1f-%.1f)" % (100.0 * k / n, lo, hi)
+
+
+def read(path, delim=","):
+    with open(path, newline="") as fh:
+        return list(csv.DictReader(fh, delimiter=delim))
+
+
+# ---------- Table 1: specificity bands of the 1,346 candidates ----------
+cand = read("results/tables/cgmlst_target_full.csv")
+BANDS = [("0", lambda f: f == 0), ("1-11", lambda f: 1 <= f <= 11),
+         ("12-50", lambda f: 12 <= f <= 50), ("51-200", lambda f: 51 <= f <= 200),
+         ("more than 200", lambda f: f > 200)]
+rows = []
+for label, test in BANDS:
+    sub = [r for r in cand if test(int(r["disc_FP"]))]
+    le1 = sum(1 for r in sub if int(r["ext_FP"]) <= 1)
+    le2 = sum(1 for r in sub if int(r["ext_FP"]) <= 2)
+    rows.append([label, len(sub), "%.1f%%" % (100.0 * len(sub) / len(cand)),
+                 "%d (%.1f%%)" % (le1, 100.0 * le1 / len(sub)) if le1 else "0",
+                 "%d (%.1f%%)" % (le2, 100.0 * le2 / len(sub)) if le2 else "0"])
+T1 = pd.DataFrame(rows, columns=["Non-lineage carriers in discovery (of 583)",
+                                 "Candidate markers", "Share of %s" % f"{len(cand):,}",
+                                 "<= 1 external false positive",
+                                 "<= 2 external false positives"])
+print("Table 1: %d candidates in total" % len(cand))
+print(T1.to_string(index=False))
+
+# ---------- Table 2: ftsZ marker performance ----------
+s8 = read(SUP + "Table_S8_common_target_distances.csv")
+lab = [r for r in s8 if r["Collection"] == "Discovery"
+       and r["Published cgMLST cluster [8]"]]
+d_lin = [r for r in lab if r["Lineage"] == "yes"]
+d_non = [r for r in lab if r["Lineage"] == "no"]
+d_tp = sum(r["Marker carrier"] == "yes" for r in d_lin)
+d_fp = sum(r["Marker carrier"] == "yes" for r in d_non)
+s7 = read(SUP + "Table_S7_reduced_external_sets.csv")
+full = {r["Reference standard"]: r for r in s7
+        if r["Analysis"] == "Full external collection"}
+ST6 = [k for k in full if k.startswith("Seven-locus")][0]
+D50 = [k for k in full if k.startswith("Allelic")][0]
+
+
+def col_from_s7(r):
+    tp, fp, fn, tn = (int(r[k]) for k in ("True positives", "False positives",
+                                          "False negatives", "True negatives"))
+    return [tp + fn, fp + tn, tp + fp, fp,
+            ci(tp, tp + fn), ci(tn, tn + fp), ci(tp, tp + fp), ci(tn, tn + fn)]
+
+
+T2 = pd.DataFrame({
+    "Measure": ["Lineage genomes", "Non-lineage genomes", "Marker carriers",
+                "False positives", "Sensitivity", "Specificity",
+                "Positive predictive value", "Negative predictive value"],
+    "Discovery, n = %d" % len(lab): [
+        len(d_lin), len(d_non), d_tp + d_fp, d_fp,
+        ci(d_tp, len(d_lin)), ci(len(d_non) - d_fp, len(d_non)),
+        ci(d_tp, d_tp + d_fp), ci(len(d_non) - d_fp, len(d_non) - d_fp)],
+    "ST6, n = %d" % (int(full[ST6]["Genomes retained"])): col_from_s7(full[ST6]),
+    "<= 50 alleles, n = %d" % (int(full[D50]["Genomes retained"])): col_from_s7(full[D50]),
+})
+print("\nTable 2:")
+print(T2.to_string(index=False))
+
+# ---------- Table 3: clone-matched comparison ----------
+cm = read(SUP + "clone_matched_comparison.csv")
+T3 = pd.DataFrame([[r["Collection"], r["Group"], r["Genomes in group"],
+                    r["Candidate markers"], r["Perfectly specific candidates"],
+                    r["Candidates with at most 1 false positive"], r["Note"]]
+                   for r in cm],
+                  columns=["Collection", "Group", "Genomes", "Candidate alleles",
+                           "Perfectly specific", "<= 1 false positive", "Note"])
+
+# ---------- Tables 4 and 5, from the resistance table ----------
+s5 = read(SUP + "Table_S5_resistance_determinants.csv")
+ST46 = "GCF_039733025.1"
+
+
+def group_of(r):
+    if r["Accession"] == ST46:
+        return "External, ST46 (%s)" % ST46
+    if r["Lineage"] == "yes":
+        return "%s, %s" % (r["Collection"],
+                           "Cluster L (ST6)" if r["Collection"] == "Discovery" else "ST6")
+    return "%s, all others" % r["Collection"]
+
+
+ORDER = ["Discovery, Cluster L (ST6)", "Discovery, all others", "External, ST6",
+         "External, ST46 (%s)" % ST46, "External, all others"]
+g4 = []
+for g in ORDER:
+    sub = [r for r in s5 if group_of(r) == g]
+    pos = sum(r["cfr"] == "present" for r in sub)
+    g4.append([g, len(sub), pos, "%.1f" % (100.0 * pos / len(sub))])
+T4 = pd.DataFrame(g4, columns=["Group", "Genomes", "cfr positive", "%"])
+other = Counter(r["Other acquired oxazolidinone determinant"] for r in s5)
+print("\nTable 4 (other acquired oxazolidinone determinants: %s):" % dict(other))
+print(T4.to_string(index=False))
+
+G5 = [("Lineage (ST6; %d discovery, %d external)"
+       % (sum(r["Lineage"] == "yes" and r["Collection"] == "Discovery" for r in s5),
+          sum(r["Lineage"] == "yes" and r["Collection"] == "External" for r in s5)),
+       lambda r: r["Lineage"] == "yes"),
+      ("ST46 (%s)" % ST46, lambda r: r["Accession"] == ST46),
+      ("All other genomes",
+       lambda r: r["Lineage"] == "no" and r["Accession"] != ST46)]
+g5 = []
+for name, test in G5:
+    sub = [r for r in s5 if test(r)]
+    mut = sum(r["23S G2576T call"].startswith("mutant") for r in sub)
+    wt = sum(r["23S G2576T call"].startswith("wild_type")
+             and "indeterminate" not in r["23S G2576T call"] for r in sub)
+    ind = len(sub) - mut - wt
+    g5.append([name, len(sub), mut, wt, ind])
+T5 = pd.DataFrame(g5, columns=["Group", "Genomes", "Mutant (G2576T)",
+                               "Determinate wild type", "Indeterminate"])
+print("\nTable 5:")
+print(T5.to_string(index=False))
+
+# ---------- Figure 1 source data ----------
+FIG1 = pd.DataFrame({
+    "Stage": ["NCBI census, all releases", "Released 2023 onward",
+              "One record per genome, RefSeq copy kept",
+              "Independence and quality filters passed",
+              "Discovery outgroup removed on review"],
+    "Genomes": [952, 614, 307, 302, 301],
+    "Removed at this stage": ["-", "338 earlier releases",
+                              "307 paired GenBank duplicates", "5",
+                              "1 (GCF_040739495.1, S. capitis subsp. capitis type "
+                              "strain DSM 20326)"]})
+
+# ---------- supplementary tables ----------
+S = {}
+for n, path, delim in [
+        ("Table S1", SUP + "Table_S1_accessions_and_metadata.csv", ","),
+        ("Table S2", SUP + "Table_S2_profile_identical_genomes.csv", ","),
+        ("Table S3", SUP + "Table_S3_discovery_perfect_candidates.csv", ","),
+        ("Table S4", SUP + "Table_S4_bioprojects.csv", ","),
+        ("Table S5", SUP + "Table_S5_resistance_determinants.csv", ","),
+        ("Table S6", SUP + "Table_S6_primer_candidates.csv", ","),
+        ("Table S6b", SUP + "Table_S6b_conserved_windows.csv", ","),
+        ("Table S7", SUP + "Table_S7_reduced_external_sets.csv", ","),
+        ("Table S8", SUP + "Table_S8_common_target_distances.csv", ","),
+        ("Table S9", "results/schemes/cgMLST_task_template_1492_targets.csv", ";"),
+        ("Table S10", "results/schemes/MLST_task_template_7_targets.csv", ";")]:
+    S[n] = pd.read_csv(path, dtype=str, sep=delim).fillna("")
+    print("%-10s %5d rows x %2d columns" % (n, len(S[n]), len(S[n].columns)))
+
+TITLES = {
+ "Table 1": "Table 1. Specificity of the 1,346 candidate markers in the discovery "
+            "collection, and how many candidates in each specificity row reached no more "
+            "than one, and no more than two, false positives in the external collection "
+            "(seven-locus ST6 standard).",
+ "Table 2": "Table 2. ftsZ marker performance across both collections and both reference "
+            "standards. Values are percentages with Wilson score 95% confidence intervals, "
+            "with the genome as the unit of analysis.",
+ "Table 3": "Table 3. Candidate and perfectly specific allele counts when the identical "
+            "screen is applied to each sequence type in turn.",
+ "Table 4": "Table 4. Carriage of cfr by group. No genome carried optrA, poxtA, cfr(B) or "
+            "cfr(D).",
+ "Table 5": "Table 5. 23S rRNA domain V genotype at E. coli position 2576. A genome "
+            "recovering fewer than three readable copies and showing no mutant copy is "
+            "reported as indeterminate, not wild type.",
+ "Figure 1 source data":
+            "Figure 1 source data. Selection of the external genome collection. Quality "
+            "thresholds: total length 2.2-2.9 Mb; contig N50 >= 20 kb; <= 300 contigs; "
+            "CheckM completeness >= 90%; CheckM contamination <= 5%; NCBI ANI >= 95% to "
+            "S. capitis.",
+ "Table S1": "Supplementary Table S1. GenBank and RefSeq accession numbers for the 620 "
+             "discovery genomes and the 301 external genomes, each with its BioProject, "
+             "BioSample, submitter, country, collection year and release year.",
+ "Table S2": "Supplementary Table S2. The six external genomes found profile-identical to "
+             "a discovery genome across the 1,492 shared cgMLST targets, with the accession "
+             "filter that missed each.",
+ "Table S3": "Supplementary Table S3. The 26 discovery-perfect candidate markers: allele "
+             "number, discovery carriers, external true and false positives, and "
+             "sensitivity.",
+ "Table S4": "Supplementary Table S4. The 67 external BioProjects and the 51 discovery "
+             "BioProjects, with the number of genomes, the sequence types represented, the "
+             "submitter, the country and the stated purpose of each. The purpose category "
+             "is assigned by the keyword rules in scripts/supp_s1_s4_metadata.py; the "
+             "BioProject's own title and description are carried here so every call can be "
+             "checked.",
+ "Table S5": "Supplementary Table S5. SCCmec type, mecA, cfr, L3 and L4 residues and the "
+             "per-copy 23S rRNA genotypes with the number of copies recovered, for all 921 "
+             "genomes. The full AMRFinderPlus output and the E. coli to S. capitis 23S "
+             "position map are deposited in results/resistance/ of the repository.",
+ "Table S6": "Supplementary Table S6. Candidate priming sites for a 342 bp amplicon "
+             "spanning ftsZ positions 390 and 402. Melting temperatures are Wallace-rule "
+             "estimates and the primers are untested.",
+ "Table S6b": "Supplementary Table S6b. The fully conserved windows of at least 20 bp "
+              "across the 31 ftsZ coding-sequence haplotypes, from which the primers in "
+              "Table S6 were taken.",
+ "Table S7": "Supplementary Table S7. The three reduced external sets, each with the "
+             "number of genomes retained, the sequence types of the genomes removed, the "
+             "number of lineage genomes removed and retained, the true and false positives "
+             "and negatives, and sensitivity, specificity and predictive values with "
+             "Wilson intervals, under both reference standards.",
+ "Table S8": "Supplementary Table S8. Allelic distances to LNZR-1 recomputed on the 273 "
+             "cgMLST targets called in all 921 genomes, with the full-scheme distance and "
+             "the number of missing targets per genome.",
+ "Table S9": "Supplementary Table S9. The exported target list of the S. capitis cgMLST "
+             "task template, version 1.0 (1,492 targets), as installed in MBioSEQ Ridom "
+             "Typer.",
+ "Table S10": "Supplementary Table S10. The exported target list of the S. capitis "
+              "seven-locus MLST task template (7 targets), as installed in MBioSEQ Ridom "
+              "Typer."}
+
+SHEETS = [("Table 1", T1), ("Table 2", T2), ("Table 3", T3), ("Table 4", T4),
+          ("Table 5", T5), ("Figure 1 source data", FIG1)] + \
+         [(n, S[n]) for n in ("Table S1", "Table S2", "Table S3", "Table S4", "Table S5",
+                              "Table S6", "Table S6b", "Table S7", "Table S8",
+                              "Table S9", "Table S10")]
+
+wb = Workbook()
+wb.remove(wb.active)
+hdr_f = Font(bold=True, color="FFFFFF")
+hdr_fill = PatternFill("solid", fgColor="4F6D8C")
+ttl_f = Font(bold=True, size=11)
+for name, df in SHEETS:
+    ws = wb.create_sheet(name)
+    ws.cell(1, 1, TITLES[name]).font = ttl_f
+    ws.cell(1, 1).alignment = Alignment(wrap_text=True, vertical="top")
+    ws.merge_cells(start_row=1, start_column=1, end_row=1,
+                   end_column=max(2, len(df.columns)))
+    ws.row_dimensions[1].height = 34
+    for j, c in enumerate(df.columns, 1):
+        cell = ws.cell(3, j, str(c))
+        cell.font = hdr_f
+        cell.fill = hdr_fill
+        cell.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center")
+    ws.row_dimensions[3].height = 30
+    for i, row in enumerate(df.itertuples(index=False), 4):
+        for j, v in enumerate(row, 1):
+            ws.cell(i, j, v).alignment = Alignment(
+                vertical="center", horizontal="left" if j == 1 else "center",
+                wrap_text=(j == len(df.columns)))
+    for j, c in enumerate(df.columns, 1):
+        vals = [str(v) for v in df.iloc[:, j - 1]]
+        w = max([len(str(c))] + [len(v) for v in vals] or [12]) + 3
+        ws.column_dimensions[get_column_letter(j)].width = min(max(w, 12), 52)
+    ws.freeze_panes = "A4"
+wb.save(f"{PK}/{WB}")
+shutil.copy2(f"{PK}/{WB}", f"results/tables/{WB}")
+old = "results/tables/Tables_1-2_and_S1-S3.xlsx"
+if os.path.exists(old):
+    os.remove(old)
+    print("\nremoved the superseded %s" % old)
+print("\nworkbook written with %d sheets: %s" % (len(SHEETS), [n for n, _ in SHEETS]))
+
+# ---------- figures ----------
+n = 0
+for f in sorted(os.listdir("results/figures")):
+    if f.lower().endswith((".png", ".pdf")):
+        shutil.copy2(os.path.join("results/figures", f), f"{PK}/figures/{f}")
+        n += 1
+print("figures copied into the package: %d" % n)
+print("manuscript title used: %s" % TITLE)

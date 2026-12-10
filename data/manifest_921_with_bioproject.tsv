@@ -1,0 +1,922 @@
+id	collection	cluster	st	dist	man_country	man_year	id_type	bioproject	biosample	submitter	country	coll_year	rel_year	host	src	meta_src
+DRR015840	Discovery	C	4	1364.0	Japan	2014.0	sra_run	PRJDB1830	SAMD00002686	NIG	Japan	2014.0	2014.0			sra_runinfo
+DRR166539	Discovery	Basal	3	404.0	Japan	2018.0	sra_run	PRJDB7936	SAMD00159194	JUNTENDO	Japan	2018.0	2019.0			sra_runinfo
+ERR2856280	Discovery	A	1	737.0	Sweden	2016.0	sra_run	PRJEB29338	SAMEA5043925	STATENS SERUM INSTITUT	Sweden	2016.0	2018.0			sra_runinfo
+ERR2856281	Discovery	A	1	735.0	Sweden	2016.0	sra_run	PRJEB29338	SAMEA5043926	STATENS SERUM INSTITUT	Sweden	2016.0	2018.0			sra_runinfo
+ERR2856282	Discovery	A	1	738.0	Sweden	2016.0	sra_run	PRJEB29338	SAMEA5043927	STATENS SERUM INSTITUT	Sweden	2016.0	2018.0			sra_runinfo
+ERR3219411	Discovery	A	1	773.0	United Kingdom	2013.0	sra_run	PRJEB31403	SAMEA5374561	UNIVERSITY OF EAST ANGLIA	United Kingdom	2013.0	2021.0			sra_runinfo
+ERR3219480	Discovery	A	1	792.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374621	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219563	Discovery	Basal	13	1331.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374704	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219566	Discovery	Basal	13	1331.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374705	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219574	Discovery	A	1	794.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374714	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219576	Discovery	C	4	1362.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374717	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219579	Discovery	C	4	1362.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374718	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219583	Discovery	F	2	1412.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374724	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219587	Discovery	F	22	1401.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374727	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3219605	Discovery	B	3	863.0	United Kingdom		sra_run	PRJEB31403	SAMEA5374744	UNIVERSITY OF EAST ANGLIA	United Kingdom		2021.0			sra_runinfo
+ERR3219608	Discovery	A	20	784.0	United Kingdom		sra_run	PRJEB31403	SAMEA5374747	UNIVERSITY OF EAST ANGLIA	United Kingdom		2021.0			sra_runinfo
+ERR3219610	Discovery	A	20	784.0	United Kingdom		sra_run	PRJEB31403	SAMEA5374748	UNIVERSITY OF EAST ANGLIA	United Kingdom		2021.0			sra_runinfo
+ERR3219619	Discovery	F	2	1387.0	United Kingdom		sra_run	PRJEB31403	SAMEA5374755	UNIVERSITY OF EAST ANGLIA	United Kingdom		2021.0			sra_runinfo
+ERR3219698	Discovery	B	3	867.0	United Kingdom		sra_run	PRJEB31403	SAMEA5374788	UNIVERSITY OF EAST ANGLIA	United Kingdom		2021.0			sra_runinfo
+ERR3219705	Discovery	Basal	9	827.0	United Kingdom		sra_run	PRJEB31403	SAMEA5374795	UNIVERSITY OF EAST ANGLIA	United Kingdom		2021.0			sra_runinfo
+ERR3219898	Discovery	A	1	785.0	United Kingdom	2015.0	sra_run	PRJEB31403	SAMEA5374863	UNIVERSITY OF EAST ANGLIA	United Kingdom	2015.0	2021.0			sra_runinfo
+ERR3378678	Discovery	C	4	1362.0	Sweden	1987.0	sra_run	PRJEB32572	SAMEA5720191	OREBRO UNIVERSITY HOSPITAL	Sweden	1987.0	2019.0			sra_runinfo
+ERR3378680	Discovery	C	4	1365.0	Sweden	1991.0	sra_run	PRJEB32572	SAMEA5720192	OREBRO UNIVERSITY HOSPITAL	Sweden	1991.0	2019.0			sra_runinfo
+ERR3378681	Discovery	F	2	1410.0	Sweden	1998.0	sra_run	PRJEB32572	SAMEA5720193	OREBRO UNIVERSITY HOSPITAL	Sweden	1998.0	2019.0			sra_runinfo
+ERR3378683	Discovery	A	1	737.0	Sweden	2001.0	sra_run	PRJEB32572	SAMEA5720194	OREBRO UNIVERSITY HOSPITAL	Sweden	2001.0	2019.0			sra_runinfo
+ERR3378684	Discovery	A	1	742.0	Sweden	2002.0	sra_run	PRJEB32572	SAMEA5720195	OREBRO UNIVERSITY HOSPITAL	Sweden	2002.0	2019.0			sra_runinfo
+ERR3378685	Discovery	A	1	740.0	Sweden	2002.0	sra_run	PRJEB32572	SAMEA5720196	OREBRO UNIVERSITY HOSPITAL	Sweden	2002.0	2019.0			sra_runinfo
+ERR3378686	Discovery	A	1	742.0	Sweden	2003.0	sra_run	PRJEB32572	SAMEA5720197	OREBRO UNIVERSITY HOSPITAL	Sweden	2003.0	2019.0			sra_runinfo
+ERR3378688	Discovery	F	80	1417.0	Sweden	2004.0	sra_run	PRJEB32572	SAMEA5720199	OREBRO UNIVERSITY HOSPITAL	Sweden	2004.0	2019.0			sra_runinfo
+ERR3378689	Discovery	A	1	742.0	Sweden	2006.0	sra_run	PRJEB32572	SAMEA5720200	OREBRO UNIVERSITY HOSPITAL	Sweden	2006.0	2019.0			sra_runinfo
+ERR3378690	Discovery	A	1	742.0	Sweden	2006.0	sra_run	PRJEB32572	SAMEA5720200	OREBRO UNIVERSITY HOSPITAL	Sweden	2006.0	2019.0			sra_runinfo
+ERR3378691	Discovery	B	3	790.0	Sweden	2007.0	sra_run	PRJEB32572	SAMEA5720201	OREBRO UNIVERSITY HOSPITAL	Sweden	2007.0	2019.0			sra_runinfo
+ERR3378692	Discovery	A	1	747.0	Sweden	2007.0	sra_run	PRJEB32572	SAMEA5720202	OREBRO UNIVERSITY HOSPITAL	Sweden	2007.0	2019.0			sra_runinfo
+ERR3378693	Discovery	A	1	748.0	Sweden	2008.0	sra_run	PRJEB32572	SAMEA5720203	OREBRO UNIVERSITY HOSPITAL	Sweden	2008.0	2019.0			sra_runinfo
+ERR3378694	Discovery	A	1	748.0	Sweden	2008.0	sra_run	PRJEB32572	SAMEA5720204	OREBRO UNIVERSITY HOSPITAL	Sweden	2008.0	2019.0			sra_runinfo
+ERR3378695	Discovery	A	1	752.0	Sweden	2009.0	sra_run	PRJEB32572	SAMEA5720205	OREBRO UNIVERSITY HOSPITAL	Sweden	2009.0	2019.0			sra_runinfo
+ERR3378696	Discovery	A	1	751.0	Sweden	2009.0	sra_run	PRJEB32572	SAMEA5720206	OREBRO UNIVERSITY HOSPITAL	Sweden	2009.0	2019.0			sra_runinfo
+ERR3378697	Discovery	A	1	750.0	Sweden	2009.0	sra_run	PRJEB32572	SAMEA5720207	OREBRO UNIVERSITY HOSPITAL	Sweden	2009.0	2019.0			sra_runinfo
+ERR3378700	Discovery	A	1	750.0	Sweden	2011.0	sra_run	PRJEB32572	SAMEA5720209	OREBRO UNIVERSITY HOSPITAL	Sweden	2011.0	2019.0			sra_runinfo
+ERR3378701	Discovery	B	3	868.0	Sweden	2011.0	sra_run	PRJEB32572	SAMEA5720210	OREBRO UNIVERSITY HOSPITAL	Sweden	2011.0	2019.0			sra_runinfo
+ERR3378702	Discovery	A	1	752.0	Sweden	2011.0	sra_run	PRJEB32572	SAMEA5720211	OREBRO UNIVERSITY HOSPITAL	Sweden	2011.0	2019.0			sra_runinfo
+ERR3378704	Discovery	A	1	750.0	Sweden	2011.0	sra_run	PRJEB32572	SAMEA5720212	OREBRO UNIVERSITY HOSPITAL	Sweden	2011.0	2019.0			sra_runinfo
+ERR3378705	Discovery	A	1	752.0	Sweden	2014.0	sra_run	PRJEB32572	SAMEA5720213	OREBRO UNIVERSITY HOSPITAL	Sweden	2014.0	2019.0			sra_runinfo
+ERR3378706	Discovery	A	1	752.0	Sweden	2014.0	sra_run	PRJEB32572	SAMEA5720214	OREBRO UNIVERSITY HOSPITAL	Sweden	2014.0	2019.0			sra_runinfo
+ERR3378707	Discovery	A	1	749.0	Sweden	2014.0	sra_run	PRJEB32572	SAMEA5720215	OREBRO UNIVERSITY HOSPITAL	Sweden	2014.0	2019.0			sra_runinfo
+ERR3378708	Discovery	A	1	749.0	Sweden	2014.0	sra_run	PRJEB32572	SAMEA5720216	OREBRO UNIVERSITY HOSPITAL	Sweden	2014.0	2019.0			sra_runinfo
+ERR3378712	Discovery	A	1	748.0	Sweden	2014.0	sra_run	PRJEB32572	SAMEA5720220	OREBRO UNIVERSITY HOSPITAL	Sweden	2014.0	2019.0			sra_runinfo
+ERR3378713	Discovery	A	1	749.0	Sweden	2014.0	sra_run	PRJEB32572	SAMEA5720221	OREBRO UNIVERSITY HOSPITAL	Sweden	2014.0	2019.0			sra_runinfo
+ERR3378714	Discovery	A	1	751.0	Sweden	2015.0	sra_run	PRJEB32572	SAMEA5720222	OREBRO UNIVERSITY HOSPITAL	Sweden	2015.0	2019.0			sra_runinfo
+ERR3378716	Discovery	F	2	1421.0	Sweden	2015.0	sra_run	PRJEB32572	SAMEA5720223	OREBRO UNIVERSITY HOSPITAL	Sweden	2015.0	2019.0			sra_runinfo
+ERR3378717	Discovery	A	1	753.0	Sweden	2015.0	sra_run	PRJEB32572	SAMEA5720224	OREBRO UNIVERSITY HOSPITAL	Sweden	2015.0	2019.0			sra_runinfo
+ERR3378718	Discovery	A	1	703.0	Sweden	2015.0	sra_run	PRJEB32572	SAMEA5720225	OREBRO UNIVERSITY HOSPITAL	Sweden	2015.0	2019.0			sra_runinfo
+ERR3378719	Discovery	A	1	746.0	Sweden	2016.0	sra_run	PRJEB32572	SAMEA5720226	OREBRO UNIVERSITY HOSPITAL	Sweden	2016.0	2019.0			sra_runinfo
+ERR3378720	Discovery	F	2	1405.0	Sweden	2016.0	sra_run	PRJEB32572	SAMEA5720227	OREBRO UNIVERSITY HOSPITAL	Sweden	2016.0	2019.0			sra_runinfo
+ERR3378721	Discovery	A	1	758.0	Sweden	2016.0	sra_run	PRJEB32572	SAMEA5720228	OREBRO UNIVERSITY HOSPITAL	Sweden	2016.0	2019.0			sra_runinfo
+ERR3378722	Discovery	C	4	1361.0	Sweden	2016.0	sra_run	PRJEB32572	SAMEA5720229	OREBRO UNIVERSITY HOSPITAL	Sweden	2016.0	2019.0			sra_runinfo
+ERR3378723	Discovery	A	1	748.0	Sweden	2017.0	sra_run	PRJEB32572	SAMEA5720230	OREBRO UNIVERSITY HOSPITAL	Sweden	2017.0	2019.0			sra_runinfo
+ERR3378725	Discovery	A	1	746.0	Sweden	2017.0	sra_run	PRJEB32572	SAMEA5720231	OREBRO UNIVERSITY HOSPITAL	Sweden	2017.0	2019.0			sra_runinfo
+ERR3378726	Discovery	A	1	748.0	Sweden	2017.0	sra_run	PRJEB32572	SAMEA5720232	OREBRO UNIVERSITY HOSPITAL	Sweden	2017.0	2019.0			sra_runinfo
+ERR3378728	Discovery	A	1	754.0	Sweden	2017.0	sra_run	PRJEB32572	SAMEA5720233	OREBRO UNIVERSITY HOSPITAL	Sweden	2017.0	2019.0			sra_runinfo
+ERR3378729	Discovery	A	1	749.0	Sweden	2017.0	sra_run	PRJEB32572	SAMEA5720234	OREBRO UNIVERSITY HOSPITAL	Sweden	2017.0	2019.0			sra_runinfo
+ERR3378730	Discovery	A	1	749.0	Sweden	2017.0	sra_run	PRJEB32572	SAMEA5720235	OREBRO UNIVERSITY HOSPITAL	Sweden	2017.0	2019.0			sra_runinfo
+ERR3719179	Discovery	B	3	742.0	Sweden		sra_run	PRJEB35698	SAMEA6372401	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719180	Discovery	D	7	1366.0	Sweden		sra_run	PRJEB35698	SAMEA6372403	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719181	Discovery	A	1	745.0	Sweden		sra_run	PRJEB35698	SAMEA6372404	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719182	Discovery	A	1	737.0	Sweden		sra_run	PRJEB35698	SAMEA6372405	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719183	Discovery	A	1	735.0	Sweden		sra_run	PRJEB35698	SAMEA6372406	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719184	Discovery	A	1	737.0	Sweden		sra_run	PRJEB35698	SAMEA6372407	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719185	Discovery	A	1	743.0	Sweden		sra_run	PRJEB35698	SAMEA6372389	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719186	Discovery	A	1	752.0	Sweden		sra_run	PRJEB35698	SAMEA6372390	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719187	Discovery	A	1	749.0	Sweden		sra_run	PRJEB35698	SAMEA6372391	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719188	Discovery	D	7	1367.0	Sweden		sra_run	PRJEB35698	SAMEA6372408	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719190	Discovery	F	2	1410.0	Sweden		sra_run	PRJEB35698	SAMEA6372379	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719191	Discovery	A	1	752.0	Sweden		sra_run	PRJEB35698	SAMEA6372392	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719192	Discovery	F	2	1411.0	Sweden		sra_run	PRJEB35698	SAMEA6372377	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719193	Discovery	D	7	1340.0	Sweden		sra_run	PRJEB35698	SAMEA6372366	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719194	Discovery	A	1	746.0	Sweden		sra_run	PRJEB35698	SAMEA6372393	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719196	Discovery	B	3	765.0	Sweden		sra_run	PRJEB35698	SAMEA6372380	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719197	Discovery	A	1	772.0	Sweden		sra_run	PRJEB35698	SAMEA6372381	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719198	Discovery	A	1	770.0	Sweden		sra_run	PRJEB35698	SAMEA6372382	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719199	Discovery	F	2	1412.0	Sweden		sra_run	PRJEB35698	SAMEA6372383	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719200	Discovery	F	80	1400.0	Sweden		sra_run	PRJEB35698	SAMEA6372384	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719202	Discovery	F	2	1410.0	Sweden		sra_run	PRJEB35698	SAMEA6372386	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719203	Discovery	F	2	1415.0	Sweden		sra_run	PRJEB35698	SAMEA6372387	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719204	Discovery	F	2	1419.0	Sweden		sra_run	PRJEB35698	SAMEA6372388	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719205	Discovery	B	3	767.0	Sweden		sra_run	PRJEB35698	SAMEA6372400	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719207	Discovery	F	2	1409.0	Sweden		sra_run	PRJEB35698	SAMEA6372374	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719208	Discovery	F	2	1412.0	Sweden		sra_run	PRJEB35698	SAMEA6372375	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719210	Discovery	F	2	1411.0	Sweden		sra_run	PRJEB35698	SAMEA6372378	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719211	Discovery	Basal	12	629.0	Sweden		sra_run	PRJEB35698	SAMEA6372367	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719217	Discovery	B	3	859.0	Sweden		sra_run	PRJEB35698	SAMEA6372409	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719218	Discovery	B	3	859.0	Sweden		sra_run	PRJEB35698	SAMEA6372410	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719219	Discovery	A	1	775.0	Sweden		sra_run	PRJEB35698	SAMEA6372411	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719220	Discovery	A	1	771.0	Sweden		sra_run	PRJEB35698	SAMEA6372412	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719221	Discovery	C	4	1364.0	Sweden		sra_run	PRJEB35698	SAMEA6372413	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719222	Discovery	B	3	799.0	Sweden		sra_run	PRJEB35698	SAMEA6372414	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719223	Discovery	Basal	12	633.0	Sweden		sra_run	PRJEB35698	SAMEA6372415	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719224	Discovery	A	1	756.0	Sweden		sra_run	PRJEB35698	SAMEA6372416	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719225	Discovery	C	4	1361.0	Sweden		sra_run	PRJEB35698	SAMEA6372419	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719226	Discovery	C	4	1362.0	Sweden		sra_run	PRJEB35698	SAMEA6372420	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719227	Discovery	C	4	1363.0	Sweden		sra_run	PRJEB35698	SAMEA6372421	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719228	Discovery	C	4	1351.0	Sweden		sra_run	PRJEB35698	SAMEA6372369	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719229	Discovery	C	4	1346.0	Sweden		sra_run	PRJEB35698	SAMEA6372370	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719230	Discovery	A	1	781.0	Sweden		sra_run	PRJEB35698	SAMEA6372371	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719231	Discovery	C	4	1363.0	Sweden		sra_run	PRJEB35698	SAMEA6372372	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719232	Discovery	A	1	752.0	Sweden		sra_run	PRJEB35698	SAMEA6372397	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719233	Discovery	A	1	782.0	Sweden		sra_run	PRJEB35698	SAMEA6372417	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR3719234	Discovery	A	1	738.0	Sweden		sra_run	PRJEB35698	SAMEA6372402	Statens Serum Insitut	Sweden		2021.0			sra_runinfo
+ERR4014820	Discovery	A	1	769.0	Sweden	2018.0	sra_run	PRJEB37711	SAMEA6657762	CENTRE FOR GENOMIC EPIDEMIOLOGY, NATIONAL FOOD INS	Sweden	2018.0	2021.0			sra_runinfo
+ERR4015099	Discovery	C	4	1367.0	Sweden	2018.0	sra_run	PRJEB37711	SAMEA6658041	CENTRE FOR GENOMIC EPIDEMIOLOGY, NATIONAL FOOD INS	Sweden	2018.0	2021.0			sra_runinfo
+GCA_000174135.1	Discovery	Basal	16	1268.0	USA		assembly	PRJNA31013	SAMN00000713	J. Craig Venter Institute	USA		2009.0	Homo sapiens	skin from right arm of human male	assembly
+GCA_000183705.1	Discovery	F	80	1409.0	USA		assembly	PRJNA38749	SAMN02463752	Broad Institute	USA		2010.0	Homo sapiens		assembly
+GCA_000221525.2	Discovery	Basal	16	1264.0	USA		assembly	PRJNA53751	SAMN00116853	J. Craig Venter Institute	USA		2011.0			assembly
+GCA_000263775.1	Discovery	F	2	1421.0	China		assembly	PRJNA159795	SAMN02471139	Zhejiang University	China		2012.0			assembly
+GCA_000712995.1	Discovery	L	6	0.0	China	2012.0	assembly	PRJNA240935	SAMN02680303	The Fourth Affiliated Hospital of Harbin Medical University	China	2012.0	2014.0	Homo sapiens	blood	assembly
+GCA_001028645.1	Discovery	D	7	1359.0	Australia	2011.0	assembly	PRJNA232502	SAMN02739579	Department of Microbiology, Monash University	Australia	2011.0	2015.0	Homo sapiens	blood	assembly
+GCA_001060815.1	Discovery	A	1	759.0	USA		assembly	PRJNA267549	SAMN03197261	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001062085.1	Discovery	A	1	758.0	USA		assembly	PRJNA267549	SAMN03197113	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001063695.1	Discovery	A	1	759.0	USA		assembly	PRJNA267549	SAMN03197757	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001064095.1	Discovery	A	1	751.0	USA		assembly	PRJNA267549	SAMN03197435	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001065245.1	Discovery	A	1	757.0	USA		assembly	PRJNA267549	SAMN03197698	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001065645.1	Discovery	A	1	759.0	USA		assembly	PRJNA267549	SAMN03197805	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001066795.1	Discovery	A	1	760.0	USA		assembly	PRJNA267549	SAMN03197868	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001069155.1	Discovery	A	1	760.0	USA		assembly	PRJNA267549	SAMN03197005	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001069195.1	Discovery	Basal	1	740.0	USA		assembly	PRJNA267549	SAMN03197053	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001069765.1	Discovery	A	1	780.0	USA		assembly	PRJNA267549	SAMN03197323	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001070105.1	Discovery	A	1	759.0	USA		assembly	PRJNA267549	SAMN03197031	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001071095.1	Discovery	F	2	1417.0	USA		assembly	PRJNA267549	SAMN03197633	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001073365.1	Discovery	B	3	887.0	USA		assembly	PRJNA267549	SAMN03197762	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001073565.1	Discovery	A	1	758.0	USA		assembly	PRJNA267549	SAMN03197819	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001073605.1	Discovery	A	1	758.0	USA		assembly	PRJNA267549	SAMN03197822	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001073715.1	Discovery	A	1	759.0	USA		assembly	PRJNA267549	SAMN03197846	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001073835.1	Discovery	A	1	758.0	USA		assembly	PRJNA267549	SAMN03197860	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001073915.1	Discovery	A	1	747.0	USA		assembly	PRJNA267549	SAMN03197883	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001074775.1	Discovery	A	1	759.0	USA		assembly	PRJNA267549	SAMN03198086	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001074935.1	Discovery	F	2	1373.0	USA		assembly	PRJNA267549	SAMN03197927	University of Washington	USA		2015.0	Homo sapiens		assembly
+GCA_001201015.1	Discovery	A	1	742.0	Morocco	2000.0	assembly	PRJEB8618	SAMEA3271079	Department of Biosecurity PCL3	Australia	2000.0	2015.0	Staphylococcus capitis	skin of human	assembly
+GCA_001215085.1	Discovery	A	1	757.0	Morocco	2009.0	assembly	PRJEB8618	SAMEA3271078	Department of Biosecurity PCL3	Belgium	2009.0	2015.0	Homo sapiens	skin of human	assembly
+GCA_001220005.1	Discovery	A	1	766.0	Morocco	2009.0	assembly	PRJEB8618	SAMEA3271080	Department of Biosecurity PCL3	United Kingdom	2009.0	2015.0	Staphylococcus capitis	skin of human	assembly
+GCA_001220605.1	Discovery	A	1	759.0	Morocco	2002.0	assembly	PRJEB8618	SAMEA3271081	Department of Biosecurity PCL3	France	2002.0	2015.0	Staphylococcus capitis	skin of human	assembly
+GCA_001458675.1	Discovery	C	4	1111.0	Morocco	2008.0	assembly	PRJEB8891	SAMEA3661572	Department of Biosecurity PCL3	France	2008.0	2015.0	Homosapien	genomic DNA	assembly
+GCA_001471555.2	Discovery	A	1	741.0	USA	2014.0	assembly	PRJNA231221	SAMN03996314	University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center	USA	2014.0	2018.0	Homo sapiens	CVP blood	assembly
+GCA_001650395.1	Discovery	B	3	855.0	USA	2015.0	assembly	PRJNA317599	SAMN04621680	UC Berkeley	USA	2015.0	2016.0		air	assembly
+GCA_001650475.1	Discovery	F	2	1412.0	USA	2015.0	assembly	PRJNA317600	SAMN04621681	UC Berkeley	USA	2015.0	2016.0		air	assembly
+GCA_001651285.1	Discovery	Basal	18	1355.0	Norway		assembly	PRJNA311173	SAMN04479465	Nofima	Norway		2016.0		Bakery industry product	assembly
+GCA_001651335.1	Discovery	Basal	18	1356.0	Norway		assembly	PRJNA311173	SAMN04479466	Nofima	Norway	1990.0	2016.0		Poultry	assembly
+GCA_002276515.1	Discovery	F	2	1413.0	Sweden	2016.0	assembly	PRJNA375758	SAMN06718504	SysMilk	Germany	2016.0	2017.0		kefir	assembly
+GCA_002276735.1	Discovery	B	3	866.0	Sweden	2016.0	assembly	PRJNA375758	SAMN06718483	SysMilk	Germany	2016.0	2017.0		kefir	assembly
+GCA_002356175.1	Discovery	B	3	639.0	Japan	1997.0	assembly	PRJDB4225	SAMD00041516	Department of Bacteriology, Jichi medical University	Japan	1997.0	2017.0	Homo sapiens		assembly
+GCA_002591175.1	Discovery	Basal	21	757.0	USA	2015.0	assembly	PRJNA231221	SAMN07312422	University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center	USA	2015.0	2017.0	Homo sapiens	CSF	assembly
+GCA_002901925.1	Discovery	C	4	1357.0	United Kingdom	1991.0	assembly	PRJNA339206	SAMN05978025	Modernising Medical Microbiology	Germany	1991.0	2018.0	Homo sapiens	skin	assembly
+GCA_002902325.1	Discovery	F	2	1414.0	United Kingdom	1975.0	assembly	PRJNA339206	SAMN06177166	Modernising Medical Microbiology	United Kingdom	1975.0	2018.0	Homo sapiens	skin	assembly
+GCA_003039855.1	Discovery	E	5	1365.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172863	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 412	assembly
+GCA_003039875.1	Discovery	E	5	1373.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172861	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 329	assembly
+GCA_003039895.1	Discovery	E	5	1362.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172857	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 216	assembly
+GCA_003040535.1	Discovery	E	38	1290.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172859	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 226	assembly
+GCA_003040555.1	Discovery	E	5	1361.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172858	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 217	assembly
+GCA_003040575.1	Discovery	E	5	1368.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172855	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 203	assembly
+GCA_003040595.1	Discovery	E	5	1377.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172854	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 320	assembly
+GCA_003040615.1	Discovery	E	5	1355.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172851	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 409	assembly
+GCA_003040635.1	Discovery	E	5	1372.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172848	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 323	assembly
+GCA_003040655.1	Discovery	E	5	1372.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172845	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 408	assembly
+GCA_003040675.1	Discovery	E	5	1334.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172844	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 306	assembly
+GCA_003041035.1	Discovery	E	5	1357.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172849	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 417	assembly
+GCA_003041055.1	Discovery	E	5	1371.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172852	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 418	assembly
+GCA_003041075.1	Discovery	E	5	1372.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172842	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 201	assembly
+GCA_003241305.1	Discovery	F	2	1281.0	Not stated	2014.0	assembly	PRJNA376580	SAMN07426559		USA	2014.0	2018.0		hospital NICU surfaces and sink samples	assembly
+GCA_003578355.1	Discovery	E	5	1355.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172862	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 401	assembly
+GCA_003578385.1	Discovery	E	5	1363.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172860	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 227	assembly
+GCA_003578405.1	Discovery	E	5	1373.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172856	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 206	assembly
+GCA_003578415.1	Discovery	E	5	1345.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172853	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 318	assembly
+GCA_003578595.1	Discovery	E	5	1376.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172846	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 210	assembly
+GCA_003578625.1	Discovery	E	5	1375.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172843	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 206	assembly
+GCA_003579065.1	Discovery	E	5	1363.0	Canada	2007.0	assembly	PRJNA342349	SAMN06172850	University of Calgary	Canada	2007.0	2018.0	Bos taurus	Herd 323	assembly
+GCA_003579085.1	Discovery	E	5	1351.0	Canada	2008.0	assembly	PRJNA342349	SAMN06172847	University of Calgary	Canada	2008.0	2018.0	Bos taurus	Herd 201	assembly
+GCA_003857115.1	Discovery	A	1	782.0	Australia	2015.0	assembly	PRJNA450155	SAMN08931093	The University of Queensland	Australia	2015.0	2018.0	Homo sapiens	Anterior Nose	assembly
+GCA_003857145.1	Discovery	Basal	32	805.0	Australia	2015.0	assembly	PRJNA450155	SAMN08931095	The University of Queensland	Australia	2015.0	2018.0	Homo sapiens	Anterior Nose	assembly
+GCA_006540355.1	Discovery	A	39	759.0	Japan	2018.0	assembly	PRJNA503754	SAMN10373493	Teikyo University Institute of Medical Mycology	Japan	2018.0	2019.0		Laboratory environment	assembly
+GCA_007667925.1	Discovery	A	1	790.0	USA	2018.0	assembly	PRJNA543692	SAMN11792604	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_007667965.1	Discovery	A	1	793.0	USA	2018.0	assembly	PRJNA543692	SAMN11792602	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_007667995.1	Discovery	A	1	793.0	USA	2018.0	assembly	PRJNA543692	SAMN11792600	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_007668005.1	Discovery	A	1	791.0	USA	2018.0	assembly	PRJNA543692	SAMN11792601	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_007672395.1	Discovery	F	80	1415.0	USA	2018.0	assembly	PRJNA543692	SAMN11792587	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_007672495.1	Discovery	Basal	31	1376.0	USA	2018.0	assembly	PRJNA543692	SAMN11792583	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_007677445.1	Discovery	C	4	1361.0	USA	2018.0	assembly	PRJNA543692	SAMN11792401	BGI	USA	2018.0	2019.0		environmental	assembly
+GCA_009663495.1	Discovery	B	3	871.0	Ireland	2016.0	assembly	PRJNA578371	SAMN13058796	APC Microbiome Ireland	Ireland	2016.0	2019.0	Homo sapiens	toe web-space skin	assembly
+GCA_012926605.1	Discovery	L	6	18.0	China	2018.0	assembly	PRJNA626360	SAMN14639568	Huashan Hospitial of Fudan University	China	2018.0	2020.0	Homo sapiens	CSF	assembly
+GCA_012926635.1	Discovery	L	6	23.0	China	2018.0	assembly	PRJNA626360	SAMN14639567	Huashan Hospitial of Fudan University	China	2018.0	2020.0	Homo sapiens	catheter	assembly
+GCA_012926645.1	Discovery	L	6	23.0	China	2018.0	assembly	PRJNA626360	SAMN14639565	Huashan Hospitial of Fudan University	China	2018.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926665.1	Discovery	L	6	23.0	China	2018.0	assembly	PRJNA626360	SAMN14639566	Huashan Hospitial of Fudan University	China	2018.0	2020.0	Homo sapiens	catheter	assembly
+GCA_012926705.1	Discovery	L	6	25.0	China	2017.0	assembly	PRJNA626360	SAMN14639562	Huashan Hospitial of Fudan University	China	2017.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926715.1	Discovery	L	6	12.0	China	2017.0	assembly	PRJNA626360	SAMN14639561	Huashan Hospitial of Fudan University	China	2017.0	2020.0	Homo sapiens	peritoneal	assembly
+GCA_012926735.1	Discovery	L	6	18.0	China	2017.0	assembly	PRJNA626360	SAMN14639564	Huashan Hospitial of Fudan University	China	2017.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926745.1	Discovery	L	6	16.0	China	2017.0	assembly	PRJNA626360	SAMN14639563	Huashan Hospitial of Fudan University	China	2017.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926825.1	Discovery	Basal	3	405.0	China	2017.0	assembly	PRJNA626360	SAMN14639558	Huashan Hospitial of Fudan University	China	2017.0	2020.0	Homo sapiens	catheter	assembly
+GCA_012926835.1	Discovery	L	6	9.0	China	2015.0	assembly	PRJNA626360	SAMN14639555	Huashan Hospitial of Fudan University	China	2015.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926845.1	Discovery	C	4	1363.0	China	2015.0	assembly	PRJNA626360	SAMN14639556	Huashan Hospitial of Fudan University	China	2015.0	2020.0	Homo sapiens	sputum	assembly
+GCA_012926855.1	Discovery	L	6	8.0	China	2015.0	assembly	PRJNA626360	SAMN14639557	Huashan Hospitial of Fudan University	China	2015.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926865.1	Discovery	L	6	8.0	China	2015.0	assembly	PRJNA626360	SAMN14639554	Huashan Hospitial of Fudan University	China	2015.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926925.1	Discovery	L	6	21.0	China	2013.0	assembly	PRJNA626360	SAMN14639552	Huashan Hospitial of Fudan University	China	2013.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926945.1	Discovery	L	6	10.0	China	2012.0	assembly	PRJNA626360	SAMN14639549	Huashan Hospitial of Fudan University	China	2012.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926955.1	Discovery	L	6	15.0	China	2012.0	assembly	PRJNA626360	SAMN14639550	Huashan Hospitial of Fudan University	China	2012.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926965.1	Discovery	L	6	5.0	China	2013.0	assembly	PRJNA626360	SAMN14639553	Huashan Hospitial of Fudan University	China	2013.0	2020.0	Homo sapiens	blood	assembly
+GCA_012926975.1	Discovery	L	6	14.0	China	2012.0	assembly	PRJNA626360	SAMN14639551	Huashan Hospitial of Fudan University	China	2012.0	2020.0	Homo sapiens	blood	assembly
+GCA_012927025.1	Discovery	L	6	9.0	China	2012.0	assembly	PRJNA626360	SAMN14639548	Huashan Hospitial of Fudan University	China	2012.0	2020.0	Homo sapiens	blood	assembly
+GCA_012927055.1	Discovery	L	6	13.0	China	2012.0	assembly	PRJNA626360	SAMN14639547	Huashan Hospitial of Fudan University	China	2012.0	2020.0	Homo sapiens	blood	assembly
+GCA_013267675.1	Discovery	F	80	1418.0	USA		assembly	PRJNA231221	SAMN11056468	US Food and Drug Administration	USA		2020.0	Homo sapiens	expectorated sputum	assembly
+GCA_013415405.1	Discovery	A	1	787.0	United Kingdom	2014.0	assembly	PRJNA643572	SAMN15420189	King's College London	United Kingdom	2014.0	2020.0	Mus musculus	Oral	assembly
+GCA_014266065.1	Discovery	F	2	1416.0	USA	2015.0	assembly	PRJNA657113	SAMN15815261	Jet Propulsion Laboratory, California Institute of Technology	USA	2015.0	2020.0			assembly
+GCA_014266085.1	Discovery	F	2	1375.0	USA	2015.0	assembly	PRJNA657113	SAMN15815262	Jet Propulsion Laboratory, California Institute of Technology	USA	2015.0	2020.0			assembly
+GCA_014266465.1	Discovery	B	3	789.0	USA	2015.0	assembly	PRJNA657113	SAMN15815267	Jet Propulsion Laboratory, California Institute of Technology	USA	2015.0	2020.0			assembly
+GCA_014266475.1	Discovery	F	2	1406.0	USA	2015.0	assembly	PRJNA657113	SAMN15815274	Jet Propulsion Laboratory, California Institute of Technology	USA	2015.0	2020.0			assembly
+GCA_014266725.1	Discovery	F	2	1406.0	USA	2015.0	assembly	PRJNA657113	SAMN15815273	Jet Propulsion Laboratory, California Institute of Technology	USA	2015.0	2020.0			assembly
+GCA_014267235.1	Discovery	F	2	1416.0	USA	2015.0	assembly	PRJNA657113	SAMN15815269	Jet Propulsion Laboratory, California Institute of Technology	USA	2015.0	2020.0			assembly
+GCA_014436645.1	Discovery	B	3	868.0	France	2010.0	assembly	PRJNA649214	SAMN15660214	Rouen University	France	2010.0	2020.0	Homo sapiens	scapula	assembly
+GCA_014635765.1	Discovery	F	2	1420.0	Not stated		assembly	PRJDB10511	SAMD00244878	WFCC-MIRCEN World Data Centre for Microorganisms (WDCM)	Not stated		2020.0			assembly
+GCA_015070475.1	Discovery	B	3	860.0	Germany	2018.0	assembly	PRJNA668279	SAMN16402357	University of Luebeck	Ghana	2018.0	2020.0	Homo sapiens	nasal mucosa	assembly
+GCA_015234665.1	Discovery	A	1	787.0	United Kingdom	2014.0	assembly	PRJNA671681	SAMN16540224	King's College London	United Kingdom	2014.0	2020.0	Mus musculus	Oral	assembly
+GCA_015243435.1	Discovery	B	3	875.0	Germany	2014.0	assembly	PRJNA557823	SAMN12419159	University Clinic Bonn	Germany	2014.0	2020.0		cat	assembly
+GCA_015273915.1	Discovery	A	1	774.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665268	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1482 from squamous cell carcinomas patient MST013	assembly
+GCA_015273955.1	Discovery	A	1	786.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665266	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1472 from squamous cell carcinomas patient MST012	assembly
+GCA_015273975.1	Discovery	A	1	774.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665267	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1482 from squamous cell carcinomas patient MST013	assembly
+GCA_015273985.1	Discovery	A	1	786.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665264	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1472 from squamous cell carcinomas patient MST012	assembly
+GCA_015273995.1	Discovery	A	1	786.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665265	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1472 from squamous cell carcinomas patient MST012	assembly
+GCA_015274025.1	Discovery	A	1	786.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665263	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1472 from squamous cell carcinomas patient MST012	assembly
+GCA_015274055.1	Discovery	A	1	786.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665262	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1472 from squamous cell carcinomas patient MST012	assembly
+GCA_015274095.1	Discovery	A	1	786.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665261	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1472 from squamous cell carcinomas patient MST012	assembly
+GCA_015274115.1	Discovery	Basal	14	1373.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665258	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1470 from squamous cell carcinomas patient MST012	assembly
+GCA_015274185.1	Discovery	Basal	14	1373.0	Australia	2016.0	assembly	PRJNA649052	SAMN15665255	University of Queensland	Australia	2016.0	2020.0	Homo sapiens	skin swab1470 from squamous cell carcinomas patient MST012	assembly
+GCA_015645195.1	Discovery	Basal	33	532.0	China	2019.0	assembly	PRJNA674911	SAMN16679761	Zhejiang University School of Medicine	Taiwan	2019.0	2020.0	Homo sapiens	blood	assembly
+GCA_015645205.1	Discovery	A	1	746.0	China	2019.0	assembly	PRJNA674911	SAMN16679764	Zhejiang University School of Medicine	Taiwan	2019.0	2020.0	Homo sapiens	blood	assembly
+GCA_015645265.1	Discovery	A	1	746.0	China	2018.0	assembly	PRJNA674911	SAMN16679759	Zhejiang University School of Medicine	Taiwan	2018.0	2020.0	Homo sapiens	blood	assembly
+GCA_015669425.1	Discovery	B	3	864.0	USA	2017.0	assembly	PRJNA637878	SAMN15532848	Icahn School of Medicine at Mount Sinai	USA	2017.0	2020.0	Homo sapiens	stool	assembly
+GCA_017167155.1	Discovery	Basal	10	964.0	USA	2018.0	assembly	PRJNA690512	SAMN17570252	Jet Propulsion Laboratory, California Institute of Technology	USA	2018.0	2021.0		International Space Station during MT-2	assembly
+GCA_017167295.1	Discovery	A	1	777.0	USA	2018.0	assembly	PRJNA690512	SAMN17570250	Jet Propulsion Laboratory, California Institute of Technology	USA	2018.0	2021.0		International Space Station during MT-2	assembly
+GCA_017315425.1	Discovery	F	2	1421.0	Denmark	1975.0	assembly	PRJNA702288	SAMN17937446	Aarhus University	Denmark	1975.0	2021.0	Homo sapiens	skin	assembly
+GCA_017315685.1	Discovery	F	2	1418.0	Denmark	2019.0	assembly	PRJNA702288	SAMN17937438	Aarhus University	Germany	2019.0	2021.0	Homo sapiens	skin	assembly
+GCA_017849765.1	Discovery	F	23	1410.0	India	2020.0	assembly	PRJNA692334	SAMN17614133	bioBiome, Inc.	Japan	2020.0	2021.0	Homo sapiens	skin of face; 6 single-cells amplified by MDA combined with human skin metagenome reads	assembly
+GCA_017849905.1	Discovery	A	1	736.0	India	2020.0	assembly	PRJNA692334	SAMN17614125	bioBiome, Inc.	Japan	2020.0	2021.0	Homo sapiens	skin of face; 4 single-cells amplified by MDA combined with human skin metagenome reads	assembly
+GCA_017849935.1	Discovery	F	80	1411.0	India	2020.0	assembly	PRJNA692334	SAMN17614124	bioBiome, Inc.	Japan	2020.0	2021.0	Homo sapiens	skin of face; 6 single-cells amplified by MDA combined with human skin metagenome reads	assembly
+GCA_018407735.1	Discovery	F	2	1403.0	United Kingdom	2016.0	assembly	PRJNA722783	SAMN18793319	Wenzhou-Kean University: Kean University - Wenzhou Campus	United Kingdom	2016.0	2021.0	Homo sapiens		assembly
+GCA_018407745.1	Discovery	Basal	19	1173.0	United Kingdom	2016.0	assembly	PRJNA722783	SAMN18793317	Wenzhou-Kean University: Kean University - Wenzhou Campus	United Kingdom	2016.0	2021.0	Homo sapiens		assembly
+GCA_018407905.1	Discovery	Basal	37	647.0	United Kingdom	2016.0	assembly	PRJNA722783	SAMN18793313	Wenzhou-Kean University: Kean University - Wenzhou Campus	United Kingdom	2016.0	2021.0	Homo sapiens		assembly
+GCA_900068995.1	Discovery	A	1	750.0	Morocco	2009.0	assembly	PRJEB8890	SAMEA3661573	Department of Biosecurity PCL3	France	2009.0	2015.0	Homosapien	genomic DNA	assembly
+GCF_027664685.1	External		80	1410.0			assembly	PRJNA903559	SAMN31808421	BGI-Shenzhen	China	2014.0	2023.0	Homo sapiens		assembly
+GCF_029917325.1	External		42	1375.0			assembly	PRJNA46333	SAMN31818811	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens		assembly
+GCF_029917375.1	External		42	1375.0			assembly	PRJNA46333	SAMN31818812	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens		assembly
+GCF_029918385.1	External		42	1374.0			assembly	PRJNA46333	SAMN31818759	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens		assembly
+GCF_029918685.1	External		3	864.0			assembly	PRJNA46333	SAMN31818745	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens		assembly
+GCF_029918985.1	External		3	866.0			assembly	PRJNA46333	SAMN31818727	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens		assembly
+GCF_029924965.1	External		3	869.0			assembly	PRJNA46333	SAMN31818702	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029924985.1	External		3	870.0			assembly	PRJNA46333	SAMN31818701	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029925065.1	External		42	1373.0			assembly	PRJNA46333	SAMN31818696	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029925075.1	External		42	1372.0			assembly	PRJNA46333	SAMN31818697	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029925625.1	External		1	768.0			assembly	PRJNA46333	SAMN31818648	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029926435.1	External		42	1375.0			assembly	PRJNA46333	SAMN31818689	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029926445.1	External		42	1375.0			assembly	PRJNA46333	SAMN31818687	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029926485.1	External		42	1374.0			assembly	PRJNA46333	SAMN31818686	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029926805.1	External			865.0			assembly	PRJNA46333	SAMN31818647	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029927345.1	External		2	1414.0			assembly	PRJNA46333	SAMN31818580	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029927385.1	External		1	766.0			assembly	PRJNA46333	SAMN31818577	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029927405.1	External		1	766.0			assembly	PRJNA46333	SAMN31818575	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029927425.1	External		1	766.0			assembly	PRJNA46333	SAMN31818576	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029928775.1	External		2	1414.0			assembly	PRJNA46333	SAMN31818634	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029928945.1	External		2	1414.0			assembly	PRJNA46333	SAMN31818579	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029928965.1	External		2	1414.0			assembly	PRJNA46333	SAMN31818578	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_029928985.1	External		1	766.0			assembly	PRJNA46333	SAMN31818574	NISC - NIH Intramural Sequencing Center	USA	2014.0	2023.0	Homo sapiens	skin	assembly
+GCF_030218245.1	External		2	1414.0			assembly	PRJNA970254	SAMN34996472	Loyola University Chicago	USA	2017.0	2023.0	Homo sapiens		assembly
+GCF_031625035.1	External		6	24.0			assembly	PRJNA748212	SAMN20309843	Zhejiang University	China	2017.0	2023.0	Homo sapiens	CVC	assembly
+GCF_031625055.1	External		6	20.0			assembly	PRJNA748212	SAMN20309842	Zhejiang University	China	2017.0	2023.0	Homo sapiens	CVC	assembly
+GCF_031625075.1	External		6	12.0			assembly	PRJNA748212	SAMN20309840	Zhejiang University	China	2016.0	2023.0	Homo sapiens	blood	assembly
+GCF_031625085.1	External		6	19.0			assembly	PRJNA748212	SAMN20309841	Zhejiang University	China	2017.0	2023.0	Homo sapiens	blood	assembly
+GCF_031625115.1	External		6	10.0			assembly	PRJNA748212	SAMN20309838	Zhejiang University	China	2016.0	2023.0	Homo sapiens	blood	assembly
+GCF_031625135.1	External		6	10.0			assembly	PRJNA748212	SAMN20309837	Zhejiang University	China	2016.0	2023.0	Homo sapiens	blood	assembly
+GCF_031625195.1	External		6	14.0			assembly	PRJNA748212	SAMN20309839	Zhejiang University	China	2016.0	2023.0	Homo sapiens	PICC	assembly
+GCF_031630835.1	External		3	870.0			assembly	PRJNA938073	SAMN33424495	Munster Technological University	Ireland	2014.0	2023.0	Homo sapiens	blood	assembly
+GCF_031630915.1	External		17	1124.0			assembly	PRJNA938073	SAMN33424491	Munster Technological University	Ireland	2014.0	2023.0	Homo sapiens	blood	assembly
+GCF_031631015.1	External		4	1363.0			assembly	PRJNA938073	SAMN33424486	Munster Technological University	Ireland	2014.0	2023.0	Homo sapiens	blood	assembly
+GCF_031727675.1	External		2	1416.0			assembly	PRJNA986048	SAMN35843283	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031727775.1	External		2	1412.0			assembly	PRJNA986048	SAMN35843275	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031727795.1	External		3	865.0			assembly	PRJNA986048	SAMN35843282	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031727895.1	External		80	1408.0			assembly	PRJNA986048	SAMN35843280	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031727905.1	External			768.0			assembly	PRJNA986048	SAMN35843281	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031727975.1	External		80	1416.0			assembly	PRJNA986048	SAMN35843279	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031727995.1	External		3	808.0			assembly	PRJNA986048	SAMN35843278	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031728615.1	External		3	863.0			assembly	PRJNA986048	SAMN35843276	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732555.1	External		1	772.0			assembly	PRJNA986048	SAMN35843272	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732575.1	External		3	879.0			assembly	PRJNA986048	SAMN35843273	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732595.1	External		80	1417.0			assembly	PRJNA986048	SAMN35843271	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732615.1	External		2	1417.0			assembly	PRJNA986048	SAMN35843267	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732635.1	External		44	1417.0			assembly	PRJNA986048	SAMN35843270	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732655.1	External		9	728.0			assembly	PRJNA986048	SAMN35843268	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732675.1	External		3	863.0			assembly	PRJNA986048	SAMN35843266	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732695.1	External		2	1415.0			assembly	PRJNA986048	SAMN35843269	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732715.1	External		3	888.0			assembly	PRJNA986048	SAMN35843265	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732735.1	External		3	877.0			assembly	PRJNA986048	SAMN35843274	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_031732775.1	External		2	1415.0			assembly	PRJNA986048	SAMN35843277	NHGRI/NIH	USA		2023.0	Homo sapiens	skin swab	assembly
+GCF_034427945.1	External		3	868.0			assembly	PRJNA1046043	SAMN38470372	Loyola University Chicago	USA	2023.0	2023.0	Homo sapiens	oral cavity swab	assembly
+GCF_035779635.1	External		16	1270.0			assembly	PRJNA636233	SAMN27485573	NEOSTAR_Indo-UK Project on AMR	India	2019.0	2024.0	Homo sapiens		assembly
+GCF_036282965.1	External		6	10.0			assembly	PRJNA748212	SAMN23101365	Zhejiang University	China	2016.0	2024.0	Homo sapiens	blood	assembly
+GCF_036282985.1	External		1	773.0			assembly	PRJNA748212	SAMN23101366	Zhejiang University	China	2016.0	2024.0	Homo sapiens	PICC tip	assembly
+GCF_036419755.1	External		3	865.0			assembly	PRJNA546603	SAMN28561907	NHGRI/NIH	USA		2024.0	Homo sapiens	skin	assembly
+GCF_036420095.1	External		2	1409.0			assembly	PRJNA546603	SAMN28561909	NHGRI/NIH	USA		2024.0	Homo sapiens	skin	assembly
+GCF_036420115.1	External		1	770.0			assembly	PRJNA546603	SAMN28561908	NHGRI/NIH	USA		2024.0	Homo sapiens	skin	assembly
+GCF_036884305.1	External		21	760.0			assembly	PRJNA842419	SAMN28663398	UAE University	United Arab Emirates	2018.0	2024.0		sabkha (salt flat) environment	assembly
+GCF_037145935.1	External		2	1411.0			assembly	PRJNA1023190	SAMN37642887	University of Wisconsin-Madison	nan	2022.0	2024.0		mosquito	assembly
+GCF_037195425.1	External		7	1365.0			assembly	PRJNA1066785	SAMN39504582	University of Minho	United Kingdom	2020.0	2024.0	Homo sapiens		assembly
+GCF_037417435.1	External		7	1365.0			assembly	PRJNA1066785	SAMN39504581	University of Minho	United Kingdom	2020.0	2024.0	Homo sapiens		assembly
+GCF_037699545.1	External		3	860.0			assembly	PRJNA1039280	SAMN39542572	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037699585.1	External		80	1418.0			assembly	PRJNA1039280	SAMN39542569	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037699645.1	External		2	1413.0			assembly	PRJNA1039280	SAMN39542568	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037699705.1	External		2	1414.0			assembly	PRJNA1039280	SAMN39542564	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037699775.1	External		50	1412.0			assembly	PRJNA1039280	SAMN39542567	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037699885.1	External		3	859.0			assembly	PRJNA1039280	SAMN39542562	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037784285.1	External		80	1417.0			assembly	PRJNA1039280	SAMN39542571	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037784355.1	External		4	1356.0			assembly	PRJNA1039280	SAMN39542570	Yale University	USA	2022.0	2024.0	Homo sapiens	skin	assembly
+GCF_037938205.1	External		17	1121.0			assembly	PRJNA1050907	SAMN39465548	KAUST	Saudi Arabia	2022.0	2024.0			assembly
+GCF_039547355.1	External		1	786.0			assembly	PRJNA1106471	SAMN41134804	Liverpool School of Tropical Medicine	United Kingdom	2023.0	2024.0		Hospital door handles	assembly
+GCF_039640675.1	External		6	20.0			assembly	PRJNA748212	SAMN23101375	Zhejiang University	China	2017.0	2024.0	Homo sapiens	CVC	assembly
+GCF_039641285.1	External		6	7.0			assembly	PRJNA748212	SAMN23101376	Zhejiang University	China	2012.0	2024.0	Homo sapiens	blood	assembly
+GCF_039668405.1	External		6	23.0			assembly	PRJNA1077915	SAMN39985001	The First Affiliated Hospital of Zhengzhou University	China	2020.0	2024.0		hospital	assembly
+GCF_039732995.1	External		6	12.0			assembly	PRJNA1077915	SAMN39985006	The First Affiliated Hospital of Zhengzhou University	China	2023.0	2024.0		hospital	assembly
+GCF_039733025.1	External		46	50.0			assembly	PRJNA1077915	SAMN39985000	The First Affiliated Hospital of Zhengzhou University	China	2021.0	2024.0		hospital	assembly
+GCF_039733035.1	External		6	23.0			assembly	PRJNA1077915	SAMN39985002	The First Affiliated Hospital of Zhengzhou University	China	2022.0	2024.0		hospital	assembly
+GCF_039748315.1	External		6	25.0			assembly	PRJNA1077915	SAMN39985004	The First Affiliated Hospital of Zhengzhou University	China	2022.0	2024.0		hospital	assembly
+GCF_039748335.1	External		6	14.0			assembly	PRJNA1077915	SAMN39985005	The First Affiliated Hospital of Zhengzhou University	China	2022.0	2024.0		hospital	assembly
+GCF_039748355.1	External		6	27.0			assembly	PRJNA1077915	SAMN39985003	The First Affiliated Hospital of Zhengzhou University	China	2022.0	2024.0		hospital	assembly
+GCF_039748375.1	External		6	15.0			assembly	PRJNA1077915	SAMN39984997	The First Affiliated Hospital of Zhengzhou University	China	2020.0	2024.0		hospital	assembly
+GCF_039748395.1	External		6	26.0			assembly	PRJNA1077915	SAMN39984999	The First Affiliated Hospital of Zhengzhou University	China	2021.0	2024.0		hospital	assembly
+GCF_039748415.1	External		6	24.0			assembly	PRJNA1077915	SAMN39984998	The First Affiliated Hospital of Zhengzhou University	China	2021.0	2024.0		hospital	assembly
+GCF_039748425.1	External		6	29.0			assembly	PRJNA1077915	SAMN39984996	The First Affiliated Hospital of Zhengzhou University	China	2020.0	2024.0		hospital	assembly
+GCF_039748455.1	External		6	25.0			assembly	PRJNA1077915	SAMN39984995	The First Affiliated Hospital of Zhengzhou University	China	2020.0	2024.0		hospital	assembly
+GCF_039748475.1	External		6	22.0			assembly	PRJNA1077915	SAMN39984994	The First Affiliated Hospital of Zhengzhou University	China	2019.0	2024.0		hospital	assembly
+GCF_040365115.1	External		2	1409.0			assembly	PRJDB8042	SAMD00651069	Biological Resource Center, National Institute of Technology and Evaluation (NBRC)	Japan	2019.0	2024.0	Homo sapiens		assembly
+GCF_040719485.1	External		4	1365.0			assembly	PRJNA1107577	SAMN41327271	University of Alaska Anchorage	USA	2021.0	2024.0	Urocitellus parryii		assembly
+GCF_040736045.3	External		1	775.0			assembly	PRJNA1032276	SAMN38029094	Imperial College London	United Kingdom	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_040736555.3	External		7	1357.0			assembly	PRJNA1032276	SAMN38029093	Imperial College London	United Kingdom		2024.0	Homo sapiens	blood	assembly
+GCF_040736585.2	External		4	1364.0			assembly	PRJNA1032276	SAMN38029092	Imperial College London	United Kingdom	2013.0	2025.0	Homo sapiens	blood	assembly
+GCF_040736635.1	External		3	776.0			assembly	PRJNA1032276	SAMN38029091	Imperial College London	United Kingdom	2010.0	2024.0	Homo sapiens	synovial fluid	assembly
+GCF_040736665.1	External		60	1136.0			assembly	PRJNA1032276	SAMN38029090	Imperial College London	United Kingdom	2020.0	2024.0	Homo sapiens	tissue	assembly
+GCF_040736715.3	External		1	742.0			assembly	PRJNA1032276	SAMN38029089	Imperial College London	United Kingdom	2019.0	2025.0	Homo sapiens	cerebrospinal fluid	assembly
+GCF_040736725.3	External		1	759.0			assembly	PRJNA1032276	SAMN38029088	Imperial College London	United Kingdom	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_040736795.2	External		4	1358.0			assembly	PRJNA1032276	SAMN38029087	Imperial College London	United Kingdom	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_040736805.1	External		4	1360.0			assembly	PRJNA1032276	SAMN38029086	Imperial College London	United Kingdom	2019.0	2024.0	Homo sapiens	blood	assembly
+GCF_040736815.1	External		1	781.0			assembly	PRJNA1032276	SAMN38029085	Imperial College London	United Kingdom	2018.0	2024.0	Homo sapiens	pleural fluid	assembly
+GCF_040736845.1	External		1	765.0			assembly	PRJNA1032276	SAMN38029084	Imperial College London	United Kingdom	2018.0	2024.0	Homo sapiens	blood	assembly
+GCF_040736935.1	External		1	764.0			assembly	PRJNA1032276	SAMN38029083	Imperial College London	United Kingdom	2009.0	2024.0	Homo sapiens	nose swab	assembly
+GCF_040737085.1	External		10	961.0			assembly	PRJNA1032276	SAMN38029082	Imperial College London	United Kingdom	2020.0	2024.0	Homo sapiens	blood	assembly
+GCF_040737135.1	External		2	1413.0			assembly	PRJNA1032276	SAMN38029081	Imperial College London	United Kingdom	2020.0	2024.0	Homo sapiens	blood	assembly
+GCF_040737765.1	External		59	842.0			assembly	PRJNA1032276	SAMN38029080	Imperial College London	United Kingdom	2021.0	2024.0	Homo sapiens	blood	assembly
+GCF_040738415.3	External			1337.0			assembly	PRJNA1032276	SAMN38029079	Imperial College London	United Kingdom	2009.0	2025.0	Homo sapiens	tissue	assembly
+GCF_040738865.1	External		12	641.0			assembly	PRJNA1032276	SAMN38029078	Imperial College London	United Kingdom	2020.0	2024.0	Homo sapiens	blood	assembly
+GCF_040739095.1	External		1	759.0			assembly	PRJNA1032276	SAMN38029077	Imperial College London	United Kingdom	2015.0	2024.0	Homo sapiens	blood	assembly
+GCF_040739205.1	External		1	762.0			assembly	PRJNA1032276	SAMN38029076	Imperial College London	United Kingdom	2017.0	2024.0	Homo sapiens	vascular line tip	assembly
+GCF_040739255.1	External		1	745.0			assembly	PRJNA1032276	SAMN38029075	Imperial College London	United Kingdom	2011.0	2024.0	Homo sapiens	blood	assembly
+GCF_040739365.1	External		4	1364.0			assembly	PRJNA1032276	SAMN38029074	Imperial College London	nan		2024.0	Homo sapiens	healthy human skin	assembly
+GCF_040739495.1	Discovery		2				assembly	PRJNA1032276	SAMN38029073	Imperial College London	USA		2024.0	Homo sapiens	healthy human skin	assembly
+GCF_040947285.1	External		4	1367.0			assembly	PRJNA830888	SAMN34377728	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947305.1	External		4	1363.0			assembly	PRJNA830888	SAMN34377729	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947345.1	External		4	1364.0			assembly	PRJNA830888	SAMN34377727	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947365.1	External		4	1363.0			assembly	PRJNA830888	SAMN34377726	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947385.1	External		4	1363.0			assembly	PRJNA830888	SAMN34377725	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947405.1	External		4	1366.0			assembly	PRJNA830888	SAMN34377724	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947425.1	External		4	1364.0			assembly	PRJNA830888	SAMN34377723	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947445.1	External		4	1362.0			assembly	PRJNA830888	SAMN34377722	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947485.1	External		4	1363.0			assembly	PRJNA830888	SAMN34377721	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947505.1	External		2	1408.0			assembly	PRJNA830888	SAMN34377717	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_040947705.1	External		51	1415.0			assembly	PRJNA830888	SAMN34377710	University of Wisconsin - Madison	USA	2019.0	2024.0	Homo sapiens	skin	assembly
+GCF_041224105.1	External		7	1361.0			assembly	PRJNA1091319	SAMN40593561	Nanjing University	China	2021.0	2024.0	Mus musculus	Small intestine content of wild mouse	assembly
+GCF_041432615.1	External		3	820.0			assembly	PRJNA578828	SAMN30825742	Max-Delbrueck-Center for Molecular Medicine	United Kingdom	2015.0	2024.0	Homo sapiens	lung	assembly
+GCF_041432715.1	External		2	1414.0			assembly	PRJNA578828	SAMN30825741	Max-Delbrueck-Center for Molecular Medicine	United Kingdom	2015.0	2024.0	Homo sapiens	lung	assembly
+GCF_042900275.1	External		55	1338.0			assembly	PRJNA1106891	SAMN43993247	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1952.0	2024.0			assembly
+GCF_042900985.1	External		55	1337.0			assembly	PRJNA1106891	SAMN43993217	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1952.0	2024.0			assembly
+GCF_044472905.1	External		48	790.0			assembly	PRJNA1172672	SAMN44279034	University of Iowa	USA	2024.0	2024.0	Homo sapiens	Hip	assembly
+GCF_044542415.1	External		57	1399.0			assembly	PRJNA1106891	SAMN43996869	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_044542445.1	External		80	1409.0			assembly	PRJNA1106891	SAMN43996865	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_044542475.1	External		57	1400.0			assembly	PRJNA1106891	SAMN43996864	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_044548265.1	External		56	1404.0			assembly	PRJNA1106891	SAMN43996639	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_044753785.1	External		2	1412.0			assembly	PRJNA1106891	SAMN43997913	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_044756465.1	External		2	1411.0			assembly	PRJNA1106891	SAMN43997775	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_044901525.1	External		2	1415.0			assembly	PRJNA1106891	SAMN43995736	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	Togo		2024.0			assembly
+GCF_044901995.1	External		2	1412.0			assembly	PRJNA1106891	SAMN43997138	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2024.0			assembly
+GCF_045501195.1	External		1	750.0			assembly	PRJNA1185166	SAMN44694967	Sahlgrenska University Hospital	Sweden	2015.0	2024.0	Homo sapiens		assembly
+GCF_045501235.1	External		1	746.0			assembly	PRJNA1185166	SAMN44694965	Sahlgrenska University Hospital	Sweden	2015.0	2024.0	Homo sapiens		assembly
+GCF_045501255.1	External		1	746.0			assembly	PRJNA1185166	SAMN44694966	Sahlgrenska University Hospital	Sweden	2015.0	2024.0	Homo sapiens		assembly
+GCF_045501275.1	External		2	1406.0			assembly	PRJNA1185166	SAMN44694962	Sahlgrenska University Hospital	Sweden	2014.0	2024.0	Homo sapiens		assembly
+GCF_045501315.1	External		1	749.0			assembly	PRJNA1185166	SAMN44694963	Sahlgrenska University Hospital	Sweden	2014.0	2024.0	Homo sapiens		assembly
+GCF_045501335.1	External		1	749.0			assembly	PRJNA1185166	SAMN44694960	Sahlgrenska University Hospital	Sweden	2014.0	2024.0	Homo sapiens		assembly
+GCF_045501415.1	External		1	746.0			assembly	PRJNA1185166	SAMN44694957	Sahlgrenska University Hospital	Sweden	2013.0	2024.0	Homo sapiens		assembly
+GCF_045501455.1	External		1	747.0			assembly	PRJNA1185166	SAMN44694953	Sahlgrenska University Hospital	Sweden	2013.0	2024.0	Homo sapiens		assembly
+GCF_045501495.1	External		1	751.0			assembly	PRJNA1185166	SAMN44694952	Sahlgrenska University Hospital	Sweden	2015.0	2024.0	Homo sapiens		assembly
+GCF_047658115.1	External			1409.0			assembly	PRJNA1191350	SAMN46524916	University of York	United Kingdom	2023.0	2025.0	Homo sapiens	axilla	assembly
+GCF_050041545.1	External		1	743.0			assembly	PRJNA1250610	SAMN47947282	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041565.1	External		33	514.0			assembly	PRJNA1250610	SAMN47947280	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041605.1	External		1	740.0			assembly	PRJNA1250610	SAMN47947279	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041625.1	External		1	747.0			assembly	PRJNA1250610	SAMN47947278	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041645.1	External		1	744.0			assembly	PRJNA1250610	SAMN47947277	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041665.1	External		33	540.0			assembly	PRJNA1250610	SAMN47947276	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041685.1	External		33	539.0			assembly	PRJNA1250610	SAMN47947275	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041705.1	External		33	542.0			assembly	PRJNA1250610	SAMN47947274	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041725.1	External		33	542.0			assembly	PRJNA1250610	SAMN47947273	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041745.1	External		33	538.0			assembly	PRJNA1250610	SAMN47947272	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041765.1	External		33	540.0			assembly	PRJNA1250610	SAMN47947271	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041785.1	External		1	745.0			assembly	PRJNA1250610	SAMN47947270	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041805.1	External		1	746.0			assembly	PRJNA1250610	SAMN47947269	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041825.1	External		33	541.0			assembly	PRJNA1250610	SAMN47947268	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041845.1	External		33	536.0			assembly	PRJNA1250610	SAMN47947267	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041865.1	External		33	541.0			assembly	PRJNA1250610	SAMN47947265	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041885.1	External		33	536.0			assembly	PRJNA1250610	SAMN47947266	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041905.1	External		33	540.0			assembly	PRJNA1250610	SAMN47947264	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041925.1	External		33	534.0			assembly	PRJNA1250610	SAMN47947263	Chang Gung Memorial Hospital	Taiwan	2021.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041945.1	External		33	539.0			assembly	PRJNA1250610	SAMN47947262	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041965.1	External		33	540.0			assembly	PRJNA1250610	SAMN47947261	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050041985.1	External		1	749.0			assembly	PRJNA1250610	SAMN47947259	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042005.1	External		33	539.0			assembly	PRJNA1250610	SAMN47947260	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042025.1	External		33	535.0			assembly	PRJNA1250610	SAMN47947258	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042045.1	External		33	536.0			assembly	PRJNA1250610	SAMN47947257	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042065.1	External		33	534.0			assembly	PRJNA1250610	SAMN47947256	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042085.1	External		33	536.0			assembly	PRJNA1250610	SAMN47947255	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042105.1	External		1	745.0			assembly	PRJNA1250610	SAMN47947254	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042125.1	External		1	781.0			assembly	PRJNA1250610	SAMN47947253	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042145.1	External		1	742.0			assembly	PRJNA1250610	SAMN47947252	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042165.1	External		33	529.0			assembly	PRJNA1250610	SAMN47947251	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042185.1	External		33	529.0			assembly	PRJNA1250610	SAMN47947250	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042205.1	External		1	742.0			assembly	PRJNA1250610	SAMN47947249	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042225.1	External		3	661.0			assembly	PRJNA1250610	SAMN47947248	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042245.1	External		33	529.0			assembly	PRJNA1250610	SAMN47947247	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042265.1	External		33	530.0			assembly	PRJNA1250610	SAMN47947246	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042285.1	External		33	530.0			assembly	PRJNA1250610	SAMN47947245	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042305.1	External		3	869.0			assembly	PRJNA1250610	SAMN47947244	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042325.1	External		33	530.0			assembly	PRJNA1250610	SAMN47947243	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042345.1	External		33	528.0			assembly	PRJNA1250610	SAMN47947242	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042365.1	External		33	529.0			assembly	PRJNA1250610	SAMN47947241	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042385.1	External		33	527.0			assembly	PRJNA1250610	SAMN47947240	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042405.1	External			528.0			assembly	PRJNA1250610	SAMN47947239	Chang Gung Memorial Hospital	Taiwan	2014.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042425.1	External		33	526.0			assembly	PRJNA1250610	SAMN47947238	Chang Gung Memorial Hospital	Taiwan	2014.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042445.1	External		33	523.0			assembly	PRJNA1250610	SAMN47947237	Chang Gung Memorial Hospital	Taiwan	2014.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042465.1	External		33	525.0			assembly	PRJNA1250610	SAMN47947236	Chang Gung Memorial Hospital	Taiwan	2014.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042485.1	External		33	539.0			assembly	PRJNA1250610	SAMN47947235	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042505.1	External		1	745.0			assembly	PRJNA1250610	SAMN47947234	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042525.1	External		1	745.0			assembly	PRJNA1250610	SAMN47947233	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042545.1	External		1	708.0			assembly	PRJNA1250610	SAMN47947232	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042565.1	External		1	745.0			assembly	PRJNA1250610	SAMN47947231	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042585.1	External		33	540.0			assembly	PRJNA1250610	SAMN47947230	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042605.1	External		1	746.0			assembly	PRJNA1250610	SAMN47947229	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042625.1	External		33	537.0			assembly	PRJNA1250610	SAMN47947228	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042645.1	External		33	537.0			assembly	PRJNA1250610	SAMN47947227	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042665.1	External		33	538.0			assembly	PRJNA1250610	SAMN47947226	Chang Gung Memorial Hospital	Taiwan	2020.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042685.1	External		33	536.0			assembly	PRJNA1250610	SAMN47947225	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042705.1	External		1	744.0			assembly	PRJNA1250610	SAMN47947224	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050042725.1	External		1	745.0			assembly	PRJNA1250610	SAMN47947223	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043835.1	External		33	533.0			assembly	PRJNA1250610	SAMN47947222	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043855.1	External		1	744.0			assembly	PRJNA1250610	SAMN47947221	Chang Gung Memorial Hospital	Taiwan	2019.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043875.1	External		33	533.0			assembly	PRJNA1250610	SAMN47947220	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043895.1	External		1	746.0			assembly	PRJNA1250610	SAMN47947219	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043915.1	External		33	534.0			assembly	PRJNA1250610	SAMN47947218	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043935.1	External		33	533.0			assembly	PRJNA1250610	SAMN47947217	Chang Gung Memorial Hospital	Taiwan	2018.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043975.1	External		33	533.0			assembly	PRJNA1250610	SAMN47947216	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050043995.1	External		33	532.0			assembly	PRJNA1250610	SAMN47947215	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044015.1	External		33	528.0			assembly	PRJNA1250610	SAMN47947214	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044035.1	External		33	529.0			assembly	PRJNA1250610	SAMN47947213	Chang Gung Memorial Hospital	Taiwan	2017.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044055.1	External		33	528.0			assembly	PRJNA1250610	SAMN47947212	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044075.1	External		33	531.0			assembly	PRJNA1250610	SAMN47947211	Chang Gung Memorial Hospital	Taiwan	2016.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044095.1	External		33	527.0			assembly	PRJNA1250610	SAMN47947210	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044115.1	External		33	528.0			assembly	PRJNA1250610	SAMN47947209	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044135.1	External		33	524.0			assembly	PRJNA1250610	SAMN47947207	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044155.1	External		33	528.0			assembly	PRJNA1250610	SAMN47947208	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044175.1	External		33	525.0			assembly	PRJNA1250610	SAMN47947206	Chang Gung Memorial Hospital	Taiwan	2015.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044195.1	External		33	523.0			assembly	PRJNA1250610	SAMN47947204	Chang Gung Memorial Hospital	Taiwan	2014.0	2025.0	Homo sapiens	blood	assembly
+GCF_050044215.1	External		33	525.0			assembly	PRJNA1250610	SAMN47947205	Chang Gung Memorial Hospital	Taiwan	2014.0	2025.0	Homo sapiens	blood	assembly
+GCF_050059935.1	External		10	958.0			assembly	PRJNA1203953	SAMN46006306	CollaBio Genomics and Bioinformatics Solutions	Malaysia	2024.0	2025.0	Homo sapiens	nasal swab	assembly
+GCF_050268145.1	External		2	1402.0			assembly	PRJNA1106891	SAMN46054431	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2025.0			assembly
+GCF_050270735.1	External			1360.0			assembly	PRJNA1106891	SAMN46054175	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2025.0			assembly
+GCF_050270955.1	External		2	1413.0			assembly	PRJNA1106891	SAMN46054167	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2025.0			assembly
+GCF_050271115.1	External			1331.0			assembly	PRJNA1106891	SAMN46054165	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2025.0			assembly
+GCF_050271135.1	External		7	1357.0			assembly	PRJNA1106891	SAMN46054163	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	Peru		2025.0			assembly
+GCF_050272055.1	External			1302.0			assembly	PRJNA1106891	SAMN46054129	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2025.0			assembly
+GCF_050272955.1	External			1401.0			assembly	PRJNA1106891	SAMN46054101	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1968.0	2025.0			assembly
+GCF_050274155.1	External		7	1357.0			assembly	PRJNA1106891	SAMN46054062	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1977.0	2025.0			assembly
+GCF_050274195.1	External		80	1413.0			assembly	PRJNA1106891	SAMN46054061	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1976.0	2025.0			assembly
+GCF_050275815.1	External		10	970.0			assembly	PRJNA1106891	SAMN46054005	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	China		2025.0			assembly
+GCF_050280945.1	External		2	1388.0			assembly	PRJNA1106891	SAMN46054530	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan		2025.0			assembly
+GCF_050916415.1	External		72	1371.0			assembly	PRJNA1045374	SAMN38441448	Jeonbuk National University	South Korea	2022.0	2025.0		Deonjang	assembly
+GCF_051235565.1	External		1	774.0			assembly	PRJNA1131951	SAMN48784099	UCSI University	Malaysia	2024.0	2025.0	Homo sapiens		assembly
+GCF_053620755.1	External		4	1365.0			assembly	PRJNA1329862	SAMN51482103	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621015.1	External		2	1409.0			assembly	PRJNA1329879	SAMN51482852	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621035.1	External		2	1414.0			assembly	PRJNA1329763	SAMN51493535	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621075.1	External			1404.0			assembly	PRJNA1329672	SAMN51431081	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621215.1	External		2	1422.0			assembly	PRJNA1329431	SAMN51431547	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621275.1	External		4	1365.0			assembly	PRJNA1329800	SAMN51492051	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621755.1	External			1419.0			assembly	PRJNA1329424	SAMN51432602	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053621775.1	External		2	1419.0			assembly	PRJNA1329716	SAMN51431653	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053622075.1	External		2	1416.0			assembly	PRJNA1329523	SAMN51432544	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053622115.1	External			1405.0			assembly	PRJNA1329711	SAMN51432604	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053623255.1	External		2	1399.0			assembly	PRJNA1329928	SAMN51492874	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053623315.1	External		3	878.0			assembly	PRJNA1329738	SAMN51482830	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053623595.1	External		2	1398.0			assembly	PRJNA1329522	SAMN51431161	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053624095.1	External		80	1419.0			assembly	PRJNA1329451	SAMN51432533	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053624195.1	External		4	1362.0			assembly	PRJNA1329722	SAMN51492373	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053624255.1	External		80	1417.0			assembly	PRJNA1329920	SAMN51482857	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053624295.1	External			1404.0			assembly	PRJNA1329908	SAMN51482856	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053624875.1	External		2	1419.0			assembly	PRJNA1329564	SAMN51432673	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053625315.1	External		2	1399.0			assembly	PRJNA1329751	SAMN51492728	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053625635.1	External		3	826.0			assembly	PRJNA1329563	SAMN51432672	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053626115.1	External		3	788.0			assembly	PRJNA1329388	SAMN51432667	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053626435.1	External		80	1419.0			assembly	PRJNA1329819	SAMN51492727	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053626555.1	External		2	1419.0			assembly	PRJNA1329906	SAMN51482827	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053626775.1	External		2	1419.0			assembly	PRJNA1329828	SAMN51492057	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_053626975.1	External		2	1414.0			assembly	PRJNA1329403	SAMN51431291	DOE Joint Genome Institute	nan		2025.0			assembly
+GCF_054461235.1	External			823.0			assembly	PRJNA1392203	SAMN54253745	Universiti Malaysia Pahang Al-Sultan Abdullah	Malaysia	2025.0	2026.0		bread dough	assembly
+GCF_054491615.1	External		10	964.0			assembly	PRJNA1377288	SAMN53767950	University of Southampton	Malaysia	2025.0	2026.0	Homo sapiens	Left arm	assembly
+GCF_054491635.1	External		2	1406.0			assembly	PRJNA1377288	SAMN53767949	University of Southampton	Malaysia	2025.0	2026.0	Homo sapiens	Left ear	assembly
+GCF_054491645.1	External		1	788.0			assembly	PRJNA1377288	SAMN53767948	University of Southampton	Malaysia	2025.0	2026.0	Homo sapiens	Left ear	assembly
+GCF_054634435.1	External		5	1374.0			assembly	PRJNA1402445	SAMN54596224	McGill University	Canada	2025.0	2026.0	Bos taurus	Dairy milk	assembly
+GCF_054634455.1	External		5	1374.0			assembly	PRJNA1402445	SAMN54596222	McGill University	Canada	2025.0	2026.0	Bos taurus	Dairy milk	assembly
+GCF_054634715.1	External		5	1374.0			assembly	PRJNA1402445	SAMN54596210	McGill University	Canada	2025.0	2026.0	Bos taurus	Dairy milk	assembly
+GCF_054792995.1	External		4	1364.0			assembly	PRJNA1330851	SAMN54752587	University Childrens Hospital Tuebingen	Germany	2021.0	2026.0	Homo sapiens	human skin	assembly
+GCF_054793015.1	External		4	1363.0			assembly	PRJNA1330851	SAMN54752586	University Childrens Hospital Tuebingen	Germany	2021.0	2026.0	Homo sapiens	human skin	assembly
+GCF_054793035.1	External		4	1364.0			assembly	PRJNA1330851	SAMN54752585	University Childrens Hospital Tuebingen	Germany	2021.0	2026.0	Homo sapiens	human skin	assembly
+GCF_054793055.1	External		1	781.0			assembly	PRJNA1330851	SAMN54752584	University Childrens Hospital Tuebingen	Germany	2021.0	2026.0	Homo sapiens	bloodstream	assembly
+GCF_054793065.1	External		1	709.0			assembly	PRJNA1330851	SAMN54752583	University Childrens Hospital Tuebingen	Germany	2021.0	2026.0	Homo sapiens	bloodstream	assembly
+GCF_054793095.1	External		1	781.0			assembly	PRJNA1330851	SAMN54752582	University Childrens Hospital Tuebingen	Germany	2021.0	2026.0	Homo sapiens	bloodstream	assembly
+GCF_054795765.1	External		1	724.0			assembly	PRJNA1406489	SAMN54772862	Sir Run Run Shaw Hospital	China	2019.0	2026.0	Homo sapiens	blood	assembly
+GCF_055567135.1	External			1409.0			assembly	PRJNA1106891	SAMN55300124	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1957.0	2026.0			assembly
+GCF_055587385.1	External		2	1415.0			assembly	PRJNA1106891	SAMN55301906	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1982.0	2026.0			assembly
+GCF_055587405.1	External		2	1416.0			assembly	PRJNA1106891	SAMN55301905	The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology	nan	1982.0	2026.0			assembly
+GCF_056154065.1	External		1	743.0			assembly	PRJNA1007871	SAMN37101270	State University of Rio de Janeiro	Brazil	2014.0	2026.0	Homo sapiens	blood	assembly
+GCF_056352615.1	External		10	969.0			assembly	PRJNA1438940	SAMN56552911	wenzhou medical university	China	2025.0	2026.0	Homo sapiens	skin swab	assembly
+GCF_056352635.1	External		3	866.0			assembly	PRJNA1438940	SAMN56552905	wenzhou medical university	China	2025.0	2026.0	Homo sapiens	skin swab	assembly
+GCF_056352695.1	External		7	1366.0			assembly	PRJNA1438940	SAMN56552901	wenzhou medical university	China	2025.0	2026.0	Homo sapiens	skin swab	assembly
+GCF_056354015.1	External		3	872.0			assembly	PRJNA1438940	SAMN56552907	wenzhou medical university	China	2025.0	2026.0	Homo sapiens	skin swab	assembly
+GCF_056640615.1	External		7	1362.0			assembly	PRJNA1433427	SAMN56364144	TUM, ZIEL - Core Facility Microbiome	Germany	2025.0	2026.0	Homo sapiens		assembly
+GCF_057502055.1	External		1	786.0			assembly				nan					NOT FOUND
+GCF_057531155.1	External		3	881.0			assembly	PRJDB40238	SAMD01814116	Fukuoka Institute of Technology	Japan	2017.0	2026.0	Homo sapiens	human nasal cavity	assembly
+GCF_057584935.1	External			798.0			assembly				nan					NOT FOUND
+GCF_057584945.1	External			798.0			assembly				nan					NOT FOUND
+GCF_058177125.1	External			787.0			assembly	PRJNA1247435	SAMN47812962	Bielefeld University	Germany	2021.0	2026.0	Homo sapiens		assembly
+GCF_058182065.1	External			1413.0			assembly	PRJNA1247435	SAMN47812940	Bielefeld University	Germany	2021.0	2026.0	Homo sapiens		assembly
+GCF_965118985.1	External		1	779.0			assembly	PRJEB60605	SAMEA117624630	The French Research Institute for Exploitation of the Sea	France	2010.0	2025.0		bacterial strain isolated from fresh salmon	assembly
+GCF_982707405.1	External		3	792.0			assembly	PRJEB112106	SAMEA122247651	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+GCF_982714365.1	External		2	1409.0			assembly	PRJEB112106	SAMEA122247990	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+GCF_982715845.1	External		2	1408.0			assembly	PRJEB112106	SAMEA122248093	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+GCF_982721455.1	External			1389.0			assembly	PRJEB112106	SAMEA122247925	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+GCF_982727745.1	External		2	1409.0			assembly	PRJEB112106	SAMEA122248376	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+GCF_982757195.1	External		2	1396.0			assembly	PRJEB112106	SAMEA122248112	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+GCF_982758565.1	External		2	1410.0			assembly	PRJEB112106	SAMEA122248553	Sun Yat-sen University Cancer Center	China	2024.0	2026.0	Homo sapiens	nasopharyngeal carcinoma	assembly
+SRR12762905	Discovery	F	2	1405.0	USA	2019.0	sra_run	PRJNA665534	SAMN16337249	MARQUETTE UNIVERSITY	USA	2019.0	2020.0			sra_runinfo
+SRR12875637	Discovery	Basal	11	1194.0	Israel		sra_run	PRJNA669827	SAMN16475864	WEIZMANN INSTITUTE OF SCIENCE	Israel		2021.0			sra_runinfo
+SRR7741964	Discovery	B	3	870.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900805	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741965	Discovery	F	2	1411.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900806	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741966	Discovery	A	1	744.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900801	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741967	Discovery	A	1	757.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900802	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741968	Discovery	A	1	760.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900803	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741969	Discovery	F	80	1412.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900804	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741970	Discovery	A	1	756.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900797	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741971	Discovery	A	1	756.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900798	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741972	Discovery	A	1	759.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900799	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741973	Discovery	A	1	751.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900800	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7741974	Discovery	A	1	778.0	Australia		sra_run	PRJNA398301	SAMN09900918	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7741975	Discovery	A	1	784.0	Australia		sra_run	PRJNA398301	SAMN09900917	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7741976	Discovery	A	1	754.0	New Zealand	2011.0	sra_run	PRJNA398301	SAMN09900875	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2011.0	2018.0			sra_runinfo
+SRR7741977	Discovery	A	1	752.0	New Zealand	2011.0	sra_run	PRJNA398301	SAMN09900876	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2011.0	2018.0			sra_runinfo
+SRR7741978	Discovery	A	1	753.0	New Zealand	2010.0	sra_run	PRJNA398301	SAMN09900869	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2010.0	2018.0			sra_runinfo
+SRR7741979	Discovery	A	1	751.0	New Zealand	2010.0	sra_run	PRJNA398301	SAMN09900870	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2010.0	2018.0			sra_runinfo
+SRR7741980	Discovery	A	1	759.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900867	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7741981	Discovery	A	1	751.0	New Zealand	2010.0	sra_run	PRJNA398301	SAMN09900868	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2010.0	2018.0			sra_runinfo
+SRR7741982	Discovery	F	2	1413.0	New Zealand	2007.0	sra_run	PRJNA398301	SAMN09900873	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2007.0	2018.0			sra_runinfo
+SRR7741983	Discovery	A	1	753.0	New Zealand	2011.0	sra_run	PRJNA398301	SAMN09900874	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2011.0	2018.0			sra_runinfo
+SRR7741984	Discovery	A	1	752.0	New Zealand	2010.0	sra_run	PRJNA398301	SAMN09900871	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2010.0	2018.0			sra_runinfo
+SRR7741985	Discovery	A	1	749.0	New Zealand	2007.0	sra_run	PRJNA398301	SAMN09900872	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2007.0	2018.0			sra_runinfo
+SRR7741986	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900884	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741987	Discovery	F	2	1404.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900883	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741988	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900882	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741989	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900881	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741990	Discovery	A	1	755.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900880	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741991	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900879	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741992	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900878	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741993	Discovery	A	1	753.0	New Zealand	2011.0	sra_run	PRJNA398301	SAMN09900877	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2011.0	2018.0			sra_runinfo
+SRR7741994	Discovery	F	2	1401.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900886	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741995	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900885	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741996	Discovery	A	1	753.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900887	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741997	Discovery	A	1	757.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900888	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741998	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900889	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7741999	Discovery	A	1	755.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900890	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742000	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900891	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742001	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900892	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742002	Discovery	A	1	756.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900893	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742003	Discovery	A	1	755.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900894	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742004	Discovery	A	1	761.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900895	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742005	Discovery	A	1	757.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900896	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742006	Discovery	D	7	1365.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900815	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742007	Discovery	F	2	1413.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900816	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742008	Discovery	F	80	1419.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900807	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742009	Discovery	C	4	1361.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900808	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742010	Discovery	F	2	1402.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900809	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742011	Discovery	F	2	1401.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900810	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742012	Discovery	A	1	756.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900811	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742013	Discovery	F	30	1409.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900812	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742014	Discovery	F	80	1405.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900813	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742015	Discovery	F	2	1411.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900814	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742016	Discovery	A	1	739.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900822	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742017	Discovery	A	1	743.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900821	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742018	Discovery	A	1	745.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900824	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742019	Discovery	A	1	742.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900823	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742020	Discovery	A	1	758.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900818	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742021	Discovery	F	2	1413.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900817	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742022	Discovery	A	15	749.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900820	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742023	Discovery	A	1	750.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900819	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742024	Discovery	A	8	746.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900826	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742025	Discovery	A	1	745.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900825	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742026	Discovery	C	4	1359.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900833	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742027	Discovery	B	26	771.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900834	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742028	Discovery	A	1	703.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900831	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742029	Discovery	A	1	782.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900832	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742030	Discovery	A	1	748.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900829	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742031	Discovery	A	1	749.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900830	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742032	Discovery	A	1	750.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900827	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742033	Discovery	A	8	748.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900828	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742034	Discovery	A	1	781.0	New Zealand	2010.0	sra_run	PRJNA398301	SAMN09900835	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2010.0	2018.0			sra_runinfo
+SRR7742035	Discovery	A	1	788.0	New Zealand	2011.0	sra_run	PRJNA398301	SAMN09900836	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2011.0	2018.0			sra_runinfo
+SRR7742036	Discovery	A	1	758.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900907	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742037	Discovery	C	4	1364.0	Australia		sra_run	PRJNA398301	SAMN09900908	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742038	Discovery	A	1	751.0	Australia		sra_run	PRJNA398301	SAMN09900909	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742039	Discovery	F	2	1417.0	Australia		sra_run	PRJNA398301	SAMN09900910	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742040	Discovery	F	2	1413.0	Australia		sra_run	PRJNA398301	SAMN09900911	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742041	Discovery	A	1	785.0	Australia		sra_run	PRJNA398301	SAMN09900912	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742042	Discovery	C	4	1365.0	Australia		sra_run	PRJNA398301	SAMN09900913	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742043	Discovery	A	1	751.0	Australia		sra_run	PRJNA398301	SAMN09900914	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742044	Discovery	Basal	4	1289.0	Australia		sra_run	PRJNA398301	SAMN09900915	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742045	Discovery	A	1	743.0	Australia		sra_run	PRJNA398301	SAMN09900916	MICROBIOLOGICAL DIAGNOSTICS UNIT	Australia		2018.0			sra_runinfo
+SRR7742046	Discovery	A	1	749.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900840	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742047	Discovery	F	2	1415.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900839	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742048	Discovery	A	1	785.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900838	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742049	Discovery	A	1	791.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900837	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742050	Discovery	A	29	780.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900844	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742051	Discovery	A	1	742.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900843	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742052	Discovery	B	3	862.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900842	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742053	Discovery	A	1	746.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900841	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742054	Discovery	A	1	788.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900846	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742055	Discovery	A	1	786.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900845	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742056	Discovery	A	1	756.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900906	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742057	Discovery	A	1	757.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900905	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742058	Discovery	A	1	754.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900904	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742059	Discovery	A	1	754.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900903	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742060	Discovery	A	1	739.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900902	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742061	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900901	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742062	Discovery	A	1	758.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900900	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742063	Discovery	A	1	757.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900899	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742064	Discovery	A	1	753.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900898	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742065	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900897	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742066	Discovery	A	1	779.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900855	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742067	Discovery	Basal	9	823.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900856	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742068	Discovery	F	2	1408.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900851	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742069	Discovery	A	1	740.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900852	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742070	Discovery	F	2	1415.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900853	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742071	Discovery	Basal	28	1335.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900854	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742072	Discovery	A	1	783.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900847	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742073	Discovery	A	1	746.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900848	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742074	Discovery	F	2	1410.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900849	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742075	Discovery	A	8	747.0	New Zealand	2015.0	sra_run	PRJNA398301	SAMN09900850	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2015.0	2018.0			sra_runinfo
+SRR7742076	Discovery	B	3	879.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900866	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742077	Discovery	A	1	789.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900865	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742078	Discovery	A	1	753.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900858	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742079	Discovery	A	1	759.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900857	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742080	Discovery	Basal	27	1364.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900860	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742081	Discovery	A	1	781.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900859	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742082	Discovery	A	1	755.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900862	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7742083	Discovery	F	2	1412.0	New Zealand	2013.0	sra_run	PRJNA398301	SAMN09900861	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7742084	Discovery	Basal	9	674.0	New Zealand	2014.0	sra_run	PRJNA398301	SAMN09900864	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7742085	Discovery	A	1	757.0	New Zealand	2012.0	sra_run	PRJNA398301	SAMN09900863	MICROBIOLOGICAL DIAGNOSTICS UNIT	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7771803	Discovery	F	2	1420.0	Netherlands	2015.0	sra_run	PRJNA487925	SAMN09914443	LEIDEN UNIVERSITY MEDICAL CENTER	Netherlands	2015.0	2018.0			sra_runinfo
+SRR7939031	Discovery	A	1	731.0	South Korea	2014.0	sra_run	PRJNA493527	SAMN10135750	HOSPICES CIVILS DE LYON	South Korea	2014.0	2018.0			sra_runinfo
+SRR7939032	Discovery		1	729.0			sra_run	PRJNA493527	SAMN10135749	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939033	Discovery	A	1	730.0	South Korea	2010.0	sra_run	PRJNA493527	SAMN10135748	HOSPICES CIVILS DE LYON	South Korea	2010.0	2018.0			sra_runinfo
+SRR7939034	Discovery		1	731.0			sra_run	PRJNA493527	SAMN10135747	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939035	Discovery	A	1	730.0	South Korea	2009.0	sra_run	PRJNA493527	SAMN10135746	HOSPICES CIVILS DE LYON	South Korea	2009.0	2018.0			sra_runinfo
+SRR7939036	Discovery		1	728.0			sra_run	PRJNA493527	SAMN10135745	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939037	Discovery	A	1	730.0	South Korea	2010.0	sra_run	PRJNA493527	SAMN10135744	HOSPICES CIVILS DE LYON	South Korea	2010.0	2018.0			sra_runinfo
+SRR7939038	Discovery	A	1	730.0	South Korea	2009.0	sra_run	PRJNA493527	SAMN10135743	HOSPICES CIVILS DE LYON	South Korea	2009.0	2018.0			sra_runinfo
+SRR7939039	Discovery	A	1	739.0	Norway	2001.0	sra_run	PRJNA493527	SAMN10135689	HOSPICES CIVILS DE LYON	Norway	2001.0	2018.0			sra_runinfo
+SRR7939040	Discovery	A	1	760.0	Finland	2014.0	sra_run	PRJNA493527	SAMN10135752	HOSPICES CIVILS DE LYON	Finland	2014.0	2018.0			sra_runinfo
+SRR7939041	Discovery	A	1	754.0	Finland	2014.0	sra_run	PRJNA493527	SAMN10135751	HOSPICES CIVILS DE LYON	Finland	2014.0	2018.0			sra_runinfo
+SRR7939042	Discovery	A	1	735.0	Norway	2001.0	sra_run	PRJNA493527	SAMN10135688	HOSPICES CIVILS DE LYON	Norway	2001.0	2018.0			sra_runinfo
+SRR7939043	Discovery	C	4	1362.0	Norway	1994.0	sra_run	PRJNA493527	SAMN10135831	HOSPICES CIVILS DE LYON	Norway	1994.0	2018.0			sra_runinfo
+SRR7939044	Discovery	C	4	1364.0	Norway	1997.0	sra_run	PRJNA493527	SAMN10135832	HOSPICES CIVILS DE LYON	Norway	1997.0	2018.0			sra_runinfo
+SRR7939045	Discovery	B	3	640.0	Brazil	2011.0	sra_run	PRJNA493527	SAMN10135834	HOSPICES CIVILS DE LYON	Brazil	2011.0	2018.0			sra_runinfo
+SRR7939046	Discovery	A	1	736.0	Brazil	2009.0	sra_run	PRJNA493527	SAMN10135693	HOSPICES CIVILS DE LYON	Brazil	2009.0	2018.0			sra_runinfo
+SRR7939047	Discovery	A	1	746.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135687	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939048	Discovery	D	7	1361.0	France	2007.0	sra_run	PRJNA493527	SAMN10135825	HOSPICES CIVILS DE LYON	France	2007.0	2018.0			sra_runinfo
+SRR7939049	Discovery	C	36	1203.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135826	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939050	Discovery	C	4	1356.0	France	2008.0	sra_run	PRJNA493527	SAMN10135823	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939051	Discovery	Basal	17	1123.0	France	2008.0	sra_run	PRJNA493527	SAMN10135824	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939052	Discovery	B	3	648.0	Denmark	2012.0	sra_run	PRJNA493527	SAMN10135829	HOSPICES CIVILS DE LYON	Denmark	2012.0	2018.0			sra_runinfo
+SRR7939053	Discovery	D	7	1360.0	France	2012.0	sra_run	PRJNA493527	SAMN10135830	HOSPICES CIVILS DE LYON	France	2012.0	2018.0			sra_runinfo
+SRR7939054	Discovery	C	4	1359.0	France	2013.0	sra_run	PRJNA493527	SAMN10135827	HOSPICES CIVILS DE LYON	France	2013.0	2018.0			sra_runinfo
+SRR7939055	Discovery	C	4	1361.0	Denmark	2012.0	sra_run	PRJNA493527	SAMN10135828	HOSPICES CIVILS DE LYON	Denmark	2012.0	2018.0			sra_runinfo
+SRR7939056	Discovery	Basal	11	1195.0	Canada	2014.0	sra_run	PRJNA493527	SAMN10135836	HOSPICES CIVILS DE LYON	Canada	2014.0	2018.0			sra_runinfo
+SRR7939057	Discovery	A	1	748.0	Norway	2010.0	sra_run	PRJNA493527	SAMN10135685	HOSPICES CIVILS DE LYON	Norway	2010.0	2018.0			sra_runinfo
+SRR7939058	Discovery	B	3	641.0	Brazil	2011.0	sra_run	PRJNA493527	SAMN10135835	HOSPICES CIVILS DE LYON	Brazil	2011.0	2018.0			sra_runinfo
+SRR7939059	Discovery	A	1	751.0	Norway	2011.0	sra_run	PRJNA493527	SAMN10135684	HOSPICES CIVILS DE LYON	Norway	2011.0	2018.0			sra_runinfo
+SRR7939060	Discovery	D	7	1356.0	France	2014.0	sra_run	PRJNA493527	SAMN10135838	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939061	Discovery		1	750.0			sra_run	PRJNA493527	SAMN10135683	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939062	Discovery	A	1	754.0	France	2009.0	sra_run	PRJNA493527	SAMN10135635	HOSPICES CIVILS DE LYON	France	2009.0	2018.0			sra_runinfo
+SRR7939063	Discovery	A	1	756.0	France	2009.0	sra_run	PRJNA493527	SAMN10135636	HOSPICES CIVILS DE LYON	France	2009.0	2018.0			sra_runinfo
+SRR7939064	Discovery	A	1	755.0	Belgium	2009.0	sra_run	PRJNA493527	SAMN10135633	HOSPICES CIVILS DE LYON	Belgium	2009.0	2018.0			sra_runinfo
+SRR7939065	Discovery	A	1	753.0	Belgium	2010.0	sra_run	PRJNA493527	SAMN10135634	HOSPICES CIVILS DE LYON	Belgium	2010.0	2018.0			sra_runinfo
+SRR7939066	Discovery	A	1	750.0	France	2007.0	sra_run	PRJNA493527	SAMN10135639	HOSPICES CIVILS DE LYON	France	2007.0	2018.0			sra_runinfo
+SRR7939067	Discovery	A	1	748.0	France	2005.0	sra_run	PRJNA493527	SAMN10135640	HOSPICES CIVILS DE LYON	France	2005.0	2018.0			sra_runinfo
+SRR7939068	Discovery	A	1	753.0	France	2009.0	sra_run	PRJNA493527	SAMN10135637	HOSPICES CIVILS DE LYON	France	2009.0	2018.0			sra_runinfo
+SRR7939069	Discovery	A	1	751.0	France	2007.0	sra_run	PRJNA493527	SAMN10135638	HOSPICES CIVILS DE LYON	France	2007.0	2018.0			sra_runinfo
+SRR7939070	Discovery	D	7	1355.0	France	2014.0	sra_run	PRJNA493527	SAMN10135840	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939071	Discovery	A	1	753.0	France	2009.0	sra_run	PRJNA493527	SAMN10135641	HOSPICES CIVILS DE LYON	France	2009.0	2018.0			sra_runinfo
+SRR7939072	Discovery	A	1	744.0	France	2006.0	sra_run	PRJNA493527	SAMN10135642	HOSPICES CIVILS DE LYON	France	2006.0	2018.0			sra_runinfo
+SRR7939073	Discovery	A	1	738.0	Norway	1999.0	sra_run	PRJNA493527	SAMN10135708	HOSPICES CIVILS DE LYON	Norway	1999.0	2018.0			sra_runinfo
+SRR7939074	Discovery	D	7	1356.0	France	2014.0	sra_run	PRJNA493527	SAMN10135839	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939075	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135735	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939076	Discovery	A	1	759.0	France	2014.0	sra_run	PRJNA493527	SAMN10135736	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939077	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135733	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939078	Discovery	A	1	760.0	France	2014.0	sra_run	PRJNA493527	SAMN10135734	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939079	Discovery	A	1	761.0	USA	2014.0	sra_run	PRJNA493527	SAMN10135739	HOSPICES CIVILS DE LYON	USA	2014.0	2018.0			sra_runinfo
+SRR7939080	Discovery	A	1	756.0	Netherlands	2011.0	sra_run	PRJNA493527	SAMN10135740	HOSPICES CIVILS DE LYON	Netherlands	2011.0	2018.0			sra_runinfo
+SRR7939081	Discovery	A	1	743.0	Singapore	2014.0	sra_run	PRJNA493527	SAMN10135737	HOSPICES CIVILS DE LYON	Singapore	2014.0	2018.0			sra_runinfo
+SRR7939083	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135701	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939084	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135702	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939085	Discovery		1	756.0			sra_run	PRJNA493527	SAMN10135741	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939086	Discovery	A	1	760.0	France	2015.0	sra_run	PRJNA493527	SAMN10135742	HOSPICES CIVILS DE LYON	France	2015.0	2018.0			sra_runinfo
+SRR7939087	Discovery	B	3	878.0	Greece	2012.0	sra_run	PRJNA493527	SAMN10135842	HOSPICES CIVILS DE LYON	Greece	2012.0	2018.0			sra_runinfo
+SRR7939088	Discovery	D	7	1355.0	Greece	2013.0	sra_run	PRJNA493527	SAMN10135841	HOSPICES CIVILS DE LYON	Greece	2013.0	2018.0			sra_runinfo
+SRR7939089	Discovery	A	1	774.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135821	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939090	Discovery	A	25	772.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135822	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939091	Discovery		1	789.0			sra_run	PRJNA493527	SAMN10135815	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939092	Discovery		1	798.0			sra_run	PRJNA493527	SAMN10135816	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939093	Discovery	A	1	793.0	Czech Republic	2014.0	sra_run	PRJNA493527	SAMN10135813	HOSPICES CIVILS DE LYON	Czech Republic	2014.0	2018.0			sra_runinfo
+SRR7939094	Discovery	A	1	793.0	Czech Republic	2014.0	sra_run	PRJNA493527	SAMN10135814	HOSPICES CIVILS DE LYON	Czech Republic	2014.0	2018.0			sra_runinfo
+SRR7939095	Discovery	A	1	773.0	Finland	2014.0	sra_run	PRJNA493527	SAMN10135819	HOSPICES CIVILS DE LYON	Finland	2014.0	2018.0			sra_runinfo
+SRR7939096	Discovery	A	1	781.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135820	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939097	Discovery	A	1	773.0	Czech Republic	2013.0	sra_run	PRJNA493527	SAMN10135817	HOSPICES CIVILS DE LYON	Czech Republic	2013.0	2018.0			sra_runinfo
+SRR7939098	Discovery	A	1	788.0	Czech Republic	2014.0	sra_run	PRJNA493527	SAMN10135818	HOSPICES CIVILS DE LYON	Czech Republic	2014.0	2018.0			sra_runinfo
+SRR7939099	Discovery	A	1	753.0	France	2011.0	sra_run	PRJNA493527	SAMN10135697	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939100	Discovery	A	1	746.0	Norway	2007.0	sra_run	PRJNA493527	SAMN10135686	HOSPICES CIVILS DE LYON	Norway	2007.0	2018.0			sra_runinfo
+SRR7939101	Discovery	A	1	743.0	Canada	2014.0	sra_run	PRJNA493527	SAMN10135724	HOSPICES CIVILS DE LYON	Canada	2014.0	2018.0			sra_runinfo
+SRR7939102	Discovery	A	1	758.0	New Zealand	2014.0	sra_run	PRJNA493527	SAMN10135723	HOSPICES CIVILS DE LYON	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7939103	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135726	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939104	Discovery	A	1	759.0	Canada	2014.0	sra_run	PRJNA493527	SAMN10135725	HOSPICES CIVILS DE LYON	Canada	2014.0	2018.0			sra_runinfo
+SRR7939105	Discovery	A	1	759.0	France	2014.0	sra_run	PRJNA493527	SAMN10135728	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939106	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135727	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939107	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135730	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939108	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135729	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939109	Discovery	A	1	758.0	France	2014.0	sra_run	PRJNA493527	SAMN10135732	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939110	Discovery	A	1	759.0	France	2013.0	sra_run	PRJNA493527	SAMN10135731	HOSPICES CIVILS DE LYON	France	2013.0	2018.0			sra_runinfo
+SRR7939111	Discovery	A	1	776.0	Germany	2014.0	sra_run	PRJNA493527	SAMN10135812	HOSPICES CIVILS DE LYON	Germany	2014.0	2018.0			sra_runinfo
+SRR7939112	Discovery	A	1	776.0	Germany	2013.0	sra_run	PRJNA493527	SAMN10135811	HOSPICES CIVILS DE LYON	Germany	2013.0	2018.0			sra_runinfo
+SRR7939113	Discovery	A	1	783.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135804	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939114	Discovery	D	7	1357.0	France	2013.0	sra_run	PRJNA493527	SAMN10135803	HOSPICES CIVILS DE LYON	France	2013.0	2018.0			sra_runinfo
+SRR7939115	Discovery	A	1	769.0	Brazil	2013.0	sra_run	PRJNA493527	SAMN10135806	HOSPICES CIVILS DE LYON	Brazil	2013.0	2018.0			sra_runinfo
+SRR7939116	Discovery	A	1	773.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135805	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939117	Discovery	A	1	765.0	Belgium	2013.0	sra_run	PRJNA493527	SAMN10135808	HOSPICES CIVILS DE LYON	Belgium	2013.0	2018.0			sra_runinfo
+SRR7939118	Discovery	A	1	788.0	New Zealand	2014.0	sra_run	PRJNA493527	SAMN10135807	HOSPICES CIVILS DE LYON	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7939119	Discovery	A	1	776.0	Germany	2013.0	sra_run	PRJNA493527	SAMN10135810	HOSPICES CIVILS DE LYON	Germany	2013.0	2018.0			sra_runinfo
+SRR7939120	Discovery	A	1	776.0	France	2014.0	sra_run	PRJNA493527	SAMN10135809	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939121	Discovery	A	1	746.0	Australia	2002.0	sra_run	PRJNA493527	SAMN10135625	HOSPICES CIVILS DE LYON	Australia	2002.0	2018.0			sra_runinfo
+SRR7939122	Discovery	A	1	748.0	Australia	2004.0	sra_run	PRJNA493527	SAMN10135626	HOSPICES CIVILS DE LYON	Australia	2004.0	2018.0			sra_runinfo
+SRR7939123	Discovery	A	1	744.0	Australia	2000.0	sra_run	PRJNA493527	SAMN10135623	HOSPICES CIVILS DE LYON	Australia	2000.0	2018.0			sra_runinfo
+SRR7939124	Discovery	A	1	747.0	Australia	2001.0	sra_run	PRJNA493527	SAMN10135624	HOSPICES CIVILS DE LYON	Australia	2001.0	2018.0			sra_runinfo
+SRR7939125	Discovery	A	1	765.0	United Kingdom	2010.0	sra_run	PRJNA493527	SAMN10135629	HOSPICES CIVILS DE LYON	United Kingdom	2010.0	2018.0			sra_runinfo
+SRR7939126	Discovery	A	1	768.0	United Kingdom	2010.0	sra_run	PRJNA493527	SAMN10135630	HOSPICES CIVILS DE LYON	United Kingdom	2010.0	2018.0			sra_runinfo
+SRR7939127	Discovery	A	1	746.0	Australia	2001.0	sra_run	PRJNA493527	SAMN10135627	HOSPICES CIVILS DE LYON	Australia	2001.0	2018.0			sra_runinfo
+SRR7939128	Discovery	A	1	763.0	United Kingdom	2009.0	sra_run	PRJNA493527	SAMN10135628	HOSPICES CIVILS DE LYON	United Kingdom	2009.0	2018.0			sra_runinfo
+SRR7939129	Discovery	A	1	768.0	United Kingdom	2010.0	sra_run	PRJNA493527	SAMN10135631	HOSPICES CIVILS DE LYON	United Kingdom	2010.0	2018.0			sra_runinfo
+SRR7939130	Discovery	A	1	738.0	Brazil	2008.0	sra_run	PRJNA493527	SAMN10135694	HOSPICES CIVILS DE LYON	Brazil	2008.0	2018.0			sra_runinfo
+SRR7939131	Discovery	A	1	739.0	Brazil	2012.0	sra_run	PRJNA493527	SAMN10135715	HOSPICES CIVILS DE LYON	Brazil	2012.0	2018.0			sra_runinfo
+SRR7939132	Discovery	A	1	739.0	New Zealand	2012.0	sra_run	PRJNA493527	SAMN10135716	HOSPICES CIVILS DE LYON	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7939133	Discovery	A	1	724.0	Netherlands	2000.0	sra_run	PRJNA493527	SAMN10135713	HOSPICES CIVILS DE LYON	Netherlands	2000.0	2018.0			sra_runinfo
+SRR7939134	Discovery	A	1	724.0	Netherlands	2000.0	sra_run	PRJNA493527	SAMN10135714	HOSPICES CIVILS DE LYON	Netherlands	2000.0	2018.0			sra_runinfo
+SRR7939135	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA493527	SAMN10135719	HOSPICES CIVILS DE LYON	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7939136	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135797	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939137	Discovery	A	1	746.0	Ireland	2012.0	sra_run	PRJNA493527	SAMN10135798	HOSPICES CIVILS DE LYON	Ireland	2012.0	2018.0			sra_runinfo
+SRR7939138	Discovery	A	1	750.0	Ireland	2010.0	sra_run	PRJNA493527	SAMN10135799	HOSPICES CIVILS DE LYON	Ireland	2010.0	2018.0			sra_runinfo
+SRR7939139	Discovery	A	1	747.0	Ireland	2010.0	sra_run	PRJNA493527	SAMN10135800	HOSPICES CIVILS DE LYON	Ireland	2010.0	2018.0			sra_runinfo
+SRR7939140	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135793	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939141	Discovery	A	1	755.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135794	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939142	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135795	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939143	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135796	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939144	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA493527	SAMN10135717	HOSPICES CIVILS DE LYON	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7939145	Discovery	A	1	747.0	Ireland	2012.0	sra_run	PRJNA493527	SAMN10135801	HOSPICES CIVILS DE LYON	Ireland	2012.0	2018.0			sra_runinfo
+SRR7939146	Discovery	A	1	746.0	Ireland	2012.0	sra_run	PRJNA493527	SAMN10135802	HOSPICES CIVILS DE LYON	Ireland	2012.0	2018.0			sra_runinfo
+SRR7939147	Discovery	A	1	756.0	New Zealand	2014.0	sra_run	PRJNA493527	SAMN10135718	HOSPICES CIVILS DE LYON	New Zealand	2014.0	2018.0			sra_runinfo
+SRR7939148	Discovery	A	1	759.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135672	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939149	Discovery	A	1	759.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135671	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939150	Discovery	A	1	759.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135668	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939151	Discovery	A	1	753.0	France	2011.0	sra_run	PRJNA493527	SAMN10135667	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939152	Discovery	A	1	758.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135670	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939153	Discovery	A	1	755.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135669	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939154	Discovery	A	1	752.0	France	2011.0	sra_run	PRJNA493527	SAMN10135664	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939155	Discovery	A	1	754.0	France	2011.0	sra_run	PRJNA493527	SAMN10135663	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939156	Discovery	A	1	753.0	France	2011.0	sra_run	PRJNA493527	SAMN10135666	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939157	Discovery	A	1	753.0	France	2011.0	sra_run	PRJNA493527	SAMN10135665	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939158	Discovery	A	1	726.0	Netherlands	2000.0	sra_run	PRJNA493527	SAMN10135698	HOSPICES CIVILS DE LYON	Netherlands	2000.0	2018.0			sra_runinfo
+SRR7939159	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135786	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939160	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135785	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939161	Discovery	A	1	751.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135784	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939162	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135783	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939163	Discovery	A	1	757.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135790	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939164	Discovery	A	1	758.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135789	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939165	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135788	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939166	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135787	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939167	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135792	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939168	Discovery	A	1	755.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135791	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939169	Discovery	D	7	1365.0	United Kingdom	2012.0	sra_run	PRJNA493527	SAMN10135870	HOSPICES CIVILS DE LYON	United Kingdom	2012.0	2018.0			sra_runinfo
+SRR7939170	Discovery	C	4	1364.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135871	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939171	Discovery	D	7	1362.0	United Kingdom	2012.0	sra_run	PRJNA493527	SAMN10135868	HOSPICES CIVILS DE LYON	United Kingdom	2012.0	2018.0			sra_runinfo
+SRR7939172	Discovery	Basal	10	971.0	United Kingdom	2012.0	sra_run	PRJNA493527	SAMN10135869	HOSPICES CIVILS DE LYON	United Kingdom	2012.0	2018.0			sra_runinfo
+SRR7939173	Discovery	Basal	10	958.0	United Kingdom	2011.0	sra_run	PRJNA493527	SAMN10135866	HOSPICES CIVILS DE LYON	United Kingdom	2011.0	2018.0			sra_runinfo
+SRR7939174	Discovery	B	3	757.0	United Kingdom	2011.0	sra_run	PRJNA493527	SAMN10135867	HOSPICES CIVILS DE LYON	United Kingdom	2011.0	2018.0			sra_runinfo
+SRR7939175	Discovery	B	3	649.0	Denmark	2007.0	sra_run	PRJNA493527	SAMN10135864	HOSPICES CIVILS DE LYON	Denmark	2007.0	2018.0			sra_runinfo
+SRR7939176	Discovery	C	4	1364.0	United Kingdom	2011.0	sra_run	PRJNA493527	SAMN10135865	HOSPICES CIVILS DE LYON	United Kingdom	2011.0	2018.0			sra_runinfo
+SRR7939177	Discovery	C	4	1365.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135872	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939178	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135704	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939179	Discovery	A	1	750.0	Norway	2012.0	sra_run	PRJNA493527	SAMN10135681	HOSPICES CIVILS DE LYON	Norway	2012.0	2018.0			sra_runinfo
+SRR7939180	Discovery		1	751.0			sra_run	PRJNA493527	SAMN10135682	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939181	Discovery	A	1	763.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135679	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939182	Discovery		1	752.0			sra_run	PRJNA493527	SAMN10135680	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939183	Discovery	A	1	760.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135677	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939184	Discovery	A	1	758.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135678	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939185	Discovery	A	1	755.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135675	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939186	Discovery	A	1	759.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135676	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939187	Discovery	A	1	759.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135673	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939188	Discovery	A	1	759.0	Australia	2012.0	sra_run	PRJNA493527	SAMN10135674	HOSPICES CIVILS DE LYON	Australia	2012.0	2018.0			sra_runinfo
+SRR7939189	Discovery	A	1	743.0	Norway	1997.0	sra_run	PRJNA493527	SAMN10135706	HOSPICES CIVILS DE LYON	Norway	1997.0	2018.0			sra_runinfo
+SRR7939190	Discovery	A	1	752.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135781	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939191	Discovery	A	24	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135782	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939192	Discovery	A	1	753.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135779	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939193	Discovery	A	1	748.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135780	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939194	Discovery	A	1	753.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135777	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939195	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135778	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939196	Discovery	A	1	743.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135775	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939197	Discovery	A	1	754.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135776	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939198	Discovery	A	1	734.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135773	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939199	Discovery	A	1	755.0	United Kingdom	2014.0	sra_run	PRJNA493527	SAMN10135774	HOSPICES CIVILS DE LYON	United Kingdom	2014.0	2018.0			sra_runinfo
+SRR7939200	Discovery	A	1	744.0	Norway	1997.0	sra_run	PRJNA493527	SAMN10135707	HOSPICES CIVILS DE LYON	Norway	1997.0	2018.0			sra_runinfo
+SRR7939201	Discovery	A	1	724.0	Netherlands	1998.0	sra_run	PRJNA493527	SAMN10135710	HOSPICES CIVILS DE LYON	Netherlands	1998.0	2018.0			sra_runinfo
+SRR7939202	Discovery	A	1	724.0	Netherlands	1998.0	sra_run	PRJNA493527	SAMN10135709	HOSPICES CIVILS DE LYON	Netherlands	1998.0	2018.0			sra_runinfo
+SRR7939203	Discovery	A	1	751.0	France	2008.0	sra_run	PRJNA493527	SAMN10135652	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939204	Discovery	A	1	750.0	France	2008.0	sra_run	PRJNA493527	SAMN10135651	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939205	Discovery	A	1	753.0	France	2008.0	sra_run	PRJNA493527	SAMN10135646	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939206	Discovery	A	1	757.0	Belgium	2009.0	sra_run	PRJNA493527	SAMN10135632	HOSPICES CIVILS DE LYON	Belgium	2009.0	2018.0			sra_runinfo
+SRR7939207	Discovery	B	3	643.0	Brazil	2011.0	sra_run	PRJNA493527	SAMN10135833	HOSPICES CIVILS DE LYON	Brazil	2011.0	2018.0			sra_runinfo
+SRR7939208	Discovery	A	1	750.0	France	2007.0	sra_run	PRJNA493527	SAMN10135645	HOSPICES CIVILS DE LYON	France	2007.0	2018.0			sra_runinfo
+SRR7939209	Discovery	A	1	728.0	France	2007.0	sra_run	PRJNA493527	SAMN10135644	HOSPICES CIVILS DE LYON	France	2007.0	2018.0			sra_runinfo
+SRR7939210	Discovery	A	1	751.0	France	2006.0	sra_run	PRJNA493527	SAMN10135643	HOSPICES CIVILS DE LYON	France	2006.0	2018.0			sra_runinfo
+SRR7939211	Discovery	A	1	750.0	France	2009.0	sra_run	PRJNA493527	SAMN10135650	HOSPICES CIVILS DE LYON	France	2009.0	2018.0			sra_runinfo
+SRR7939212	Discovery	A	1	749.0	France	2009.0	sra_run	PRJNA493527	SAMN10135649	HOSPICES CIVILS DE LYON	France	2009.0	2018.0			sra_runinfo
+SRR7939213	Discovery	A	1	757.0	France	2008.0	sra_run	PRJNA493527	SAMN10135648	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939214	Discovery	A	1	753.0	France	2008.0	sra_run	PRJNA493527	SAMN10135647	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939215	Discovery	A	1	725.0	Netherlands	1999.0	sra_run	PRJNA493527	SAMN10135712	HOSPICES CIVILS DE LYON	Netherlands	1999.0	2018.0			sra_runinfo
+SRR7939216	Discovery	A	1	726.0	Netherlands	1998.0	sra_run	PRJNA493527	SAMN10135711	HOSPICES CIVILS DE LYON	Netherlands	1998.0	2018.0			sra_runinfo
+SRR7939217	Discovery	A	1	752.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135772	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939218	Discovery	A	1	752.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135771	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939219	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135705	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939220	Discovery	A	1	756.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135768	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939221	Discovery	A	1	761.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135767	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939222	Discovery	A	1	751.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135770	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939223	Discovery	A	1	751.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135769	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939224	Discovery	A	1	756.0	United Kingdom	2011.0	sra_run	PRJNA493527	SAMN10135764	HOSPICES CIVILS DE LYON	United Kingdom	2011.0	2018.0			sra_runinfo
+SRR7939225	Discovery	A	1	743.0	Ireland	2011.0	sra_run	PRJNA493527	SAMN10135763	HOSPICES CIVILS DE LYON	Ireland	2011.0	2018.0			sra_runinfo
+SRR7939226	Discovery	A	1	757.0	United Kingdom	2013.0	sra_run	PRJNA493527	SAMN10135766	HOSPICES CIVILS DE LYON	United Kingdom	2013.0	2018.0			sra_runinfo
+SRR7939227	Discovery	A	1	767.0	United Kingdom	2012.0	sra_run	PRJNA493527	SAMN10135765	HOSPICES CIVILS DE LYON	United Kingdom	2012.0	2018.0			sra_runinfo
+SRR7939228	Discovery	A	1	738.0	Brazil	2009.0	sra_run	PRJNA493527	SAMN10135695	HOSPICES CIVILS DE LYON	Brazil	2009.0	2018.0			sra_runinfo
+SRR7939229	Discovery	A	1	735.0	Brazil	2009.0	sra_run	PRJNA493527	SAMN10135696	HOSPICES CIVILS DE LYON	Brazil	2009.0	2018.0			sra_runinfo
+SRR7939230	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135699	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939231	Discovery	A	1	751.0	Denmark	2012.0	sra_run	PRJNA493527	SAMN10135692	HOSPICES CIVILS DE LYON	Denmark	2012.0	2018.0			sra_runinfo
+SRR7939232	Discovery	D	7	1361.0	Belgium	2013.0	sra_run	PRJNA493527	SAMN10135843	HOSPICES CIVILS DE LYON	Belgium	2013.0	2018.0			sra_runinfo
+SRR7939233	Discovery	Basal	35	496.0	Singapore	2014.0	sra_run	PRJNA493527	SAMN10135844	HOSPICES CIVILS DE LYON	Singapore	2014.0	2018.0			sra_runinfo
+SRR7939234	Discovery	C	4	1364.0	Germany	2014.0	sra_run	PRJNA493527	SAMN10135845	HOSPICES CIVILS DE LYON	Germany	2014.0	2018.0			sra_runinfo
+SRR7939235	Discovery		4	1358.0			sra_run	PRJNA493527	SAMN10135846	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939236	Discovery	Basal	19	1221.0	USA	2014.0	sra_run	PRJNA493527	SAMN10135847	HOSPICES CIVILS DE LYON	USA	2014.0	2018.0			sra_runinfo
+SRR7939237	Discovery	D	7	1368.0	USA	2014.0	sra_run	PRJNA493527	SAMN10135848	HOSPICES CIVILS DE LYON	USA	2014.0	2018.0			sra_runinfo
+SRR7939238	Discovery	Basal	17	1129.0	France	2014.0	sra_run	PRJNA493527	SAMN10135849	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939239	Discovery	Basal	3	403.0	South Korea	2008.0	sra_run	PRJNA493527	SAMN10135850	HOSPICES CIVILS DE LYON	South Korea	2008.0	2018.0			sra_runinfo
+SRR7939240	Discovery	B	3	647.0	South Korea	2009.0	sra_run	PRJNA493527	SAMN10135851	HOSPICES CIVILS DE LYON	South Korea	2009.0	2018.0			sra_runinfo
+SRR7939241	Discovery	Basal	34	1327.0	South Korea	2009.0	sra_run	PRJNA493527	SAMN10135852	HOSPICES CIVILS DE LYON	South Korea	2009.0	2018.0			sra_runinfo
+SRR7939242	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135700	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939243	Discovery	A	1	751.0	France	2008.0	sra_run	PRJNA493527	SAMN10135657	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939244	Discovery	A	1	749.0	France	2008.0	sra_run	PRJNA493527	SAMN10135658	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939245	Discovery	A	1	759.0	France	2002.0	sra_run	PRJNA493527	SAMN10135659	HOSPICES CIVILS DE LYON	France	2002.0	2018.0			sra_runinfo
+SRR7939246	Discovery	A	1	751.0	France	2008.0	sra_run	PRJNA493527	SAMN10135660	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939247	Discovery	A	1	749.0	France	2008.0	sra_run	PRJNA493527	SAMN10135653	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939248	Discovery	A	1	750.0	France	2008.0	sra_run	PRJNA493527	SAMN10135654	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939249	Discovery	A	1	749.0	France	2008.0	sra_run	PRJNA493527	SAMN10135655	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939250	Discovery	A	1	750.0	France	2008.0	sra_run	PRJNA493527	SAMN10135656	HOSPICES CIVILS DE LYON	France	2008.0	2018.0			sra_runinfo
+SRR7939251	Discovery	A	1	743.0	Denmark	2012.0	sra_run	PRJNA493527	SAMN10135691	HOSPICES CIVILS DE LYON	Denmark	2012.0	2018.0			sra_runinfo
+SRR7939252	Discovery	A	1	757.0	France	2011.0	sra_run	PRJNA493527	SAMN10135661	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939253	Discovery	A	1	756.0	France	2011.0	sra_run	PRJNA493527	SAMN10135662	HOSPICES CIVILS DE LYON	France	2011.0	2018.0			sra_runinfo
+SRR7939254	Discovery	A	1	744.0	USA	2015.0	sra_run	PRJNA493527	SAMN10135761	HOSPICES CIVILS DE LYON	USA	2015.0	2018.0			sra_runinfo
+SRR7939255	Discovery	A	1	749.0	USA	2015.0	sra_run	PRJNA493527	SAMN10135762	HOSPICES CIVILS DE LYON	USA	2015.0	2018.0			sra_runinfo
+SRR7939256	Discovery	A	1	756.0	New Zealand	2012.0	sra_run	PRJNA493527	SAMN10135721	HOSPICES CIVILS DE LYON	New Zealand	2012.0	2018.0			sra_runinfo
+SRR7939257	Discovery	A	1	754.0	New Zealand	2013.0	sra_run	PRJNA493527	SAMN10135722	HOSPICES CIVILS DE LYON	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7939258	Discovery	A	1	737.0	Finland	2014.0	sra_run	PRJNA493527	SAMN10135753	HOSPICES CIVILS DE LYON	Finland	2014.0	2018.0			sra_runinfo
+SRR7939259	Discovery		1	733.0			sra_run	PRJNA493527	SAMN10135754	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939260	Discovery	A	1	739.0	Denmark	2007.0	sra_run	PRJNA493527	SAMN10135755	HOSPICES CIVILS DE LYON	Denmark	2007.0	2018.0			sra_runinfo
+SRR7939261	Discovery	A	1	739.0	Denmark	2007.0	sra_run	PRJNA493527	SAMN10135756	HOSPICES CIVILS DE LYON	Denmark	2007.0	2018.0			sra_runinfo
+SRR7939262	Discovery	A	1	739.0	Denmark	2007.0	sra_run	PRJNA493527	SAMN10135757	HOSPICES CIVILS DE LYON	Denmark	2007.0	2018.0			sra_runinfo
+SRR7939263	Discovery	A	1	754.0	Switzerland	2014.0	sra_run	PRJNA493527	SAMN10135758	HOSPICES CIVILS DE LYON	Switzerland	2014.0	2018.0			sra_runinfo
+SRR7939264	Discovery	A	1	753.0	Switzerland	2014.0	sra_run	PRJNA493527	SAMN10135759	HOSPICES CIVILS DE LYON	Switzerland	2014.0	2018.0			sra_runinfo
+SRR7939265	Discovery	A	1	760.0	Switzerland	2014.0	sra_run	PRJNA493527	SAMN10135760	HOSPICES CIVILS DE LYON	Switzerland	2014.0	2018.0			sra_runinfo
+SRR7939266	Discovery		3	650.0			sra_run	PRJNA493527	SAMN10135863	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939267	Discovery		12	626.0			sra_run	PRJNA493527	SAMN10135862	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939268	Discovery		3	644.0			sra_run	PRJNA493527	SAMN10135860	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939269	Discovery	B	3	872.0	China	2014.0	sra_run	PRJNA493527	SAMN10135859	HOSPICES CIVILS DE LYON	China	2014.0	2018.0			sra_runinfo
+SRR7939270	Discovery		4	1360.0			sra_run	PRJNA493527	SAMN10135858	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939271	Discovery	C	4	1358.0	France	2015.0	sra_run	PRJNA493527	SAMN10135857	HOSPICES CIVILS DE LYON	France	2015.0	2018.0			sra_runinfo
+SRR7939272	Discovery		7	1356.0			sra_run	PRJNA493527	SAMN10135856	HOSPICES CIVILS DE LYON	nan		2018.0			sra_runinfo
+SRR7939273	Discovery	D	7	1355.0	France	2014.0	sra_run	PRJNA493527	SAMN10135855	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939274	Discovery	D	7	1355.0	France	2014.0	sra_run	PRJNA493527	SAMN10135854	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939275	Discovery	Basal	3	398.0	South Korea	2009.0	sra_run	PRJNA493527	SAMN10135853	HOSPICES CIVILS DE LYON	South Korea	2009.0	2018.0			sra_runinfo
+SRR7939276	Discovery	A	1	743.0	Norway	2004.0	sra_run	PRJNA493527	SAMN10135703	HOSPICES CIVILS DE LYON	Norway	2004.0	2018.0			sra_runinfo
+SRR7939277	Discovery	A	1	760.0	New Zealand	2013.0	sra_run	PRJNA493527	SAMN10135720	HOSPICES CIVILS DE LYON	New Zealand	2013.0	2018.0			sra_runinfo
+SRR7939278	Discovery	D	7	1356.0	France	2014.0	sra_run	PRJNA493527	SAMN10135837	HOSPICES CIVILS DE LYON	France	2014.0	2018.0			sra_runinfo
+SRR7939279	Discovery	A	1	739.0	Norway	2000.0	sra_run	PRJNA493527	SAMN10135690	HOSPICES CIVILS DE LYON	Norway	2000.0	2018.0			sra_runinfo
+SRR8786557	Discovery	F	80	1420.0	France	2014.0	sra_run	PRJNA493527	SAMN11257824	HOSPICES CIVILS DE LYON	France	2014.0	2019.0			sra_runinfo
+SRR8786603	Discovery		33	523.0			sra_run	PRJNA493527	SAMN10135861	HOSPICES CIVILS DE LYON	nan		2019.0			sra_runinfo
