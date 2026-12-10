@@ -1,0 +1,25 @@
+Input PCR template:     lcl|Query_1 
+Range:                  1 - 1188
+Specificity of primers: Primers may not be specific to the input PCR template as targets were found in selected database:RefSeq Reference Genome Database (Organism limited to Staphylococcus)
+                    
+
+Primer pair 1
+Forward primer Sequence (5'->3'):           CGTGAACAAATCGAAGATGC
+Forward primer Template strand:             Plus
+Forward primer Length:                      20
+Forward primer Start:                       256
+Forward primer Stop:                        275
+Forward primer Tm:                          55.79
+Forward primer GC%:                         45.00
+Forward primer Self complementarity:        4.00
+Forward primer Self 3' complementarity:     2.00
+Reverse primer Sequence (5'->3'):           ACCTTGTACACCTTGACGTA
+Reverse primer Template strand:             Minus
+Reverse primer Length:                      20
+Reverse primer Start:                       588
+Reverse primer Stop:                        569
+Reverse primer Tm:                          56.13
+Reverse primer GC%:                         45.00
+Reverse primer Self complementarity:        6.00
+Reverse primer Self 3' complementarity:     2.00
+Product length:                             333

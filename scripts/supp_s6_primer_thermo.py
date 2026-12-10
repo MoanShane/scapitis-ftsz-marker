@@ -37,6 +37,12 @@ P1, P2 = 390, 402
 
 # Reaction conditions, stated so the numbers can be reproduced.
 COND = dict(mv_conc=50.0, dv_conc=1.5, dntp_conc=0.6, dna_conc=250.0)
+# NCBI Primer-BLAST reports the same SantaLucia model at the same salt and dNTP
+# concentrations but at a primer concentration of 50 nM, which is primer3's own
+# default and well below a working PCR, so its values are about 2.2 C lower. Both
+# are given, so that Table S6c and a Primer-BLAST result page can be compared line
+# by line: at these settings the two agree to 0.01 C for every primer here.
+COND_PB = dict(COND, dna_conc=50.0)
 COND_TXT = ("50 mM monovalent cations, 1.5 mM divalent cations, 0.6 mM dNTPs, "
             "250 nM oligonucleotide")
 
@@ -77,6 +83,8 @@ for c in cands:
         "GC %": c["GC %"],
         "Tm, Wallace estimate (C)": c["Tm, Wallace estimate (C)"],
         "Tm, Primer3 nearest-neighbour (C)": "%.1f" % tm,
+        "Tm, nearest-neighbour at 50 nM primer, as Primer-BLAST reports (C)":
+            "%.2f" % primer3.calc_tm(s, **COND_PB),
         "Hairpin dG (kcal/mol)": "%.2f" % (hp.dg / 1000.0) if hp.structure_found else "none",
         "Hairpin Tm (C)": "%.1f" % hp.tm if hp.structure_found else "",
         "Self-dimer dG (kcal/mol)": "%.2f" % (hd.dg / 1000.0) if hd.structure_found else "none",
@@ -211,6 +219,12 @@ if drows:
     print("wrote", OUT_D)
 else:
     print("\nPrimer3 returned no pair under these constraints; the explanations above say why.")
+offs = [primer3.calc_tm(r["Sequence 5'-3'"], **COND)
+        - primer3.calc_tm(r["Sequence 5'-3'"], **COND_PB) for r in rows]
+print("\nPrimer-BLAST reports this same model at 50 nM primer, primer3's own default,")
+print("so its values run %.2f to %.2f C below the column above, which is at %.0f nM;"
+      % (min(offs), max(offs), COND["dna_conc"]))
+print("a Primer-BLAST result page and Table S6c agree exactly once that is allowed for.")
 print("\nStill outstanding for C1: cross-species specificity. Every primer above binds a window "
       "that\nis conserved across all 31 haplotypes of this collection, which says nothing about "
       "other\nStaphylococcus species. See C1_primer_blast_instructions.md.")

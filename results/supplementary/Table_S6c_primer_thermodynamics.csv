@@ -1,16 +1,16 @@
-Amplicon design,Direction,Binding site (ftsZ coding positions),Sequence 5'-3',Length (bp),GC %,"Tm, Wallace estimate (C)","Tm, Primer3 nearest-neighbour (C)",Hairpin dG (kcal/mol),Hairpin Tm (C),Self-dimer dG (kcal/mol),Self-dimer Tm (C)
-Sanger sequencing (recommended),forward,256-275,CGTGAACAAATCGAAGATGC,20,45,58,58.0,-0.33,45.1,-3.49,-21.1
-Sanger sequencing (recommended),forward,257-276,GTGAACAAATCGAAGATGCT,20,40,56,56.6,-0.33,45.1,-3.49,-21.1
-Sanger sequencing (recommended),forward,258-277,TGAACAAATCGAAGATGCTA,20,35,54,54.9,-0.33,45.1,-3.49,-21.1
-Sanger sequencing (recommended),reverse,568-587,CCTTGTACACCTTGACGTAA,20,45,58,57.3,none,,-4.04,-6.2
-Sanger sequencing (recommended),reverse,569-588,ACCTTGTACACCTTGACGTA,20,45,58,58.4,none,,-4.04,-6.2
-Sanger sequencing (recommended),reverse,570-589,TACCTTGTACACCTTGACGT,20,45,58,58.4,none,,-4.04,-6.2
-"Probe, high-resolution melting or allele-specific PCR",forward,352-371,GCTAAAATCGCTAAAGAAAT,20,30,52,52.0,none,,-1.77,-34.9
-"Probe, high-resolution melting or allele-specific PCR",forward,353-372,CTAAAATCGCTAAAGAAATG,20,30,52,50.4,none,,-1.77,-34.9
-"Probe, high-resolution melting or allele-specific PCR",forward,354-373,TAAAATCGCTAAAGAAATGG,20,30,52,51.6,none,,-1.77,-34.9
-"Probe, high-resolution melting or allele-specific PCR",reverse,418-437,TGAGTTTGACGTTTACGTCC,20,45,58,58.3,-2.54,60.3,-8.07,29.9
-"Probe, high-resolution melting or allele-specific PCR",reverse,419-438,TTGAGTTTGACGTTTACGTC,20,40,56,56.5,-2.65,60.2,-7.46,27.5
-"Probe, high-resolution melting or allele-specific PCR",reverse,420-439,CTTGAGTTTGACGTTTACGT,20,40,56,56.5,-1.46,57.2,-5.09,12.1
+Amplicon design,Direction,Binding site (ftsZ coding positions),Sequence 5'-3',Length (bp),GC %,"Tm, Wallace estimate (C)","Tm, Primer3 nearest-neighbour (C)","Tm, nearest-neighbour at 50 nM primer, as Primer-BLAST reports (C)",Hairpin dG (kcal/mol),Hairpin Tm (C),Self-dimer dG (kcal/mol),Self-dimer Tm (C)
+Sanger sequencing (recommended),forward,256-275,CGTGAACAAATCGAAGATGC,20,45,58,58.0,55.79,-0.33,45.1,-3.49,-21.1
+Sanger sequencing (recommended),forward,257-276,GTGAACAAATCGAAGATGCT,20,40,56,56.6,54.32,-0.33,45.1,-3.49,-21.1
+Sanger sequencing (recommended),forward,258-277,TGAACAAATCGAAGATGCTA,20,35,54,54.9,52.64,-0.33,45.1,-3.49,-21.1
+Sanger sequencing (recommended),reverse,568-587,CCTTGTACACCTTGACGTAA,20,45,58,57.3,55.05,none,,-4.04,-6.2
+Sanger sequencing (recommended),reverse,569-588,ACCTTGTACACCTTGACGTA,20,45,58,58.4,56.13,none,,-4.04,-6.2
+Sanger sequencing (recommended),reverse,570-589,TACCTTGTACACCTTGACGT,20,45,58,58.4,56.13,none,,-4.04,-6.2
+"Probe, high-resolution melting or allele-specific PCR",forward,352-371,GCTAAAATCGCTAAAGAAAT,20,30,52,52.0,49.82,none,,-1.77,-34.9
+"Probe, high-resolution melting or allele-specific PCR",forward,353-372,CTAAAATCGCTAAAGAAATG,20,30,52,50.4,48.18,none,,-1.77,-34.9
+"Probe, high-resolution melting or allele-specific PCR",forward,354-373,TAAAATCGCTAAAGAAATGG,20,30,52,51.6,49.40,none,,-1.77,-34.9
+"Probe, high-resolution melting or allele-specific PCR",reverse,418-437,TGAGTTTGACGTTTACGTCC,20,45,58,58.3,56.06,-2.54,60.3,-8.07,29.9
+"Probe, high-resolution melting or allele-specific PCR",reverse,419-438,TTGAGTTTGACGTTTACGTC,20,40,56,56.5,54.27,-2.65,60.2,-7.46,27.5
+"Probe, high-resolution melting or allele-specific PCR",reverse,420-439,CTTGAGTTTGACGTTTACGT,20,40,56,56.5,54.25,-1.46,57.2,-5.09,12.1
 
 Amplicon design,Forward,Reverse,Forward sequence,Reverse sequence,Tm difference (C),Heterodimer dG (kcal/mol),Heterodimer Tm (C)
 "Probe, high-resolution melting or allele-specific PCR",352-371,418-437,GCTAAAATCGCTAAAGAAAT,TGAGTTTGACGTTTACGTCC,6.2,-2.14,-15.7
