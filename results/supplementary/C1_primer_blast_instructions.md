@@ -1,5 +1,11 @@
 # C1, second half: cross-species specificity of the ftsZ primers
 
+> **Done, 10 December 2026.** Both routes were run. The result and what it means for the
+> manuscript are in `C1_cross_species_results.md`; in short, every candidate pair
+> amplifies *ftsZ* in all nine staphylococcal species tested, but none of the eight
+> non-*capitis* species reads the marker pair. The instructions below are kept so the
+> check can be repeated or widened.
+
 The thermodynamic half of C1 is already in the repository and needs no network:
 `scripts/supp_s6_primer_thermo.py` writes `Table_S6c_primer_thermodynamics.csv`
 (Wallace estimate against the Primer3 nearest-neighbour Tm, hairpin and self-dimer
