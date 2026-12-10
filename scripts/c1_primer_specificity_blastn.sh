@@ -1,12 +1,18 @@
 #!/usr/bin/env bash
 # C1, second half: cross-species specificity of the candidate ftsZ primers.
 #
-# Runs on the VM (needs blast+ >= 2.14 and the NCBI datasets CLI, both already
-# installed there for the sccmec and AMRFinderPlus work). It is NOT part of
-# run_all.sh, because it downloads genomes from NCBI.
+# Runs on the VM. It needs blast+ >= 2.14 (already there for AMRFinderPlus) and
+# nine reference genomes. It is NOT part of run_all.sh, because it fetches those
+# genomes from NCBI.
 #
-# Usage, from the repository root:
+# Usage, from the repository root, either:
 #     bash scripts/c1_primer_specificity_blastn.sh
+#         fetches the genomes with the NCBI datasets CLI.
+#     bash scripts/c1_primer_specificity_blastn.sh /path/to/genome_dir
+#         uses genomes already on disk: every .fna, .fna.gz, .fasta or .fa file in
+#         that directory, downloaded by any means, one or more files per species.
+#         The species of each file is taken from its own FASTA header, so the
+#         filenames do not matter. Use this if the datasets CLI is not installed.
 #
 # Everything it derives is printed. Output files go to results/supplementary/.
 set -euo pipefail
@@ -15,9 +21,20 @@ OUT=results/supplementary
 WORK=${TMPDIR:-/tmp}/c1_primer_specificity
 mkdir -p "$OUT" "$WORK"
 
+GENOME_DIR=${1:-}
+
 command -v blastn   >/dev/null || { echo "ERROR: blastn not on PATH"; exit 1; }
 command -v makeblastdb >/dev/null || { echo "ERROR: makeblastdb not on PATH"; exit 1; }
-command -v datasets >/dev/null || { echo "ERROR: NCBI datasets CLI not on PATH"; exit 1; }
+if [[ -z "$GENOME_DIR" ]]; then
+  command -v datasets >/dev/null || {
+    echo "ERROR: the NCBI datasets CLI is not on PATH."
+    echo "Either install it, or download the nine reference genomes by any means and"
+    echo "pass the directory holding them:"
+    echo "    bash $0 /path/to/genome_dir"
+    exit 1; }
+elif [[ ! -d "$GENOME_DIR" ]]; then
+  echo "ERROR: $GENOME_DIR is not a directory"; exit 1
+fi
 
 echo "== C1 cross-species primer specificity =="
 blastn -version | head -1
@@ -39,11 +56,43 @@ SPECIES=(
   "Staphylococcus saprophyticus"
 )
 
-echo
-echo "-- downloading ${#SPECIES[@]} reference genomes --"
 cd "$WORK"
 : > species_map.tsv
 : > all_refs.fasta.tmp
+
+if [[ -n "$GENOME_DIR" ]]; then
+  # ---- genomes already on disk. Name each sequence by the species in its own header,
+  # ---- so that any download route and any filename work.
+  echo
+  echo "-- using genomes already on disk: $GENOME_DIR --"
+  GENOME_DIR=$(cd "$GENOME_DIR" && pwd)
+  shopt -s nullglob
+  files=( "$GENOME_DIR"/*.fna "$GENOME_DIR"/*.fna.gz "$GENOME_DIR"/*.fasta "$GENOME_DIR"/*.fasta.gz "$GENOME_DIR"/*.fa "$GENOME_DIR"/*.fa.gz )
+  shopt -u nullglob
+  [[ ${#files[@]} -gt 0 ]] || { echo "ERROR: no .fna/.fasta/.fa file in $GENOME_DIR"; exit 1; }
+  for f in "${files[@]}"; do
+    if [[ "$f" == *.gz ]]; then cat_cmd=zcat; else cat_cmd=cat; fi
+    # species = first two words of the first header that names a Staphylococcus
+    sp=$($cat_cmd "$f" | grep -m1 -o 'Staphylococcus [a-z]*' | head -1 || true)
+    if [[ -z "$sp" ]]; then
+      echo "   SKIPPED $(basename "$f"): no 'Staphylococcus <species>' in its headers"
+      continue
+    fi
+    tag=$(echo "$sp" | sed 's/Staphylococcus /S_/')
+    grep -P "^${tag}\t" species_map.tsv >/dev/null 2>&1 || \
+      printf '%s\t%s\t%s\n' "$tag" "$sp" "$(basename "$f")" >> species_map.tsv
+    n=$($cat_cmd "$f" | grep -c '^>')
+    printf "   %-34s %-30s %s contigs\n" "$sp" "$(basename "$f")" "$n"
+    $cat_cmd "$f" | awk -v a="$tag" '/^>/{sub(/^>/,">" a "|")} {print}' >> all_refs.fasta.tmp
+  done
+  mv -f all_refs.fasta.tmp all_refs.fasta
+  echo "   species found: $(cut -f1 species_map.tsv | sort -u | wc -l)"
+  grep -q '^S_capitis' species_map.tsv || \
+    echo "   WARNING: no S. capitis genome among them, so there is no positive control."
+  grep -c '^>' all_refs.fasta | xargs echo "   contigs in combined reference:"
+else
+echo
+echo "-- downloading ${#SPECIES[@]} reference genomes --"
 for sp in "${SPECIES[@]}"; do
   tag=$(echo "$sp" | sed 's/Staphylococcus /S_/; s/ /_/g')
   if [[ ! -s "${tag}.fna" ]]; then
@@ -65,6 +114,7 @@ for sp in "${SPECIES[@]}"; do
 done
 mv -f all_refs.fasta.tmp all_refs.fasta
 grep -c '^>' all_refs.fasta | xargs echo "   contigs in combined reference:"
+fi
 
 echo
 echo "-- building blast database --"

@@ -107,6 +107,19 @@ cd ~/scapitis-ftsz-marker          # wherever the repo is on the VM
 bash scripts/c1_primer_specificity_blastn.sh
 ```
 
+If the NCBI `datasets` CLI is not installed, download the nine reference genomes by any
+means, put them in one directory, and pass it instead; the script then installs nothing
+and reaches no network:
+
+```bash
+bash scripts/c1_primer_specificity_blastn.sh ~/c1_genomes
+```
+
+It reads every `.fna`, `.fna.gz`, `.fasta` or `.fa` file in that directory and takes each
+file's species from its own FASTA header, so the filenames do not matter and one file per
+species is enough. It warns if no *S. capitis* genome is among them, because then there is
+no positive control.
+
 What it does, in order:
 
 1. Downloads one reference genome for each of the eight staphylococcal species that
