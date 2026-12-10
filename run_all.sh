@@ -68,7 +68,17 @@ python3 scripts/supp_s7_s8.py      "$X" "$M"
 python3 scripts/supp_s2_s3.py
 python3 scripts/supp_clone_matched.py "$X" "$M" "$C"
 
-echo "== 15. submission package, then the legends and the package README"
+echo "== 15. C-item analyses that need no network"
+python3 scripts/supp_c2_haplotype_divergence.py
+python3 scripts/supp_23s_reference_invariance.py
+if python3 -c "import primer3" 2>/dev/null; then
+  python3 scripts/supp_s6_primer_thermo.py
+else
+  echo "   skipped scripts/supp_s6_primer_thermo.py: primer3-py is not installed"
+  echo "   (pip install primer3-py); Table_S6c and Table_S6d will not be rebuilt."
+fi
+
+echo "== 16. submission package, then the legends and the package README"
 python3 scripts/package.py
 python3 scripts/legends.py
 

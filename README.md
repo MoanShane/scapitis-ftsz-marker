@@ -62,8 +62,11 @@ results/
   ftsZ_CDS_haplotypes_31.fasta   the 31 ftsZ CDS haplotypes, H04 = marker
   tables/      derived tables, the seven-locus allele calls, and the manuscript
                tables (Tables_1-5_and_S1-S10.xlsx)
-  supplementary/  Supplementary Tables S1-S8 as CSV, the clone-matched
-               comparison and the nearest discovery genome of each external genome
+  supplementary/  Supplementary Tables S1-S8 as CSV, the primer
+               thermodynamics and haplotype divergence tables (S6c-S6e), the
+               clone-matched comparison, the nearest discovery genome of each
+               external genome, the 23S reference invariance check, and the
+               instructions for the two steps that need NCBI
   resistance/  AMRFinderPlus output, SCCmec summary, L3/L4 residues, per-copy and
                per-genome 23S rRNA calls, and the E. coli to S. capitis 23S
                position map
@@ -78,9 +81,25 @@ run_all.sh   driver that runs the whole analysis in order
 ## Reproducing
 
 ```bash
-pip install pandas numpy openpyxl matplotlib biopython
+pip install pandas numpy openpyxl matplotlib biopython primer3-py
 bash run_all.sh
 ```
+
+`primer3-py` is needed only by `scripts/supp_s6_primer_thermo.py`; `run_all.sh`
+skips that step with a message if it is not installed.
+
+Three scripts are deliberately **not** in `run_all.sh`, because they reach NCBI
+or need sequence files that are not deposited here:
+
+| Script | What it needs | What it answers |
+|---|---|---|
+| `scripts/c1_primer_specificity_blastn.sh` | NCBI `datasets` CLI, `blast+` | cross-species specificity of the candidate primers, against nine staphylococcal reference genomes |
+| `scripts/c2_subspecies_labels.sh` | NCBI `datasets` CLI, `efetch` | whether the divergent *ftsZ* haplotype group carries a subspecies designation |
+| `scripts/c3_23s_modal_reference.sh` | `mafft`, the extracted 23S copy sequences | rebuilds the 23S reference as the consensus of the non-lineage full-length copies and re-reads every call against it |
+
+Step-by-step instructions, including the NCBI Primer-BLAST settings, are in
+`results/supplementary/C1_primer_blast_instructions.md` and
+`results/supplementary/C2_subspecies_instructions.md`.
 
 Scripts expect to be run from the repository root. Several take their inputs as
 command-line arguments; `run_all.sh` supplies them.
