@@ -61,7 +61,7 @@ scripts/     analysis scripts, in the order given by run_all.sh
 results/
   ftsZ_CDS_haplotypes_31.fasta   the 31 ftsZ CDS haplotypes, H04 = marker
   tables/      derived tables, the seven-locus allele calls, and the manuscript
-               tables (Tables_1-5_and_S1-S10.xlsx)
+               tables (Tables_1-5_and_S1-S11.xlsx)
   supplementary/  Supplementary Tables S1-S8 as CSV, the primer
                thermodynamics and haplotype divergence tables (S6c-S6e), the
                clone-matched comparison, the nearest discovery genome of each

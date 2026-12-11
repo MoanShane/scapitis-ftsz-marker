@@ -5,8 +5,8 @@ than typed in, so the workbook and the manuscript cannot drift apart. Run after
 the supplementary-table scripts; scripts/legends.py adds the figure legends and
 the package README and must run last.
 
-Outputs  results/package/Tables_1-5_and_S1-S10.xlsx
-         results/tables/Tables_1-5_and_S1-S10.xlsx   (same workbook)
+Outputs  results/package/Tables_1-5_and_S1-S11.xlsx
+         results/tables/Tables_1-5_and_S1-S11.xlsx   (same workbook)
          results/package/figures/                    (Figures 1-4, png and pdf)
 
 Run from the repository root.
@@ -22,7 +22,7 @@ PK = "results/package"
 SUP = "results/supplementary/"
 TITLE = ("External validation of single-allele cgMLST markers for the "
          "linezolid-resistant Staphylococcus capitis L-clone")
-WB = "Tables_1-5_and_S1-S10.xlsx"
+WB = "Tables_1-5_and_S1-S11.xlsx"
 shutil.rmtree(PK, ignore_errors=True)
 os.makedirs(f"{PK}/figures", exist_ok=True)
 
@@ -180,10 +180,19 @@ for n, path, delim in [
         ("Table S5", SUP + "Table_S5_resistance_determinants.csv", ","),
         ("Table S6", SUP + "Table_S6_primer_candidates.csv", ","),
         ("Table S6b", SUP + "Table_S6b_conserved_windows.csv", ","),
+        ("Table S6c", SUP + "Table_S6c_primer_thermodynamics.csv", ","),
+        ("Table S6d", SUP + "Table_S6d_primer3_designs.csv", ","),
+        ("Table S6e", SUP + "Table_S6e_haplotype_divergence.csv", ","),
+        ("Table S6f-1", SUP + "c1_primer_blast_hits.csv", ","),
+        ("Table S6f-2", SUP + "c1_primer_predicted_products.csv", ","),
+        ("Table S6f-3", SUP + "c1_marker_bases_other_species.csv", ","),
+        ("Table S6g", SUP + "ftsZ_haplotype_group_902_with_subspecies.csv", ","),
         ("Table S7", SUP + "Table_S7_reduced_external_sets.csv", ","),
         ("Table S8", SUP + "Table_S8_common_target_distances.csv", ","),
         ("Table S9", "results/schemes/cgMLST_task_template_1492_targets.csv", ";"),
-        ("Table S10", "results/schemes/MLST_task_template_7_targets.csv", ";")]:
+        ("Table S10", "results/schemes/MLST_task_template_7_targets.csv", ";"),
+        ("Table S11-1", SUP + "23S_modal_reference_positions.csv", ","),
+        ("Table S11-2", SUP + "23S_modal_reference_recall.csv", ",")]:
     S[n] = pd.read_csv(path, dtype=str, sep=delim).fillna("")
     print("%-10s %5d rows x %2d columns" % (n, len(S[n]), len(S[n].columns)))
 
@@ -245,13 +254,46 @@ TITLES = {
              "Typer.",
  "Table S10": "Supplementary Table S10. The exported target list of the S. capitis "
               "seven-locus MLST task template (7 targets), as installed in MBioSEQ Ridom "
-              "Typer."}
+              "Typer.",
+ "Table S6c": "Supplementary Table S6c. Nearest-neighbour melting temperatures of the 12 "
+              "candidate primers beside the Wallace estimates, with hairpin, self-dimer and "
+              "heterodimer free energies and melting temperatures, and a second melting "
+              "temperature computed at 50 nM primer so that the table can be compared "
+              "directly with an NCBI Primer-BLAST result page.",
+ "Table S6d": "Supplementary Table S6d. Primer pairs designed de novo under the constraint "
+              "that both primers lie inside the conserved windows, with product size, pair "
+              "penalty and heterodimer values.",
+ "Table S6e": "Supplementary Table S6e. Divergence of each of the 31 ftsZ haplotypes from "
+              "the marker haplotype and from the commonest haplotype, with the bases at both "
+              "discriminating positions, the differences falling inside the proposed amplicon "
+              "and inside a primer binding site, and the allelic distances and sequence types "
+              "of its carriers.",
+ "Table S6f-1": "Supplementary Table S6f, part 1 of 3. Cross-species specificity: the best "
+                "alignment of each candidate primer in each of the nine staphylococcal "
+                "reference genomes, with the contig and coordinates of each.",
+ "Table S6f-2": "Supplementary Table S6f, part 2 of 3. Every product predicted from those "
+                "alignments, with its size and the mismatches of each primer.",
+ "Table S6f-3": "Supplementary Table S6f, part 3 of 3. The base each species carries at both "
+                "discriminating positions, with the identity of its ftsZ to the marker coding "
+                "sequence.",
+ "Table S6g": "Supplementary Table S6g. The 902 genomes with a called ftsZ coding sequence, "
+              "each with its haplotype, cgMLST allele, bases at both discriminating "
+              "positions, divergence from the commonest haplotype, haplotype group, allelic "
+              "distance to LNZR-1, NCBI organism name and any subspecies designation in it.",
+ "Table S11-1": "Supplementary Table S11, part 1 of 2. The 23S rRNA reference rebuilt as the "
+                "consensus of the 681 non-lineage full-length copies: the base carried by the "
+                "reference copy and by the consensus at each of the seven mapped positions.",
+ "Table S11-2": "Supplementary Table S11, part 2 of 2. For every 23S copy and every mapped "
+                "position, the deposited call beside the call obtained under the consensus "
+                "reference; none of the 5,159 calls differs."}
 
 SHEETS = [("Table 1", T1), ("Table 2", T2), ("Table 3", T3), ("Table 4", T4),
           ("Table 5", T5), ("Figure 1 source data", FIG1)] + \
          [(n, S[n]) for n in ("Table S1", "Table S2", "Table S3", "Table S4", "Table S5",
-                              "Table S6", "Table S6b", "Table S7", "Table S8",
-                              "Table S9", "Table S10")]
+                              "Table S6", "Table S6b", "Table S6c", "Table S6d",
+                              "Table S6e", "Table S6f-1", "Table S6f-2", "Table S6f-3",
+                              "Table S6g", "Table S7", "Table S8", "Table S9",
+                              "Table S10", "Table S11-1", "Table S11-2")]
 
 wb = Workbook()
 wb.remove(wb.active)
@@ -283,10 +325,11 @@ for name, df in SHEETS:
     ws.freeze_panes = "A4"
 wb.save(f"{PK}/{WB}")
 shutil.copy2(f"{PK}/{WB}", f"results/tables/{WB}")
-old = "results/tables/Tables_1-2_and_S1-S3.xlsx"
-if os.path.exists(old):
-    os.remove(old)
-    print("\nremoved the superseded %s" % old)
+for old in ("results/tables/Tables_1-2_and_S1-S3.xlsx",
+            "results/tables/Tables_1-5_and_S1-S10.xlsx"):
+    if os.path.exists(old):
+        os.remove(old)
+        print("\nremoved the superseded %s" % old)
 print("\nworkbook written with %d sheets: %s" % (len(SHEETS), [n for n, _ in SHEETS]))
 
 # ---------- figures ----------

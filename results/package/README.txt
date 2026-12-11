@@ -12,7 +12,7 @@ the workbook and the manuscript cannot drift apart. Rebuild with:
 
 Contents
 
-Tables_1-5_and_S1-S10.xlsx   One sheet per table.
+Tables_1-5_and_S1-S11.xlsx   One sheet per table.
    Table 1    Specificity of the 1,346 candidate markers in the discovery
               collection, with their external false positives at two thresholds
    Table 2    ftsZ marker performance, both collections and both reference
