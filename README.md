@@ -101,6 +101,10 @@ Step-by-step instructions, including the NCBI Primer-BLAST settings, are in
 `results/supplementary/C1_primer_blast_instructions.md` and
 `results/supplementary/C2_subspecies_instructions.md`.
 
+All three have been run, on 10 and 11 December 2026, and their results are recorded in
+`results/supplementary/C1_cross_species_results.md`, `C2_subspecies_results.md` and
+`C3_modal_reference_results.md`, each beside the output tables it reports.
+
 Scripts expect to be run from the repository root. Several take their inputs as
 command-line arguments; `run_all.sh` supplies them.
 
