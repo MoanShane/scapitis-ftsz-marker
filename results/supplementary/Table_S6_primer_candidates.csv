@@ -1,4 +1,4 @@
-Amplicon design,Amplicon span (ftsZ coding positions),Amplicon length (bp),Direction,Conserved window,Binding site (ftsZ coding positions),Length (bp),Sequence 5'-3',GC %,"Tm, Wallace estimate (C)",Distance from position 390 (bp),Distance from position 402 (bp)
+Amplicon design,Region bounded by the windows (ftsZ coding positions),Region length (bp),Direction,Conserved window,Binding site (ftsZ coding positions),Length (bp),Sequence 5'-3',GC %,"Tm, Wallace estimate (C)",Distance from position 390 (bp),Distance from position 402 (bp)
 Sanger sequencing (recommended),256-597,342,forward,256-278,256-275,20,CGTGAACAAATCGAAGATGC,45,58,115,127
 Sanger sequencing (recommended),256-597,342,forward,256-278,257-276,20,GTGAACAAATCGAAGATGCT,40,56,114,126
 Sanger sequencing (recommended),256-597,342,forward,256-278,258-277,20,TGAACAAATCGAAGATGCTA,35,54,113,125

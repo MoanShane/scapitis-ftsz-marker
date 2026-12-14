@@ -1,7 +1,7 @@
 """Figure 4: positive predictive value of the ftsZ marker against the prevalence
 of the lineage, at the observed sensitivity of 100%.
 
-Self-contained: the four 2x2 tables are those reported in Table 2 of the
+Self-contained: the four 2x2 tables are those reported in Table 3 of the
 manuscript and in the BioProject-level analysis, so this script needs no input
 file. It prints every quantity it plots, and the counterfactual decomposition
 of the discovery-to-external change in predictive value.
