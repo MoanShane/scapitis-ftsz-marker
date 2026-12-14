@@ -67,7 +67,9 @@ T1 = pd.DataFrame(rows, columns=["Non-lineage carriers in discovery (of 583)",
 print("Table 1: %d candidates in total" % len(cand))
 print(T1.to_string(index=False))
 
-# ---------- Table 2: ftsZ marker performance ----------
+# ---------- Table 3: ftsZ marker performance ----------
+# (numbered 2 until manuscript 3.3, which renumbered the main tables in order of
+# first citation; the clone-matched table is now Table 2)
 s8 = read(SUP + "Table_S8_common_target_distances.csv")
 lab = [r for r in s8 if r["Collection"] == "Discovery"
        and r["Published cgMLST cluster [8]"]]
@@ -89,7 +91,7 @@ def col_from_s7(r):
             ci(tp, tp + fn), ci(tn, tn + fp), ci(tp, tp + fp), ci(tn, tn + fn)]
 
 
-T2 = pd.DataFrame({
+T3 = pd.DataFrame({
     "Measure": ["Lineage genomes", "Non-lineage genomes", "Marker carriers",
                 "False positives", "Sensitivity", "Specificity",
                 "Positive predictive value", "Negative predictive value"],
@@ -100,12 +102,12 @@ T2 = pd.DataFrame({
     "ST6, n = %d" % (int(full[ST6]["Genomes retained"])): col_from_s7(full[ST6]),
     "<= 50 alleles, n = %d" % (int(full[D50]["Genomes retained"])): col_from_s7(full[D50]),
 })
-print("\nTable 2:")
-print(T2.to_string(index=False))
+print("\nTable 3:")
+print(T3.to_string(index=False))
 
-# ---------- Table 3: clone-matched comparison ----------
+# ---------- Table 2: clone-matched comparison ----------
 cm = read(SUP + "clone_matched_comparison.csv")
-T3 = pd.DataFrame([[r["Collection"], r["Group"], r["Genomes in group"],
+T2 = pd.DataFrame([[r["Collection"], r["Group"], r["Genomes in group"],
                     r["Candidate markers"], r["Perfectly specific candidates"],
                     r["Candidates with at most 1 false positive"], r["Note"]]
                    for r in cm],
@@ -205,11 +207,11 @@ TITLES = {
             "collection, and how many candidates in each specificity row reached no more "
             "than one, and no more than two, false positives in the external collection "
             "(seven-locus ST6 standard).",
- "Table 2": "Table 2. ftsZ marker performance across both collections and both reference "
+ "Table 2": "Table 2. Candidate and perfectly specific allele counts when the identical "
+            "screen is applied to each sequence type in turn.",
+ "Table 3": "Table 3. ftsZ marker performance across both collections and both reference "
             "standards. Values are percentages with Wilson score 95% confidence intervals, "
             "with the genome as the unit of analysis.",
- "Table 3": "Table 3. Candidate and perfectly specific allele counts when the identical "
-            "screen is applied to each sequence type in turn.",
  "Table 4": "Table 4. Carriage of cfr by group. No genome carried optrA, poxtA, cfr(B) or "
             "cfr(D).",
  "Figure 1 source data":
@@ -236,8 +238,9 @@ TITLES = {
              "per-copy 23S rRNA genotypes with the number of copies recovered, for all 921 "
              "genomes. The full AMRFinderPlus output and the E. coli to S. capitis 23S "
              "position map are deposited in results/resistance/ of the repository.",
- "Table S6": "Supplementary Table S6. Candidate priming sites for a 342 bp amplicon "
-             "spanning ftsZ positions 390 and 402. Melting temperatures are Wallace-rule "
+ "Table S6": "Supplementary Table S6. Candidate priming sites for a 333-bp amplicon "
+             "spanning ftsZ positions 390 and 402 (recommended pair 256-275 and 569-588); "
+             "342 bp is the length of the region bounded by the two conserved windows. Melting temperatures are Wallace-rule "
              "estimates and the primers are untested.",
  "Table S6b": "Supplementary Table S6b. The fully conserved windows of at least 20 bp "
               "across the 31 ftsZ coding-sequence haplotypes, from which the primers in "

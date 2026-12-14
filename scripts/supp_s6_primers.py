@@ -1,4 +1,8 @@
-"""Supplementary Table S6: candidate priming sites for the 342 bp ftsZ amplicon.
+"""Supplementary Table S6: candidate priming sites for the 333 bp ftsZ amplicon.
+
+The recommended pair, 256-275 and 569-588, yields 333 bp. The two conserved
+windows the primers come from bound a 342 bp region (256-597); that region is
+what the "Region bounded by the windows" columns give, not a product size.
 
 The two positions that identify the marker haplotype, ftsZ coding positions 390
 and 402, are read from a single amplicon. Conserved windows are derived here
@@ -101,8 +105,8 @@ for design, fw, rv in DESIGNS:
                 "".join(RC[c] for c in reversed(top))
             rows.append({
                 "Amplicon design": design,
-                "Amplicon span (ftsZ coding positions)": "%d-%d" % amp,
-                "Amplicon length (bp)": amp[1] - amp[0] + 1,
+                "Region bounded by the windows (ftsZ coding positions)": "%d-%d" % amp,
+                "Region length (bp)": amp[1] - amp[0] + 1,
                 "Direction": direction,
                 "Conserved window": "%d-%d" % win,
                 "Binding site (ftsZ coding positions)": "%d-%d" % (s, e),

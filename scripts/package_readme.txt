@@ -15,10 +15,10 @@ Contents
 Tables_1-4_and_S1-S11.xlsx   One sheet per table; S6f and S11 are held in parts.
    Table 1    Specificity of the 1,346 candidate markers in the discovery
               collection, with their external false positives at two thresholds
-   Table 2    ftsZ marker performance, both collections and both reference
-              standards
-   Table 3    Candidate and perfectly specific allele counts when the identical
+   Table 2    Candidate and perfectly specific allele counts when the identical
               screen is applied to each sequence type in turn
+   Table 3    ftsZ marker performance, both collections and both reference
+              standards
    Table 4    Carriage of cfr by group
    Figure 1 source data
    Table S1   Accessions for all 921 genomes, with BioProject, BioSample,
@@ -29,7 +29,7 @@ Tables_1-4_and_S1-S11.xlsx   One sheet per table; S6f and S11 are held in parts.
               each states in its own NCBI title and description
    Table S5   SCCmec, mecA, cfr, L3 and L4 residues and the per-copy 23S rRNA
               genotypes for all 921 genomes
-   Table S6   Candidate priming sites for the 342 bp ftsZ amplicon
+   Table S6   Candidate priming sites for the 333 bp ftsZ amplicon
    Table S6b  The conserved windows the primers were taken from
    Table S6c  Nearest-neighbour melting temperatures and secondary-structure
               free energies of the 12 candidate primers
