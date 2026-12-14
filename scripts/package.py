@@ -5,8 +5,8 @@ than typed in, so the workbook and the manuscript cannot drift apart. Run after
 the supplementary-table scripts; scripts/legends.py adds the figure legends and
 the package README and must run last.
 
-Outputs  results/package/Tables_1-5_and_S1-S11.xlsx
-         results/tables/Tables_1-5_and_S1-S11.xlsx   (same workbook)
+Outputs  results/package/Tables_1-4_and_S1-S11.xlsx
+         results/tables/Tables_1-4_and_S1-S11.xlsx   (same workbook)
          results/package/figures/                    (Figures 1-4, png and pdf)
 
 Run from the repository root.
@@ -22,7 +22,7 @@ PK = "results/package"
 SUP = "results/supplementary/"
 TITLE = ("External validation of single-allele cgMLST markers for the "
          "linezolid-resistant Staphylococcus capitis L-clone")
-WB = "Tables_1-5_and_S1-S11.xlsx"
+WB = "Tables_1-4_and_S1-S11.xlsx"
 shutil.rmtree(PK, ignore_errors=True)
 os.makedirs(f"{PK}/figures", exist_ok=True)
 
@@ -138,6 +138,10 @@ other = Counter(r["Other acquired oxazolidinone determinant"] for r in s5)
 print("\nTable 4 (other acquired oxazolidinone determinants: %s):" % dict(other))
 print(T4.to_string(index=False))
 
+# 23S rRNA G2576T counts. Table 5 was removed from manuscript 3.2 (14 Dec 2026)
+# because it repeated the Results text; the counts are still derived and printed
+# here so that the numbers quoted in the text can be checked against the deposit,
+# but they are no longer written to the workbook.
 G5 = [("Lineage (ST6; %d discovery, %d external)"
        % (sum(r["Lineage"] == "yes" and r["Collection"] == "Discovery" for r in s5),
           sum(r["Lineage"] == "yes" and r["Collection"] == "External" for r in s5)),
@@ -155,7 +159,7 @@ for name, test in G5:
     g5.append([name, len(sub), mut, wt, ind])
 T5 = pd.DataFrame(g5, columns=["Group", "Genomes", "Mutant (G2576T)",
                                "Determinate wild type", "Indeterminate"])
-print("\nTable 5:")
+print("\n23S G2576T counts quoted in the Results (formerly Table 5; not in the workbook):")
 print(T5.to_string(index=False))
 
 # ---------- Figure 1 source data ----------
@@ -208,9 +212,6 @@ TITLES = {
             "screen is applied to each sequence type in turn.",
  "Table 4": "Table 4. Carriage of cfr by group. No genome carried optrA, poxtA, cfr(B) or "
             "cfr(D).",
- "Table 5": "Table 5. 23S rRNA domain V genotype at E. coli position 2576. A genome "
-            "recovering fewer than three readable copies and showing no mutant copy is "
-            "reported as indeterminate, not wild type.",
  "Figure 1 source data":
             "Figure 1 source data. Selection of the external genome collection. Quality "
             "thresholds: total length 2.2-2.9 Mb; contig N50 >= 20 kb; <= 300 contigs; "
@@ -288,7 +289,7 @@ TITLES = {
                 "reference; none of the 5,159 calls differs."}
 
 SHEETS = [("Table 1", T1), ("Table 2", T2), ("Table 3", T3), ("Table 4", T4),
-          ("Table 5", T5), ("Figure 1 source data", FIG1)] + \
+          ("Figure 1 source data", FIG1)] + \
          [(n, S[n]) for n in ("Table S1", "Table S2", "Table S3", "Table S4", "Table S5",
                               "Table S6", "Table S6b", "Table S6c", "Table S6d",
                               "Table S6e", "Table S6f-1", "Table S6f-2", "Table S6f-3",
@@ -326,7 +327,8 @@ for name, df in SHEETS:
 wb.save(f"{PK}/{WB}")
 shutil.copy2(f"{PK}/{WB}", f"results/tables/{WB}")
 for old in ("results/tables/Tables_1-2_and_S1-S3.xlsx",
-            "results/tables/Tables_1-5_and_S1-S10.xlsx"):
+            "results/tables/Tables_1-5_and_S1-S10.xlsx",
+            "results/tables/Tables_1-5_and_S1-S11.xlsx"):
     if os.path.exists(old):
         os.remove(old)
         print("\nremoved the superseded %s" % old)
