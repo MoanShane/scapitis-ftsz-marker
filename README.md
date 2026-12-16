@@ -64,7 +64,8 @@ results/
                tables (Tables_1-4_and_S1-S11.xlsx)
   supplementary/  Supplementary Tables S1-S8 as CSV, the primer
                thermodynamics and haplotype divergence tables (S6c-S6e), the
-               clone-matched comparison, the nearest discovery genome of each
+               clone-matched comparison with its resampling summaries (1,000
+               draws per analysis, seed 20261206), the nearest discovery genome of each
                external genome, the 23S reference invariance check, and the
                instructions for the two steps that need NCBI
   resistance/  AMRFinderPlus output, SCCmec summary, L3/L4 residues, per-copy and
@@ -172,7 +173,8 @@ tables, the *ftsZ* coding sequences and their haplotype-to-allele mapping, the
 NCBI BioProject and BioSample table, the acquired-resistance-gene screen with
 the full AMRFinderPlus output, the per-copy 23S rRNA calls with the *E. coli* to
 *S. capitis* position map, the SCC*mec* and ribosomal protein L3/L4 calls, the
-clone-matched comparison, the recomputation of distances on the 273 targets
+clone-matched comparison and its subsampling and label-permuting nulls, the
+recomputation of distances on the 273 targets
 called in all 921 genomes, Figures 1-4, Tables 1-4 and Supplementary
 Tables S1-S11.
 

@@ -13,4 +13,4 @@ External,ST33,55,1280,11,17,
 External,ST2,46,69,0,0,
 External,ST3,27,236,0,5,
 External,ST4,22,771,61,63,
-External,ST33 subsampled to 22,22,,0 (median of 300 draws; range 0-0),,the remaining 33 genomes of the same clone stay in the comparison set
+External,ST33 subsampled to 22,22,,0 (median of 1000 draws; range 0-0),,the remaining 33 genomes of the same clone stay in the comparison set
