@@ -1,0 +1,16 @@
+Quantity,Value
+Candidates,1346
+Distinct discovery false-positive counts,287
+Distinct external false-positive counts,209
+Spearman rho,0.9395
+Spearman rho 95% CI lower (Fisher z),0.9329
+Spearman rho 95% CI upper (Fisher z),0.9455
+Kendall tau-b,0.8150
+Permutations of the pairing,1000
+Permutation seed,20261206
+Permuted rho minimum,-0.0965
+Permuted rho maximum,0.0831
+Permuted rho 2.5th percentile,-0.0492
+Permuted rho 97.5th percentile,0.0540
+Permutations with |rho| >= observed,0
+"Permutation P, (k + 1) / (N + 1)",0.0010
