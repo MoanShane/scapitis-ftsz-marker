@@ -1,0 +1,12 @@
+Collection,Analysis,Genomes drawn from,Genomes per draw,Draws,Candidates median,Candidates 25th pct,Candidates 75th pct,Candidates 95th pct,Candidates max,Perfectly specific median,Perfectly specific 25th pct,Perfectly specific 75th pct,Perfectly specific 95th pct,Perfectly specific max,Draws with at least 1 perfectly specific
+Discovery,ST1 subsampled to 19,369,19,1000,873,833,910,975,1108,0,0,0,0,0,0
+Discovery,ST2 subsampled to 19,48,19,1000,151,138,170,202,319,0,0,0,0,0,0
+Discovery,ST3 subsampled to 19,36,19,1000,297,277,318,350,392,0,0,0,0,0,0
+Discovery,ST4 subsampled to 19,33,19,1000,545,508,597,640,691,0,0,0,0,0,0
+Discovery,ST5 subsampled to 19,21,19,1000,500,490,513,528,549,0,0,0,1,15,96
+Discovery,label-permuting null,602,19,1000,22,18,29,48,599,0,0,0,0,0,0
+External,ST1 subsampled to 22,55,22,1000,845,811.8,880,930,1029,0,0,0,0,0,0
+External,ST2 subsampled to 22,46,22,1000,153,140,170,198,235,0,0,0,0,0,0
+External,ST3 subsampled to 22,27,22,1000,281,265,296,321,368,0,0,0,0,0,0
+External,ST33 subsampled to 22,55,22,1000,1363,1344,1372,1381,1397,0,0,0,0,0,0
+External,label-permuting null,301,22,1000,15,13,18,23,36,0,0,0,0,0,0
