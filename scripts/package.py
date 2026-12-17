@@ -11,7 +11,7 @@ Outputs  results/package/Tables_1-4_and_S1-S11.xlsx
 
 Run from the repository root.
 """
-import csv, math, os, shutil
+import csv, math, os, re, shutil
 from collections import Counter
 import pandas as pd
 from openpyxl import Workbook
@@ -39,7 +39,7 @@ def wilson(k, n, z=1.959963984540054):
 
 def ci(k, n):
     lo, hi = wilson(k, n)
-    return "%.1f (%.1f-%.1f)" % (100.0 * k / n, lo, hi)
+    return "%.1f (%.1f–%.1f)" % (100.0 * k / n, lo, hi)
 
 
 def read(path, delim=","):
@@ -49,21 +49,27 @@ def read(path, delim=","):
 
 # ---------- Table 1: specificity bands of the 1,346 candidates ----------
 cand = read("results/tables/cgmlst_target_full.csv")
-BANDS = [("0", lambda f: f == 0), ("1-11", lambda f: 1 <= f <= 11),
-         ("12-50", lambda f: 12 <= f <= 50), ("51-200", lambda f: 51 <= f <= 200),
-         ("more than 200", lambda f: f > 200)]
+BANDS = [("0", lambda f: f == 0), ("1–11", lambda f: 1 <= f <= 11),
+         ("12–50", lambda f: 12 <= f <= 50), ("51–200", lambda f: 51 <= f <= 200),
+         ("More than 200", lambda f: f > 200)]
+
+
+def share(k, n):
+    """k (x%), with an exact 100% written without a decimal, as in the manuscript"""
+    return "%d (100%%)" % k if k == n else "%d (%.1f%%)" % (k, 100.0 * k / n)
+
 rows = []
 for label, test in BANDS:
     sub = [r for r in cand if test(int(r["disc_FP"]))]
     le1 = sum(1 for r in sub if int(r["ext_FP"]) <= 1)
     le2 = sum(1 for r in sub if int(r["ext_FP"]) <= 2)
     rows.append([label, len(sub), "%.1f%%" % (100.0 * len(sub) / len(cand)),
-                 "%d (%.1f%%)" % (le1, 100.0 * le1 / len(sub)) if le1 else "0",
-                 "%d (%.1f%%)" % (le2, 100.0 * le2 / len(sub)) if le2 else "0"])
+                 share(le1, len(sub)) if le1 else "0",
+                 share(le2, len(sub)) if le2 else "0"])
 T1 = pd.DataFrame(rows, columns=["Non-lineage carriers in discovery (of 583)",
                                  "Candidate markers", "Share of %s" % f"{len(cand):,}",
-                                 "<= 1 external false positive",
-                                 "<= 2 external false positives"])
+                                 "≤ 1 external false positive",
+                                 "≤ 2 external false positives"])
 print("Table 1: %d candidates in total" % len(cand))
 print(T1.to_string(index=False))
 
@@ -99,20 +105,40 @@ T3 = pd.DataFrame({
         len(d_lin), len(d_non), d_tp + d_fp, d_fp,
         ci(d_tp, len(d_lin)), ci(len(d_non) - d_fp, len(d_non)),
         ci(d_tp, d_tp + d_fp), ci(len(d_non) - d_fp, len(d_non) - d_fp)],
-    "ST6, n = %d" % (int(full[ST6]["Genomes retained"])): col_from_s7(full[ST6]),
-    "<= 50 alleles, n = %d" % (int(full[D50]["Genomes retained"])): col_from_s7(full[D50]),
+    "External, ST6 standard, n = %d" % (int(full[ST6]["Genomes retained"])): col_from_s7(full[ST6]),
+    "External, ≤ 50 alleles, n = %d" % (int(full[D50]["Genomes retained"])): col_from_s7(full[D50]),
 })
 print("\nTable 3:")
 print(T3.to_string(index=False))
 
 # ---------- Table 2: clone-matched comparison ----------
+# Laid out as in the manuscript (from version 3.43 / 4.1): one row per sequence
+# type, other STs in numerical order and the lineage last in each collection.
+# The deposited CSV also carries the discovery ST6 row, which is the lineage
+# itself, and the ST33 subsampling row, whose result is given in the text; both
+# stay in the CSV and are left out of the table.
 cm = read(SUP + "clone_matched_comparison.csv")
-T2 = pd.DataFrame([[r["Collection"], r["Group"], r["Genomes in group"],
-                    r["Candidate markers"], r["Perfectly specific candidates"],
-                    r["Candidates with at most 1 false positive"], r["Note"]]
-                   for r in cm],
-                  columns=["Collection", "Group", "Genomes", "Candidate alleles",
-                           "Perfectly specific", "<= 1 false positive", "Note"])
+LINEAGE = {"Cluster L (the lineage)": "Cluster L (ST6)", "ST6 (the lineage)": "ST6 (lineage)"}
+
+
+def t2_key(r):
+    g = r["Group"]
+    return (r["Collection"] != "Discovery", g in LINEAGE,
+            int(g[2:]) if g[2:].isdigit() else 0)
+
+
+t2 = [r for r in cm if (r["Group"] in LINEAGE or re.fullmatch(r"ST\d+", r["Group"]))
+      and not (r["Collection"] == "Discovery" and r["Group"] == "ST6")]
+t2.sort(key=t2_key)
+T2 = pd.DataFrame([[r["Collection"], LINEAGE.get(r["Group"], r["Group"]),
+                    "{:,}".format(int(r["Genomes in group"])),
+                    "{:,}".format(int(r["Candidate markers"])),
+                    r["Perfectly specific candidates"],
+                    r["Candidates with at most 1 false positive"]] for r in t2],
+                  columns=["Collection", "Sequence type", "Genomes", "Candidate alleles",
+                           "Perfectly specific", "≤ 1 false positive"])
+print("\nTable 2:")
+print(T2.to_string(index=False))
 
 # ---------- Tables 4 and 5, from the resistance table ----------
 s5 = read(SUP + "Table_S5_resistance_determinants.csv")
@@ -135,6 +161,8 @@ for g in ORDER:
     sub = [r for r in s5 if group_of(r) == g]
     pos = sum(r["cfr"] == "present" for r in sub)
     g4.append([g, len(sub), pos, "%.1f" % (100.0 * pos / len(sub))])
+tot = sum(r["cfr"] == "present" for r in s5)
+g4.append(["Total", len(s5), tot, "%.1f" % (100.0 * tot / len(s5))])
 T4 = pd.DataFrame(g4, columns=["Group", "Genomes", "cfr positive", "%"])
 other = Counter(r["Other acquired oxazolidinone determinant"] for r in s5)
 print("\nTable 4 (other acquired oxazolidinone determinants: %s):" % dict(other))
@@ -206,12 +234,18 @@ TITLES = {
  "Table 1": "Table 1. Specificity of the 1,346 candidate markers in the discovery "
             "collection, and how many candidates in each specificity row reached no more "
             "than one, and no more than two, false positives in the external collection "
-            "(seven-locus ST6 standard).",
+            "(seven-locus ST6 standard). Percentages in the last two columns are of the "
+            "candidates in that row.",
  "Table 2": "Table 2. Candidate and perfectly specific allele counts when the identical "
-            "screen is applied to each sequence type in turn.",
+            "screen is applied to each sequence type (ST) in turn. A perfectly specific "
+            "allele is present in every genome of the group and in no other genome of the "
+            "collection. The lineage rows are in bold.",
  "Table 3": "Table 3. ftsZ marker performance across both collections and both reference "
             "standards. Values are percentages with Wilson score 95% confidence intervals, "
-            "with the genome as the unit of analysis.",
+            "with the genome as the unit of analysis; n is the number of genomes, the "
+            "denominator of every percentage being given in the first four rows. The "
+            "corresponding figures with the BioProject as the unit of analysis are given "
+            "in the text.",
  "Table 4": "Table 4. Carriage of cfr by group. No genome carried optrA, poxtA, cfr(B) or "
             "cfr(D).",
  "Figure 1 source data":
@@ -227,7 +261,9 @@ TITLES = {
              "filter that missed each.",
  "Table S3": "Supplementary Table S3. The 26 discovery-perfect candidate markers: allele "
              "number, discovery carriers, external true and false positives, and "
-             "sensitivity.",
+             "sensitivity under each reference standard (seven-locus ST6, and <= 50 "
+             "allelic differences from LNZR-1, under which the ST46 genome "
+             "GCF_039733025.1 is a lineage member).",
  "Table S4": "Supplementary Table S4. The 67 external BioProjects and the 51 discovery "
              "BioProjects, with the number of genomes, the sequence types represented, the "
              "submitter, the country and the stated purpose of each. The purpose category "
@@ -318,10 +354,14 @@ for name, df in SHEETS:
         cell.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center")
     ws.row_dimensions[3].height = 30
     for i, row in enumerate(df.itertuples(index=False), 4):
+        bold = name == "Table 2" and row[1] in LINEAGE.values()
         for j, v in enumerate(row, 1):
-            ws.cell(i, j, v).alignment = Alignment(
+            c = ws.cell(i, j, v)
+            c.alignment = Alignment(
                 vertical="center", horizontal="left" if j == 1 else "center",
                 wrap_text=(j == len(df.columns)))
+            if bold:
+                c.font = Font(bold=True)
     for j, c in enumerate(df.columns, 1):
         vals = [str(v) for v in df.iloc[:, j - 1]]
         w = max([len(str(c))] + [len(v) for v in vals] or [12]) + 3
