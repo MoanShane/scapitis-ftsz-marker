@@ -38,11 +38,20 @@ fmt("specificity", 272-1, 272)
 fmt("PPV", 23, 24)
 
 print("\n== ST3 marker-carrying proportions, Fisher exact ==")
+# The comparison uses the 602 labelled discovery genomes, the same denominator as
+# every other discovery figure in the manuscript and as the ST3 row of Table 2.
+# Of those 602, 36 are seven-locus ST3 and 11 carry the marker allele. Over all 620
+# discovery genomes the counts are 12 of 38, because two of the 18 unlabelled
+# genomes are ST3 and one of them carries the allele; that frame is reported in the
+# Limitations and is printed below for reference only.
 try:
     from scipy.stats import fisher_exact
-    table = [[12, 38-12], [1, 27-1]]
-    odds, p = fisher_exact(table, alternative='two-sided')
-    print(f"discovery 12/38 = {100*12/38:.1f}%   external 1/27 = {100*1/27:.1f}%")
-    print(f"Fisher two-sided p = {p:.4f}   odds ratio = {odds:.2f}")
+    for label, (k_d, n_d) in (("602 labelled (reported)", (11, 36)),
+                              ("620 all discovery (reference)", (12, 38))):
+        k_e, n_e = 1, 27
+        odds, p = fisher_exact([[k_d, n_d - k_d], [k_e, n_e - k_e]], alternative='two-sided')
+        print(f"{label:<30} discovery {k_d}/{n_d} = {100*k_d/n_d:.1f}%   "
+              f"external {k_e}/{n_e} = {100*k_e/n_e:.1f}%   "
+              f"Fisher two-sided p = {p:.4f}   odds ratio = {odds:.2f}")
 except ImportError:
     print("scipy missing")
