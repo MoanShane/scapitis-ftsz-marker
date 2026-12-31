@@ -1,0 +1,33 @@
+Quantity,Discovery,External
+Genomes,602,301
+"Genomes without a BioProject record, left out",0,3
+BioProjects,50,67
+BioProjects contributing one genome,26,47
+"Lineage-positive, marker-positive BioProjects (TP)",2,2
+FP,3,1
+FN,0,0
+TN,45,64
+Prevalence %,4.00,2.99
+False-positive rate %,6.25,1.54
+Sensitivity %,100.0,100.0
+Sensitivity Wilson 95% CI,34.2-100.0,34.2-100.0
+Specificity %,93.8,98.5
+Specificity Wilson 95% CI,83.2-97.9,91.8-99.7
+PPV %,40.0,66.7
+PPV Wilson 95% CI,11.8-76.9,20.8-93.9
+BioProject resamples,20000,20000
+Resampling seed,20261206,20261206
+Sensitivity resampled 95% CI,100.0-100.0,100.0-100.0
+Sensitivity undefined in resamples,2667,2558
+Specificity resampled 95% CI,96.7-99.8,98.3-100.0
+Specificity undefined in resamples,0,0
+PPV resampled 95% CI,0.0-94.9,0.0-100.0
+PPV undefined in resamples,116,890
+Marker-call ICC,0.717,0.899
+Mean genomes per BioProject,12.04,4.45
+Design effect,8.92,4.10
+Effective sample size,67,73
+Largest BioProject,PRJNA493527,PRJNA1250610
+Genomes in the largest BioProject,233,78
+Genome-level PPV %,63.3,91.7
+Genome-level PPV % without the largest BioProject,86.4,95.7

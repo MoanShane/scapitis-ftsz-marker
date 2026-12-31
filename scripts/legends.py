@@ -29,7 +29,7 @@ LEG=[("Figure 1.",
   "Positive predictive value of the ftsZ marker as a function of the prevalence of the lineage in the "
   "population tested, at the observed sensitivity of 100%. Curves are drawn for the false-positive rate "
   "of each analysis: 1.89% in the discovery collection, 0.72% in the external collection under the "
-  "seven-locus standard and 0.36% under the allelic distance standard. Points mark the four analyses "
+  "seven-locus standard and 0.36% under the allelic distance standard. Points mark four of the analyses "
   "reported here, including the external collection with the BioProject as the unit of analysis; that "
   "point lies off all three curves because its own false-positive rate, 1.54%, is not one of them. A "
   "laboratory can read its own expected predictive value from the prevalence it observes; neither of "

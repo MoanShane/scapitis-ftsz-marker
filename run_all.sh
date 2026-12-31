@@ -68,6 +68,7 @@ python3 scripts/supp_s7_s8.py      "$X" "$M"
 python3 scripts/supp_s2_s3.py     "$X" "$M" "$C"
 python3 scripts/supp_clone_matched.py "$X" "$M" "$C"
 python3 scripts/supp_rank_correlation.py
+python3 scripts/supp_bioproject_level.py
 
 echo "== 15. C-item analyses that need no network"
 python3 scripts/supp_c2_haplotype_divergence.py
