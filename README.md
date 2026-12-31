@@ -66,7 +66,8 @@ results/
                thermodynamics and haplotype divergence tables (S6c-S6e), the
                clone-matched comparison with its resampling summaries (1,000
                draws per analysis, seed 20261206), the rank correlation of
-               discovery and external false-positive counts, the nearest discovery genome of each
+               discovery and external false-positive counts, the marker performance with the
+               BioProject as the unit of analysis in both collections, the nearest discovery genome of each
                external genome, the 23S reference invariance check, and the
                instructions for the two steps that need NCBI
   resistance/  AMRFinderPlus output, SCCmec summary, L3/L4 residues, per-copy and
@@ -177,6 +178,7 @@ the full AMRFinderPlus output, the per-copy 23S rRNA calls with the *E. coli* to
 clone-matched comparison and its subsampling and label-permuting nulls, the
 rank correlation of discovery and external false-positive counts with its
 permutation null, the
+performance of the marker with the BioProject as the unit of analysis, the
 recomputation of distances on the 273 targets
 called in all 921 genomes, Figures 1-4, Tables 1-4 and Supplementary
 Tables S1-S11.
